@@ -1,0 +1,419 @@
+1
+00:00:05,000 --> 00:00:07,804
+This is the last episode of the series.
+
+2
+00:00:07,900 --> 00:00:11,136
+We have the constant D, finite and positive.
+
+3
+00:00:11,250 --> 00:00:16,094
+Now we put it into the main theorem of the paper by Balan, Chen and Wang.
+
+4
+00:00:16,183 --> 00:00:21,213
+Recall the setting: the hyperbolic Anderson model in one space dimension, with a
+
+5
+00:00:21,313 --> 00:00:26,535
+Gaussian noise whose covariance kernel is the absolute time difference to the power
+
+6
+00:00:26,635 --> 00:00:31,537
+minus beta times the absolute space difference to the power minus alpha, alpha
+
+7
+00:00:31,637 --> 00:00:36,283
+and beta strictly between zero and one, a positive theta, the wave started
+
+8
+00:00:36,383 --> 00:00:40,515
+at height one and at rest, and the solution in the Skorohod sense.
+
+9
+00:00:40,616 --> 00:00:46,203
+Combine time and moment order into one variable, t sub p: p minus one, raised
+
+10
+00:00:46,303 --> 00:00:51,964
+to the power one divided by the quantity four minus alpha minus beta, times t.
+
+11
+00:00:52,066 --> 00:00:56,622
+Theorem 1.1, display 1.5, says the following.
+
+12
+00:00:56,716 --> 00:01:00,735
+Take the logarithm of the p-th moment norm of the solution, and
+
+13
+00:01:00,835 --> 00:01:03,939
+divide it by t sub p raised to the power given by
+
+14
+00:01:04,039 --> 00:01:07,992
+the ratio of four minus alpha minus beta to three minus alpha.
+
+15
+00:01:08,100 --> 00:01:13,112
+The result tends to theta to the power one over three minus alpha, times D.
+
+16
+00:01:13,200 --> 00:01:14,972
+The limit is joint.
+
+17
+00:01:15,066 --> 00:01:19,572
+It holds as t sub p tends to infinity, along any way of letting
+
+18
+00:01:19,672 --> 00:01:24,398
+p, which is at least two, and the time t, which is positive, vary.
+
+19
+00:01:25,300 --> 00:01:27,648
+Here is how the episodes fit together.
+
+20
+00:01:27,750 --> 00:01:32,517
+Lemma 3.1 turns the moment at time t and order p into a moment at
+
+21
+00:01:32,617 --> 00:01:37,610
+time one and speed R, for the covariance scaled down by p minus one.
+
+22
+00:01:37,700 --> 00:01:42,332
+For the upper bound, the comparison of Khoa Lê reduces every p of at
+
+23
+00:01:42,432 --> 00:01:47,899
+least two to the second moment with parameter theta multiplied by the quantity p
+
+24
+00:01:47,999 --> 00:01:53,536
+minus one; Theorem 5.1 bounds the logarithm of the second moment norm, divided by
+
+25
+00:01:53,636 --> 00:01:58,408
+R, asymptotically by D, and Theorem 6.1 states the result for every p.
+
+26
+00:01:58,516 --> 00:02:03,855
+For the lower bound, the paper's Theorem 7.2 gives the matching lower bound D
+
+27
+00:02:03,955 --> 00:02:08,304
+for every p of at least two directly, by the tilt of episode 5.
+
+28
+00:02:08,416 --> 00:02:10,884
+One more detail makes the limit joint.
+
+29
+00:02:10,983 --> 00:02:15,048
+At the end of the proof of Theorem 7.2, the paper notes that
+
+30
+00:02:15,148 --> 00:02:19,422
+the lower bound, before the limit, does not depend on p, so for
+
+31
+00:02:19,522 --> 00:02:23,171
+a fixed control its threshold is the same for every p.
+
+32
+00:02:23,283 --> 00:02:28,631
+The upper bound through Khoa Lê's comparison depends on t and p only through R.
+
+33
+00:02:28,716 --> 00:02:33,656
+So the two bounds meet along every sequence with t sub p tending to infinity.
+
+34
+00:02:34,550 --> 00:02:36,322
+Now specialize.
+
+35
+00:02:36,416 --> 00:02:40,180
+Fix a moment order p of at least two, and let time grow.
+
+36
+00:02:40,283 --> 00:02:45,463
+Since the logarithm of the expected p-th power of the absolute value is p
+
+37
+00:02:45,563 --> 00:02:50,887
+times the logarithm of the p-th moment norm, the theorem gives display 1.6.
+
+38
+00:02:50,983 --> 00:02:57,019
+The logarithm of the expected p-th power of the absolute value of the solution, divided by
+
+39
+00:02:57,119 --> 00:03:02,064
+t raised to the power given by the ratio of four minus alpha minus beta to
+
+40
+00:03:02,164 --> 00:03:07,246
+three minus alpha, tends to p, times p minus one to the power one over three
+
+41
+00:03:07,346 --> 00:03:12,291
+minus alpha, times theta to the power one over three minus alpha, times D.
+
+42
+00:03:12,400 --> 00:03:16,112
+So every absolute moment of order at least two grows faster
+
+43
+00:03:16,212 --> 00:03:19,795
+than exponentially in time, with the same power of t, and
+
+44
+00:03:19,895 --> 00:03:23,220
+with a prefactor in p that the theorem gives exactly.
+
+45
+00:03:24,133 --> 00:03:28,065
+Or fix a positive time t, and let the moment order grow.
+
+46
+00:03:28,166 --> 00:03:30,826
+Then t sub p grows through p alone.
+
+47
+00:03:30,933 --> 00:03:34,127
+Since p times p minus one to the power one over
+
+48
+00:03:34,227 --> 00:03:38,051
+three minus alpha behaves like p to the power four minus
+
+49
+00:03:38,151 --> 00:03:42,257
+alpha over three minus alpha, the theorem gives display 1.7.
+
+50
+00:03:42,366 --> 00:03:47,287
+The logarithm of the expected p-th power of the absolute value, divided by
+
+51
+00:03:47,387 --> 00:03:51,358
+p raised to the power given by the ratio of four minus alpha
+
+52
+00:03:51,458 --> 00:03:55,700
+to three minus alpha, tends to theta to the power one over three
+
+53
+00:03:55,800 --> 00:03:59,907
+minus alpha, times t raised to the power given by the ratio of
+
+54
+00:04:00,007 --> 00:04:03,842
+four minus alpha minus beta to three minus alpha, times D.
+
+55
+00:04:03,949 --> 00:04:06,513
+The same constant D appears in both.
+
+56
+00:04:06,599 --> 00:04:09,091
+One limit, two asymptotics.
+
+57
+00:04:10,000 --> 00:04:11,820
+Look at the two exponents.
+
+58
+00:04:11,933 --> 00:04:14,630
+In time, the power is the ratio of four
+
+59
+00:04:14,730 --> 00:04:17,785
+minus alpha minus beta to three minus alpha.
+
+60
+00:04:17,883 --> 00:04:22,919
+In the moment order, it is the ratio of four minus alpha to three minus alpha.
+
+61
+00:04:23,016 --> 00:04:27,788
+The temporal decay index of the noise, beta, appears in the first.
+
+62
+00:04:27,883 --> 00:04:32,474
+In the second it cancels: p enters the scale t sub p with the power one
+
+63
+00:04:32,574 --> 00:04:37,562
+over four minus alpha minus beta, and raising t sub p to the power four minus
+
+64
+00:04:37,662 --> 00:04:43,047
+alpha minus beta over three minus alpha removes beta from the power of p minus one.
+
+65
+00:04:43,150 --> 00:04:46,842
+This is a reading of the displayed formulas, nothing more.
+
+66
+00:04:47,750 --> 00:04:50,650
+What happens when the noise does not depend on time?
+
+67
+00:04:50,750 --> 00:04:55,522
+The paper answers in Proposition 1.2, proved in Appendix B.
+
+68
+00:04:55,616 --> 00:04:59,818
+Setting beta equal to zero, the time exponent and the scale t sub
+
+69
+00:04:59,918 --> 00:05:03,988
+p agree with those of the static model of Balan, Chen and Chen.
+
+70
+00:05:04,100 --> 00:05:07,143
+The constants need a separate step, since the weight
+
+71
+00:05:07,243 --> 00:05:10,528
+in the variational problem requires beta to be positive.
+
+72
+00:05:10,616 --> 00:05:13,202
+The paper replaces the temporal factor by
+
+73
+00:05:13,302 --> 00:05:16,084
+one and solves the resulting static problem.
+
+74
+00:05:16,183 --> 00:05:20,935
+There the potential V f does not depend on time, so capital Phi of V f is
+
+75
+00:05:21,035 --> 00:05:26,318
+just the square root of lambda of V f, and the static constant is the supremum of
+
+76
+00:05:26,418 --> 00:05:30,771
+the square root of lambda of V f, minus half the squared norm of f.
+
+77
+00:05:31,683 --> 00:05:33,455
+Two steps solve it.
+
+78
+00:05:33,550 --> 00:05:36,858
+First, for a fixed test function g, the supremum over
+
+79
+00:05:36,958 --> 00:05:39,558
+f with norm at most r is computed with the
+
+80
+00:05:39,658 --> 00:05:43,674
+Cauchy Schwarz inequality, which is sharp here by approximation.
+
+81
+00:05:43,766 --> 00:05:48,948
+Second, a dilation of g, of the kind we met in the first episode, rescales the
+
+82
+00:05:49,048 --> 00:05:54,500
+two terms to match the normalization of M, and a final maximization over r gives a
+
+83
+00:05:54,600 --> 00:05:59,578
+closed form in terms of the variational constant M of Balan, Chen and Chen.
+
+84
+00:05:59,683 --> 00:06:03,789
+Multiplied by theta to the power one over three minus alpha,
+
+85
+00:06:03,889 --> 00:06:07,575
+it equals the constant in their Theorem 1.6, part one.
+
+86
+00:06:07,666 --> 00:06:10,859
+So, formally setting beta to zero in the main theorem,
+
+87
+00:06:10,959 --> 00:06:15,067
+with the constants compared through this separate static problem, the
+
+88
+00:06:15,167 --> 00:06:19,153
+formulas agree exactly with their conclusion, in one dimension, for
+
+89
+00:06:19,253 --> 00:06:22,446
+the covariance of absolute x to the power minus alpha.
+
+90
+00:06:23,350 --> 00:06:25,266
+That completes the series.
+
+91
+00:06:25,366 --> 00:06:29,415
+In six episodes we went from a string that grows, through a potential
+
+92
+00:06:29,515 --> 00:06:33,143
+that moves and the two bounds that pin its rate, to the random
+
+93
+00:06:33,243 --> 00:06:38,014
+wave equation, the moves that relate its moments to the note's deterministic wave
+
+94
+00:06:38,114 --> 00:06:41,802
+at large speed, at time one and the origin, and the constant D.
+
+95
+00:06:41,916 --> 00:06:46,282
+The note shows that, for each fixed potential satisfying its hypotheses,
+
+96
+00:06:46,382 --> 00:06:49,383
+a wave in a moving potential grows at a rate given
+
+97
+00:06:49,483 --> 00:06:53,600
+by freezing the potential and integrating the square root of lambda.
+
+98
+00:06:53,716 --> 00:06:57,670
+It also gives an upper bound with one speed threshold for a whole
+
+99
+00:06:57,770 --> 00:07:02,784
+family of potentials satisfying Hypothesis A with a common bound and time modulus.
+
+100
+00:07:02,883 --> 00:07:06,743
+The paper uses both results, the uniform upper bound and the
+
+101
+00:07:06,843 --> 00:07:10,769
+limit for a fixed potential, to identify the exact constant D
+
+102
+00:07:10,869 --> 00:07:15,125
+in the moment asymptotics of the hyperbolic Anderson model, in one
+
+103
+00:07:15,225 --> 00:07:18,887
+space dimension, with noise correlated in space and time.
+
+104
+00:07:19,000 --> 00:07:20,772
+Thank you for watching.
+
+105
+00:07:20,866 --> 00:07:25,014
+Both papers are by Raluca Balan, Le Chen and Jinxin Wang.

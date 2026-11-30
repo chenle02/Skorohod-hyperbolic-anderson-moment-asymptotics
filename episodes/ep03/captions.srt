@@ -1,0 +1,623 @@
+1
+00:00:05,000 --> 00:00:10,348
+In the last episode we met the main theorem of the note by Balan, Chen and Wang.
+
+2
+00:00:10,433 --> 00:00:16,334
+For each fixed potential satisfying Hypothesis A, with the wave started at height one and
+
+3
+00:00:16,434 --> 00:00:21,256
+at rest, the logarithm of the wave at time one and the origin, divided by
+
+4
+00:00:21,356 --> 00:00:25,909
+the speed R, tends to capital Phi of V as the speed goes to infinity.
+
+5
+00:00:26,016 --> 00:00:28,244
+The note proves this in two halves.
+
+6
+00:00:28,333 --> 00:00:33,475
+Section 3 proves the upper bound, and proves it uniformly, for all potentials
+
+7
+00:00:33,575 --> 00:00:38,241
+satisfying Hypothesis A with a common bound and a common time modulus.
+
+8
+00:00:38,333 --> 00:00:42,505
+Section 4 proves the lower bound, for each fixed potential.
+
+9
+00:00:42,600 --> 00:00:44,372
+Together they give the limit.
+
+10
+00:00:44,466 --> 00:00:48,182
+In this episode we follow both proofs, as mechanisms.
+
+11
+00:00:49,083 --> 00:00:52,237
+The upper bound starts by replacing the potential with
+
+12
+00:00:52,337 --> 00:00:54,527
+a larger one that is easier to handle.
+
+13
+00:00:54,616 --> 00:00:58,908
+Cut the time interval into m blocks of length h equal to one over m.
+
+14
+00:00:58,999 --> 00:01:02,939
+On each block, freeze the potential at the start of the
+
+15
+00:01:03,039 --> 00:01:06,171
+block and add w of h, the time modulus at h.
+
+16
+00:01:06,266 --> 00:01:09,944
+By the definition of the modulus, this raised staircase lies
+
+17
+00:01:10,044 --> 00:01:13,030
+above the true potential at every time and place.
+
+18
+00:01:13,116 --> 00:01:17,091
+A larger nonnegative potential gives a solution that is at least
+
+19
+00:01:17,191 --> 00:01:20,720
+as large, because no term of the Picard series decreases.
+
+20
+00:01:20,816 --> 00:01:24,196
+So the staircase problem bounds the true one from above.
+
+21
+00:01:25,099 --> 00:01:30,099
+To make the energy finite, the note replaces the initial height one, which is not
+
+22
+00:01:30,199 --> 00:01:34,758
+square integrable on the whole line, by a cutoff, equal to one on a window
+
+23
+00:01:34,858 --> 00:01:38,535
+wider than the interval from minus R to R, and zero far out.
+
+24
+00:01:38,649 --> 00:01:42,136
+By the light cone from the first episode, the value at time
+
+25
+00:01:42,236 --> 00:01:45,965
+one and the origin only sees the initial data on that interval.
+
+26
+00:01:46,049 --> 00:01:47,845
+So nothing is lost there.
+
+27
+00:01:47,949 --> 00:01:51,651
+Lemma 3.3 of the note puts both changes together: the true
+
+28
+00:01:51,751 --> 00:01:55,060
+solution at time one and the origin is at least one,
+
+29
+00:01:55,160 --> 00:01:58,337
+and at most the value of the new solution u there.
+
+30
+00:01:59,233 --> 00:02:04,389
+On block number i, the note uses an energy, display 3.6.
+
+31
+00:02:04,483 --> 00:02:09,279
+It has three parts: the square integral of the time derivative of u, divided
+
+32
+00:02:09,379 --> 00:02:13,852
+by R squared; the square integral of the space derivative of u; and the
+
+33
+00:02:13,952 --> 00:02:17,847
+integral of u squared against two lambda i plus eta minus V i.
+
+34
+00:02:17,949 --> 00:02:22,189
+Here V i is the raised frozen potential on that block, lambda
+
+35
+00:02:22,289 --> 00:02:25,889
+i is its lambda, and eta is a small positive number.
+
+36
+00:02:25,983 --> 00:02:30,155
+The variational formula for lambda is what makes this a good energy.
+
+37
+00:02:30,249 --> 00:02:33,745
+Applied to u at a fixed time, it says that the integral of
+
+38
+00:02:33,845 --> 00:02:38,147
+V i times u squared, minus the square integral of the space derivative,
+
+39
+00:02:38,247 --> 00:02:41,309
+is at most lambda i times the square integral of u.
+
+40
+00:02:41,416 --> 00:02:45,352
+So the energy is at least the time-derivative term plus the sum
+
+41
+00:02:45,452 --> 00:02:48,684
+of lambda i and eta, times the square integral of u.
+
+42
+00:02:48,783 --> 00:02:51,803
+It controls both u and its time derivative.
+
+43
+00:02:51,899 --> 00:02:54,271
+Now differentiate the energy in time.
+
+44
+00:02:54,366 --> 00:02:58,245
+Inside a block the raised frozen potential does not change,
+
+45
+00:02:58,345 --> 00:03:02,090
+and after an integration by parts only one term survives.
+
+46
+00:03:02,183 --> 00:03:06,011
+A Cauchy Schwarz step and the lower bound for the energy then
+
+47
+00:03:06,111 --> 00:03:09,746
+bound the derivative by two R times the square root of the
+
+48
+00:03:09,846 --> 00:03:13,675
+sum of lambda i and eta, all multiplied by the energy itself.
+
+49
+00:03:13,766 --> 00:03:18,000
+By Gronwall's inequality, across one block the energy is at most
+
+50
+00:03:18,100 --> 00:03:21,859
+its starting value times the exponential of two R h times
+
+51
+00:03:21,959 --> 00:03:25,042
+the square root of the sum of lambda i and eta.
+
+52
+00:03:25,133 --> 00:03:27,745
+That is display 3.10.
+
+53
+00:03:28,650 --> 00:03:32,392
+At the end of a block the raised frozen potential may change to
+
+54
+00:03:32,492 --> 00:03:36,662
+the next one, and the energy may change there, by a controlled factor.
+
+55
+00:03:36,750 --> 00:03:42,495
+By the time modulus, the raised frozen potentials of neighbouring blocks differ by
+
+56
+00:03:42,595 --> 00:03:46,274
+at most w of h, and by Lemma 3.1 so do their lambdas.
+
+57
+00:03:46,366 --> 00:03:50,989
+Since the square integral of u is at most the energy divided by eta,
+
+58
+00:03:51,089 --> 00:03:55,504
+the note shows that, at each joint, the new energy is at most the
+
+59
+00:03:55,604 --> 00:03:59,394
+old energy multiplied by one plus three w of h over eta.
+
+60
+00:03:59,483 --> 00:04:01,759
+That is display 3.11.
+
+61
+00:04:01,866 --> 00:04:04,238
+This factor does not depend on R.
+
+62
+00:04:04,333 --> 00:04:08,107
+For a fixed number of blocks, all the joints together cost a
+
+63
+00:04:08,207 --> 00:04:13,209
+constant factor, which disappears after taking the logarithm and dividing by R.
+
+64
+00:04:13,300 --> 00:04:18,216
+At time zero the energy of the cutoff is at most a constant times one plus R.
+
+65
+00:04:18,300 --> 00:04:21,711
+At time one, the value of u at the origin is controlled by
+
+66
+00:04:21,811 --> 00:04:25,223
+the energy: its square is at most two times the L two norm
+
+67
+00:04:25,323 --> 00:04:28,735
+of u times the L two norm of its space derivative, and the
+
+68
+00:04:28,835 --> 00:04:32,792
+squares of both norms are at most constant multiples of the energy.
+
+69
+00:04:32,900 --> 00:04:37,590
+Putting the blocks together gives an upper bound on the solution of the form: a
+
+70
+00:04:37,690 --> 00:04:42,381
+constant, times the square root of one plus R, times the exponential of R times
+
+71
+00:04:42,481 --> 00:04:46,384
+a Riemann sum of the square roots of the sums of lambda i and eta.
+
+72
+00:04:46,500 --> 00:04:51,379
+With the cutoff profile fixed once and for all, the constant depends only
+
+73
+00:04:51,479 --> 00:04:55,472
+on the bound B, the modulus w, the number of blocks and eta.
+
+74
+00:04:55,566 --> 00:04:59,474
+It does not depend on R, and it does not depend on the potential.
+
+75
+00:04:59,583 --> 00:05:01,859
+That is where the uniformity comes from.
+
+76
+00:05:02,766 --> 00:05:06,647
+Finally, Lemma 3.1 again compares each lambda i with lambda
+
+77
+00:05:06,747 --> 00:05:09,818
+of the true potential at any time of its block.
+
+78
+00:05:09,916 --> 00:05:14,057
+The Riemann sum is at most capital Phi of V plus an error,
+
+79
+00:05:14,157 --> 00:05:17,640
+the square root of the sum of two w of h and eta.
+
+80
+00:05:17,733 --> 00:05:21,840
+That error is small when eta is small and the blocks are
+
+81
+00:05:21,940 --> 00:05:26,573
+short, both chosen from epsilon before R is taken large, so the
+
+82
+00:05:26,673 --> 00:05:30,329
+threshold R zero depends only on B, w and epsilon.
+
+83
+00:05:30,416 --> 00:05:35,085
+This proves part two of Theorem 1.1, and taking the limit superior
+
+84
+00:05:35,185 --> 00:05:39,853
+as R tends to infinity for a fixed potential, then letting epsilon
+
+85
+00:05:39,953 --> 00:05:44,188
+go to zero, gives the upper half of part one, Corollary 3.4.
+
+86
+00:05:45,100 --> 00:05:47,448
+The lower bound needs a different tool.
+
+87
+00:05:47,550 --> 00:05:50,378
+First, a comparison from the cone.
+
+88
+00:05:50,483 --> 00:05:53,672
+Take two points of space and time, where the second
+
+89
+00:05:53,772 --> 00:05:56,767
+lies inside the forward light cone of the first.
+
+90
+00:05:56,866 --> 00:06:01,086
+Then the solution at the first point is at most the solution at the second.
+
+91
+00:06:01,183 --> 00:06:04,755
+This is Lemma 4.1, display 4.1.
+
+92
+00:06:04,866 --> 00:06:07,622
+The reason is Duhamel's formula again.
+
+93
+00:06:07,716 --> 00:06:12,226
+The backward cone of the earlier point lies inside the backward cone
+
+94
+00:06:12,326 --> 00:06:16,496
+of the later one, and the integrand, V times v, is nonnegative.
+
+95
+00:06:16,583 --> 00:06:21,355
+In particular, the solution is nondecreasing in time at a fixed position.
+
+96
+00:06:22,250 --> 00:06:27,334
+Now fix a bounded interval, from minus L to L, and cut time into blocks again.
+
+97
+00:06:27,433 --> 00:06:31,536
+On each block except the last, freeze the potential at the start
+
+98
+00:06:31,636 --> 00:06:36,133
+of the block and solve a Dirichlet eigenvalue problem on the interval:
+
+99
+00:06:36,233 --> 00:06:40,795
+the second derivative of psi plus the frozen potential times psi equals
+
+100
+00:06:40,895 --> 00:06:44,013
+lambda i L times psi, with psi zero at both ends.
+
+101
+00:06:44,116 --> 00:06:46,272
+That is display 4.2.
+
+102
+00:06:46,383 --> 00:06:50,451
+Here lambda i L is the largest Dirichlet eigenvalue, the same
+
+103
+00:06:50,551 --> 00:06:55,235
+variational formula, now with test functions that vanish at both ends.
+
+104
+00:06:55,333 --> 00:06:59,480
+Lemma 4.2 of the note shows that the eigenfunction can be taken
+
+105
+00:06:59,580 --> 00:07:04,401
+strictly positive inside the interval, with a nonzero slope at both ends.
+
+106
+00:07:04,500 --> 00:07:06,440
+Positivity is the point.
+
+107
+00:07:06,533 --> 00:07:10,953
+Use the eigenfunction as a weight, normalized to have integral one, and
+
+108
+00:07:11,053 --> 00:07:14,137
+measure the wave by its weighted average q i of t.
+
+109
+00:07:14,233 --> 00:07:17,894
+The note differentiates the weighted Duhamel formula twice in
+
+110
+00:07:17,994 --> 00:07:21,285
+time and integrates by parts against the eigenfunction.
+
+111
+00:07:21,383 --> 00:07:25,988
+Two boundary terms appear, and both are nonnegative, because the wave is positive
+
+112
+00:07:26,088 --> 00:07:29,299
+at the ends and because of the signs of the slopes there.
+
+113
+00:07:29,383 --> 00:07:34,779
+On the block, the potential differs from its frozen value by at most w of h.
+
+114
+00:07:34,866 --> 00:07:40,397
+The result is display 4.4: the second derivative of q i is at least R
+
+115
+00:07:40,497 --> 00:07:46,190
+squared, times the difference between lambda i L and w of h, times q i.
+
+116
+00:07:46,283 --> 00:07:49,047
+This inequality alone is not enough, since
+
+117
+00:07:49,147 --> 00:07:51,775
+a decaying exponential satisfies it too.
+
+118
+00:07:51,866 --> 00:07:55,230
+The second ingredient is monotonicity: by the
+
+119
+00:07:55,330 --> 00:07:58,078
+cone comparison, q i never decreases.
+
+120
+00:07:58,166 --> 00:08:01,738
+Together they give growth at least like a hyperbolic cosine.
+
+121
+00:08:01,850 --> 00:08:06,857
+Across one block, the value of the weighted average at the end is at least its
+
+122
+00:08:06,957 --> 00:08:12,815
+value at the start, multiplied by one half of the exponential whose exponent is the product
+
+123
+00:08:12,915 --> 00:08:16,809
+of R, h and mu i, where mu i is found this way: subtract w of
+
+124
+00:08:16,909 --> 00:08:21,262
+h from lambda i L, take the positive part, and then the square root.
+
+125
+00:08:21,366 --> 00:08:26,402
+When that positive part is zero, monotonicity alone gives the same bound.
+
+126
+00:08:26,500 --> 00:08:28,800
+That is display 4.5.
+
+127
+00:08:29,700 --> 00:08:32,392
+At each joint between weighted blocks the weight
+
+128
+00:08:32,492 --> 00:08:34,952
+changes, from one eigenfunction to the next.
+
+129
+00:08:35,050 --> 00:08:38,545
+Both are positive inside the interval, both vanish at
+
+130
+00:08:38,645 --> 00:08:41,598
+the ends, and both have nonzero slopes there.
+
+131
+00:08:41,683 --> 00:08:44,891
+So their ratio, the next weight divided by the current
+
+132
+00:08:44,991 --> 00:08:48,751
+weight, extends to a positive continuous function on the closed
+
+133
+00:08:48,851 --> 00:08:51,447
+interval, and it has a positive minimum c i.
+
+134
+00:08:51,550 --> 00:08:55,074
+That minimum is the fixed fraction from the last episode.
+
+135
+00:08:55,166 --> 00:08:58,690
+The new weighted average is at least c i times the old one.
+
+136
+00:08:58,783 --> 00:09:03,014
+For a fixed potential, a fixed interval and a fixed partition, c
+
+137
+00:09:03,114 --> 00:09:05,992
+i does not depend on R, so it drops out as R
+
+138
+00:09:06,092 --> 00:09:10,323
+tends to infinity, after taking the logarithm and dividing by R.
+
+139
+00:09:10,416 --> 00:09:15,908
+This is why the lower bound works on a bounded interval, as Remark 4.1 explains.
+
+140
+00:09:16,800 --> 00:09:19,340
+The last block is reserved for the cone.
+
+141
+00:09:19,450 --> 00:09:22,795
+Once R times h is at least L, the cone from time one
+
+142
+00:09:22,895 --> 00:09:26,838
+and the origin covers the whole interval at time one minus h.
+
+143
+00:09:26,933 --> 00:09:31,735
+By the cone comparison, the last weighted average, taken at time one minus h,
+
+144
+00:09:31,835 --> 00:09:35,809
+is at most the value of the solution at time one and the origin.
+
+145
+00:09:35,900 --> 00:09:38,512
+Then come the remaining limits, in order.
+
+146
+00:09:38,616 --> 00:09:41,119
+First take the limit inferior as R tends
+
+147
+00:09:41,219 --> 00:09:44,828
+to infinity, for fixed potential, interval and partition.
+
+148
+00:09:44,916 --> 00:09:48,089
+Then, as L grows, the Dirichlet values increase to
+
+149
+00:09:48,189 --> 00:09:51,296
+lambda of the frozen potential on the whole line.
+
+150
+00:09:51,383 --> 00:09:55,714
+Finally, as the blocks get short, the sum is at least capital Phi
+
+151
+00:09:55,814 --> 00:09:59,803
+of V minus two errors that vanish: the last block, at most h
+
+152
+00:09:59,903 --> 00:10:04,507
+times the square root of B, and the correction from the time modulus.
+
+153
+00:10:04,616 --> 00:10:09,268
+This gives the lower half of part one, and with the upper bound, the limit.
+
+154
+00:10:10,167 --> 00:10:12,827
+That completes our account of the main theorem.
+
+155
+00:10:12,933 --> 00:10:15,859
+In the next episode we turn to the second paper
+
+156
+00:10:15,959 --> 00:10:19,721
+and the random wave equation, the hyperbolic Anderson model.

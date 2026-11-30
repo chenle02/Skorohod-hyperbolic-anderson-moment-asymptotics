@@ -1,0 +1,17 @@
+This is episode 5 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. We follow how the main paper identifies the constant D, the limiting rate of the logarithm of the moment norm divided by R, for the hyperbolic Anderson model: a rescaling that turns large time and high moments into a large speed R; the moment comparison of Khoa Lê, which reduces the upper bound to the second moment; a smoothing of the noise that turns it into a potential, so that the second moment of the smoothed-noise wave equals the expected squared modulus of the note's deterministic wave with a random complex Gaussian potential (Proposition 4.4); an upper bound through the Cameron-Martin space and the Borell-Sudakov-Cirel'son theorem, which needs the note's uniform threshold; and a lower bound by tilting the noise, which uses the lower bound that follows from the note's limit for a fixed potential. The constant is D, the supremum over nonnegative smooth compactly supported controls f of Phi(V_f) minus half the squared weighted L2 norm of f; one may read it as a gain against a Gaussian price.
+
+The papers are not yet public; this series is shared for review.
+
+Narrated with a synthetic voice; the video was produced with AI assistance.
+
+Chapters:
+0:00 Four moves
+0:36 Rescaling
+1:41 The comparison of Khoa Lê
+2:16 A noise that can be a potential
+3:17 The second moment as a deterministic wave
+4:10 Upper bound: the Cameron–Martin space
+6:40 Lower bound: tilting the noise
+8:11 The constant D, and next
+
+Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

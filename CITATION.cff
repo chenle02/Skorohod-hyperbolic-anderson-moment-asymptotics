@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the colored-noise paper using the citation below."
+title: "Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime"
+authors:
+  - given-names: Raluca M.
+    family-names: Balan
+  - given-names: Le
+    family-names: Chen
+  - given-names: Jinxin
+    family-names: Wang
+doi: 10.48550/arXiv.2611.37647
+url: https://arxiv.org/abs/2611.37647
+date-released: "2026-11-27"
+preferred-citation:
+  type: article
+  title: "Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime"
+  authors:
+    - given-names: Raluca M.
+      family-names: Balan
+    - given-names: Le
+      family-names: Chen
+    - given-names: Jinxin
+      family-names: Wang
+  journal: arXiv
+  year: 2026
+  doi: 10.48550/arXiv.2611.37647
+  url: https://arxiv.org/abs/2611.37647

@@ -1,0 +1,587 @@
+1
+00:00:05,000 --> 00:00:08,716
+Picture a long string at rest, lifted to height one everywhere.
+
+2
+00:00:08,816 --> 00:00:12,146
+Now let it feel a force that, wherever the potential is
+
+3
+00:00:12,246 --> 00:00:15,700
+positive, pushes it further up wherever it is already up.
+
+4
+00:00:15,800 --> 00:00:18,988
+Under such a force the string can do more than wiggle.
+
+5
+00:00:19,083 --> 00:00:21,627
+It can grow, and how fast it grows depends
+
+6
+00:00:21,727 --> 00:00:24,335
+on the push it has collected from its past.
+
+7
+00:00:25,250 --> 00:00:28,342
+This series is about how fast such waves grow.
+
+8
+00:00:28,433 --> 00:00:33,133
+It explains two papers by Raluca Balan, Le Chen and Jinxin Wang.
+
+9
+00:00:33,233 --> 00:00:36,919
+The first three episodes are about a note on a deterministic
+
+10
+00:00:37,019 --> 00:00:40,453
+wave equation, with a potential that may change in time.
+
+11
+00:00:40,550 --> 00:00:44,092
+The last three are about a paper on a random wave equation,
+
+12
+00:00:44,192 --> 00:00:48,538
+the hyperbolic Anderson model, where the note's results are a key input.
+
+13
+00:00:48,633 --> 00:00:52,950
+In this episode we set up the equation, look at the simplest cases, and
+
+14
+00:00:53,050 --> 00:00:57,741
+meet the number that controls the growth for a potential that does not change
+
+15
+00:00:57,841 --> 00:01:01,661
+in time: the top of a spectrum, given by a variational formula.
+
+16
+00:01:02,550 --> 00:01:04,946
+Here is the equation the note studies.
+
+17
+00:01:05,033 --> 00:01:10,656
+The second time derivative of v equals R squared times the second space derivative of
+
+18
+00:01:10,756 --> 00:01:14,965
+v, plus R squared times v times a potential V of time and space.
+
+19
+00:01:15,050 --> 00:01:18,838
+Time runs from zero to one, and space is the whole line.
+
+20
+00:01:18,933 --> 00:01:21,257
+The number R is the speed of the wave.
+
+21
+00:01:21,366 --> 00:01:25,034
+The potential V is bounded, measurable and nonnegative.
+
+22
+00:01:25,133 --> 00:01:27,697
+The wave starts at height one, at rest.
+
+23
+00:01:27,783 --> 00:01:32,699
+The note works with the bounded mild solution, defined by Duhamel's formula.
+
+24
+00:01:32,783 --> 00:01:36,836
+The value of v at a point of space and time is one, plus R over
+
+25
+00:01:36,936 --> 00:01:42,043
+two times the integral of V times v over the backward light cone of that point.
+
+26
+00:01:42,133 --> 00:01:44,970
+The cone is the set of earlier points from which a
+
+27
+00:01:45,070 --> 00:01:47,673
+signal moving at speed at most R can reach it.
+
+28
+00:01:47,766 --> 00:01:50,716
+The first line writes this as R squared times
+
+29
+00:01:50,816 --> 00:01:53,834
+the wave kernel, integrated against V times v.
+
+30
+00:01:53,933 --> 00:01:58,248
+The kernel is constant inside the cone, equal to one divided
+
+31
+00:01:58,348 --> 00:02:01,633
+by the product of two and R, and zero outside.
+
+32
+00:02:01,733 --> 00:02:06,237
+That is why the second line has, at each earlier time, a spatial integral
+
+33
+00:02:06,337 --> 00:02:10,273
+over an interval, and the interval widens as we go back in time.
+
+34
+00:02:11,566 --> 00:02:14,528
+So the wave at a point collects, from its whole past
+
+35
+00:02:14,628 --> 00:02:17,826
+cone, the product of the potential with the wave itself.
+
+36
+00:02:17,916 --> 00:02:21,176
+Where V is positive, this feedback only adds.
+
+37
+00:02:22,067 --> 00:02:26,071
+Start with the simplest potential, a positive constant c.
+
+38
+00:02:26,167 --> 00:02:29,620
+A wave that starts at height one and at rest then stays
+
+39
+00:02:29,720 --> 00:02:33,302
+flat in space, and its height at time t is the hyperbolic
+
+40
+00:02:33,402 --> 00:02:36,339
+cosine of R times t times the square root of c.
+
+41
+00:02:36,433 --> 00:02:40,386
+At a fixed positive time t and for large R, this is about one
+
+42
+00:02:40,486 --> 00:02:44,637
+half of the exponential of R times t times the square root of c.
+
+43
+00:02:44,733 --> 00:02:49,985
+So the logarithm, divided by R, tends to t times the square root of c.
+
+44
+00:02:50,083 --> 00:02:53,847
+At time one, the growth rate in R is the square root of c.
+
+45
+00:02:54,750 --> 00:02:59,634
+The note iterates Duhamel's formula into a series, the Picard series, and every
+
+46
+00:02:59,734 --> 00:03:03,860
+term is nonnegative when V is, and no larger than the matching term
+
+47
+00:03:03,960 --> 00:03:07,898
+for the constant potential equal to the essential supremum of V.
+
+48
+00:03:07,983 --> 00:03:12,275
+That gives a first two-sided bound, Lemma 2.1 of the note.
+
+49
+00:03:12,367 --> 00:03:16,617
+The solution is never below one, and never above the hyperbolic cosine
+
+50
+00:03:16,717 --> 00:03:20,595
+for the constant potential equal to the essential supremum of V.
+
+51
+00:03:21,483 --> 00:03:26,575
+So if V is bounded by a number B, then for every speed R, the logarithm of
+
+52
+00:03:26,675 --> 00:03:32,399
+the solution at time one, divided by R, lies between zero and the square root of B.
+
+53
+00:03:32,483 --> 00:03:37,087
+The questions are whether it has a limit as R grows, and what that limit is.
+
+54
+00:03:37,183 --> 00:03:41,976
+For potentials that are smooth in space and continuous in time uniformly over
+
+55
+00:03:42,076 --> 00:03:46,107
+space, the note answers both, as we will see in the next episode.
+
+56
+00:03:47,000 --> 00:03:48,772
+The sign matters here.
+
+57
+00:03:48,867 --> 00:03:51,924
+With the opposite sign, a constant potential would
+
+58
+00:03:52,024 --> 00:03:54,767
+give a cosine instead of a hyperbolic cosine.
+
+59
+00:03:54,867 --> 00:03:57,815
+A cosine oscillates with bounded amplitude.
+
+60
+00:03:57,917 --> 00:04:00,780
+The note takes V nonnegative, the sign that
+
+61
+00:04:00,880 --> 00:04:04,777
+allows exponential growth, as the positive constant shows.
+
+62
+00:04:05,667 --> 00:04:07,799
+One more fact from the series.
+
+63
+00:04:07,900 --> 00:04:12,348
+The value at time one and the origin only depends on the potential in the
+
+64
+00:04:12,448 --> 00:04:16,584
+rectangle of times from zero to one and positions from minus R to R.
+
+65
+00:04:16,683 --> 00:04:19,247
+This is Remark 2.1 of the note.
+
+66
+00:04:19,333 --> 00:04:21,105
+The reason is the cone.
+
+67
+00:04:21,200 --> 00:04:26,292
+The term of order n in the series integrates over n earlier points in time order,
+
+68
+00:04:26,392 --> 00:04:30,844
+a chain, and each point must lie inside the light cone of the next one.
+
+69
+00:04:30,933 --> 00:04:33,315
+Adding up the steps, no point of the chain
+
+70
+00:04:33,415 --> 00:04:35,561
+can be farther from the origin than R.
+
+71
+00:04:35,650 --> 00:04:39,788
+Each such term carries R to the power two n, the wave kernels between
+
+72
+00:04:39,888 --> 00:04:44,334
+the points of the chain, and the product of the potential at those points.
+
+73
+00:04:44,450 --> 00:04:47,326
+As the speed grows, this window widens.
+
+74
+00:04:47,433 --> 00:04:49,775
+At a fast speed, more and more of the
+
+75
+00:04:49,875 --> 00:04:52,877
+line can contribute to the value at the origin.
+
+76
+00:04:53,767 --> 00:04:57,387
+Now let the potential depend on position but not on time.
+
+77
+00:04:57,483 --> 00:04:59,255
+Call it W of x.
+
+78
+00:04:59,350 --> 00:05:02,490
+Then a change of time turns speed into duration.
+
+79
+00:05:02,583 --> 00:05:05,303
+The solution with speed R at time t is the
+
+80
+00:05:05,403 --> 00:05:08,123
+solution with speed one at time R times t.
+
+81
+00:05:08,217 --> 00:05:11,789
+So large speed at time one is long time in disguise.
+
+82
+00:05:11,900 --> 00:05:17,099
+For W smooth, bounded and nonnegative, the note's main theorem, applied to
+
+83
+00:05:17,199 --> 00:05:21,753
+this case in its Remark 1.2, gives the long-time growth rate: the
+
+84
+00:05:21,853 --> 00:05:26,480
+logarithm of the solution at the origin, divided by time, tends to
+
+85
+00:05:26,580 --> 00:05:29,344
+the square root of a number lambda of W.
+
+86
+00:05:29,433 --> 00:05:31,205
+Why a square root?
+
+87
+00:05:31,300 --> 00:05:33,984
+Separation of variables explains it.
+
+88
+00:05:34,083 --> 00:05:38,054
+If a spatial shape is an eigenfunction with a positive eigenvalue
+
+89
+00:05:38,154 --> 00:05:42,376
+lambda, then the wave equation has a growing solution proportional to
+
+90
+00:05:42,476 --> 00:05:45,695
+the exponential of t times the square root of lambda.
+
+91
+00:05:45,783 --> 00:05:50,272
+A second time derivative gives a square root, where a heat equation, with
+
+92
+00:05:50,372 --> 00:05:55,427
+its first time derivative and the same spatial operator, would give lambda itself.
+
+93
+00:05:55,517 --> 00:05:58,177
+This is a motivation, not the proof.
+
+94
+00:05:58,283 --> 00:06:01,870
+The rate itself comes from the note's theorem, and lambda is
+
+95
+00:06:01,970 --> 00:06:05,311
+the top of the spectrum of the second derivative plus W.
+
+96
+00:06:05,400 --> 00:06:07,820
+The note's remark adds that the rate holds
+
+97
+00:06:07,920 --> 00:06:10,460
+even when no eigenfunction attains that top.
+
+98
+00:06:11,350 --> 00:06:17,346
+The note defines lambda of W by a variational formula, equation 1.4.
+
+99
+00:06:17,433 --> 00:06:22,088
+Take the supremum, over test functions g in the real Sobolev space H one
+
+100
+00:06:22,188 --> 00:06:26,645
+on the whole line, with square integral one, of the sum of two terms.
+
+101
+00:06:26,733 --> 00:06:30,473
+The first is the integral of W times g squared.
+
+102
+00:06:30,583 --> 00:06:34,491
+The second is minus the square integral of the derivative of g.
+
+103
+00:06:34,600 --> 00:06:36,732
+The first term is a reward.
+
+104
+00:06:36,833 --> 00:06:40,117
+It is large when g sits where W is large.
+
+105
+00:06:40,216 --> 00:06:45,252
+The second is a cost, the square integral of the slope, and it is subtracted.
+
+106
+00:06:45,350 --> 00:06:48,466
+The cost is large when g has a steep slope.
+
+107
+00:06:49,066 --> 00:06:52,585
+Here is a bump potential, as an illustration, with stretched
+
+108
+00:06:52,685 --> 00:06:55,782
+copies of one profile, each with square integral one.
+
+109
+00:06:55,866 --> 00:06:59,587
+A wide, flat test function pays almost no slope cost
+
+110
+00:06:59,687 --> 00:07:02,894
+but spends most of its mass where W is small.
+
+111
+00:07:02,983 --> 00:07:08,115
+A narrow, peaked one sits right on top of the bump but pays a large slope cost.
+
+112
+00:07:08,200 --> 00:07:11,532
+The examples show the trade-off between the two terms.
+
+113
+00:07:11,633 --> 00:07:14,149
+They do not identify the best choice.
+
+114
+00:07:15,050 --> 00:07:18,694
+Two facts from the note's Lemma 3.1 frame the number.
+
+115
+00:07:18,783 --> 00:07:22,996
+Lambda is never negative, because a very wide test function makes the
+
+116
+00:07:23,096 --> 00:07:26,747
+cost as small as we like while the reward stays nonnegative.
+
+117
+00:07:26,833 --> 00:07:29,805
+And lambda is never above the supremum of W,
+
+118
+00:07:29,905 --> 00:07:32,877
+because the reward is at most that supremum.
+
+119
+00:07:32,966 --> 00:07:37,570
+The same lemma gives a third fact, which the proofs use more than once.
+
+120
+00:07:37,666 --> 00:07:41,398
+If two bounded nonnegative potentials differ by at most some amount
+
+121
+00:07:41,498 --> 00:07:44,886
+everywhere, their lambdas differ by at most that same amount.
+
+122
+00:07:44,983 --> 00:07:49,035
+Lambda changes by at most the uniform change in the potential.
+
+123
+00:07:49,933 --> 00:07:53,505
+For a constant potential c, lambda equals c.
+
+124
+00:07:53,616 --> 00:07:58,556
+But no test function attains it, as Remark 4.1 of the note points out.
+
+125
+00:07:58,650 --> 00:08:03,494
+Wider and wider test functions approach the value, but none reaches it.
+
+126
+00:08:03,600 --> 00:08:07,295
+This is one reason the note's proof of the lower bound, as
+
+127
+00:08:07,395 --> 00:08:11,156
+we will see in episode 3, works on bounded intervals first.
+
+128
+00:08:12,050 --> 00:08:16,486
+The note's Remark 1.2 also mentions a related question, in which the
+
+129
+00:08:16,586 --> 00:08:20,422
+potential is a Gaussian noise that does not change in time.
+
+130
+00:08:20,516 --> 00:08:24,076
+For the stochastic wave equation in the Skorohod sense,
+
+131
+00:08:24,176 --> 00:08:27,736
+Balan, Chen and Chen obtained exact moment asymptotics.
+
+132
+00:08:27,833 --> 00:08:33,088
+For example, in one dimension with spatial covariance absolute x to the power minus
+
+133
+00:08:33,188 --> 00:08:37,540
+alpha, with alpha strictly between zero and one, and for a fixed p at
+
+134
+00:08:37,640 --> 00:08:42,379
+least two, they showed that the logarithm of the absolute moment of order p
+
+135
+00:08:42,479 --> 00:08:46,508
+grows with time like t raised to the power given by the ratio of
+
+136
+00:08:46,608 --> 00:08:51,541
+four minus alpha to three minus alpha, times an explicit variational constant.
+
+137
+00:08:51,633 --> 00:08:54,149
+This moment averages over the noise.
+
+138
+00:08:54,250 --> 00:08:58,105
+The note's results are used in the second paper of this series,
+
+139
+00:08:58,205 --> 00:09:01,998
+on the hyperbolic Anderson model, which we reach in episode 4.
+
+140
+00:09:02,883 --> 00:09:06,252
+For a potential that stands still, the rate from the
+
+141
+00:09:06,352 --> 00:09:09,455
+note's Remark 1.2 was the square root of lambda.
+
+142
+00:09:09,550 --> 00:09:12,186
+In the next episode the potential moves.
+
+143
+00:09:12,283 --> 00:09:16,623
+We will see what the note proves then for the rate at time one and the origin.
+
+144
+00:09:16,716 --> 00:09:20,273
+It holds for a fixed bounded nonnegative potential that is
+
+145
+00:09:20,373 --> 00:09:24,056
+smooth in space and continuous in time uniformly over space.
+
+146
+00:09:24,150 --> 00:09:27,048
+Hold the potential fixed at each moment, take the
+
+147
+00:09:27,148 --> 00:09:30,170
+square root of its lambda, and integrate over time.

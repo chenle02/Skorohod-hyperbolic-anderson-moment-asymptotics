@@ -1,0 +1,519 @@
+1
+00:00:05,000 --> 00:00:08,286
+In the last episode we met the hyperbolic Anderson model
+
+2
+00:00:08,386 --> 00:00:11,733
+in one space dimension, with the solution in the Skorohod
+
+3
+00:00:11,833 --> 00:00:15,724
+sense, and the constant that the earlier bounds left undetermined.
+
+4
+00:00:15,816 --> 00:00:21,260
+In this episode we follow how the paper by Balan, Chen and Wang identifies it.
+
+5
+00:00:21,350 --> 00:00:25,909
+There are four moves: a rescaling, a reduction of the upper bound to the second
+
+6
+00:00:26,009 --> 00:00:30,451
+moment, a smoothing of the noise that turns it into a potential for the upper
+
+7
+00:00:30,551 --> 00:00:35,170
+bound, and two bounds that bring in the deterministic wave equation of the note.
+
+8
+00:00:36,083 --> 00:00:38,623
+The first move is a change of scale.
+
+9
+00:00:38,733 --> 00:00:43,654
+The paper introduces a wave equation with speed R, display 3.1: the second
+
+10
+00:00:43,754 --> 00:00:48,880
+time derivative of U equals R squared times the second space derivative, plus
+
+11
+00:00:48,980 --> 00:00:52,409
+R to the power three halves times U times the noise.
+
+12
+00:00:52,516 --> 00:00:57,264
+The noise now sits in the multiplicative term, where the note has its potential.
+
+13
+00:00:57,349 --> 00:01:01,185
+Lemma 3.1 of the paper holds for every p at least two.
+
+14
+00:01:01,283 --> 00:01:03,127
+Write q for p minus one.
+
+15
+00:01:03,216 --> 00:01:07,632
+The solution at time t has the same law as this new solution at time
+
+16
+00:01:07,732 --> 00:01:12,282
+one and the origin, for the noise scaled down by the square root of q,
+
+17
+00:01:12,382 --> 00:01:16,998
+and for a speed R obtained as follows: raise the product of q and theta
+
+18
+00:01:17,098 --> 00:01:22,112
+to the reciprocal of three minus alpha, and multiply by t raised to the power
+
+19
+00:01:22,212 --> 00:01:26,828
+given by the ratio of four minus alpha minus beta to three minus alpha.
+
+20
+00:01:26,933 --> 00:01:30,112
+So large time and high moment order both become
+
+21
+00:01:30,212 --> 00:01:32,833
+one thing: a large speed R at time one.
+
+22
+00:01:32,933 --> 00:01:35,425
+That is exactly the regime of the note.
+
+23
+00:01:35,533 --> 00:01:40,209
+The paper then works with the logarithm of the moment norm, divided by R.
+
+24
+00:01:41,100 --> 00:01:44,168
+The second move concerns the upper bound only.
+
+25
+00:01:44,283 --> 00:01:49,495
+The paper uses a moment comparison principle due to Khoa Lê, from
+
+26
+00:01:49,595 --> 00:01:54,071
+2016, which is also Theorem B.1 of Balan, Chen and Chen.
+
+27
+00:01:54,166 --> 00:01:57,051
+For every p at least two, the p-th moment norm of
+
+28
+00:01:57,151 --> 00:02:00,827
+the solution with parameter theta is at most the second moment
+
+29
+00:02:00,927 --> 00:02:04,482
+norm of the solution with parameter p minus one times theta.
+
+30
+00:02:04,583 --> 00:02:06,667
+That is display 1.9.
+
+31
+00:02:06,766 --> 00:02:10,578
+The paper calls it a stronger form of hypercontractivity.
+
+32
+00:02:10,666 --> 00:02:12,942
+Its effect is that, for the upper bound,
+
+33
+00:02:13,042 --> 00:02:15,318
+it is enough to treat the second moment.
+
+34
+00:02:16,217 --> 00:02:19,597
+The third move makes the noise usable as a potential.
+
+35
+00:02:19,700 --> 00:02:24,760
+The noise itself is not a function: its covariance is infinite at the origin.
+
+36
+00:02:24,850 --> 00:02:28,446
+The paper writes each power as an integral of Gaussians.
+
+37
+00:02:28,550 --> 00:02:32,811
+For a positive rho and a nonzero v, the absolute value of v to
+
+38
+00:02:32,911 --> 00:02:37,453
+the power minus rho is the integral, over a positive scale a, of e
+
+39
+00:02:37,553 --> 00:02:41,674
+to the minus a v squared, against a weight depending on rho.
+
+40
+00:02:41,783 --> 00:02:44,995
+Keep only the scales between one over N and N.
+
+41
+00:02:45,100 --> 00:02:47,976
+The result is a bounded covariance Q N.
+
+42
+00:02:48,083 --> 00:02:52,283
+The Gaussian field with this covariance exists as a function of time and
+
+43
+00:02:52,383 --> 00:02:55,807
+space, and it can act as a potential for the wave equation.
+
+44
+00:02:55,900 --> 00:02:59,173
+For the upper bound, the paper proves its estimate first
+
+45
+00:02:59,273 --> 00:03:01,944
+for this smoothed noise, and then lets N grow.
+
+46
+00:03:02,033 --> 00:03:06,109
+The same representation gives the paper's link with a white noise.
+
+47
+00:03:06,200 --> 00:03:09,230
+Lemma 4.1 writes the original noise as a white
+
+48
+00:03:09,330 --> 00:03:12,292
+noise on a larger space, through an isometry.
+
+49
+00:03:12,383 --> 00:03:16,099
+This is the space in which the variational constant will live.
+
+50
+00:03:17,000 --> 00:03:20,596
+Here is the key identity, Proposition 4.4.
+
+51
+00:03:20,700 --> 00:03:25,042
+Take a complex Gaussian field Z N, whose real and imaginary parts are
+
+52
+00:03:25,142 --> 00:03:29,936
+independent copies of the smoothed noise, divided by the square root of two.
+
+53
+00:03:30,033 --> 00:03:33,577
+Then the second moment of the random wave with smoothed noise
+
+54
+00:03:33,677 --> 00:03:37,758
+equals the mean squared modulus of the note's deterministic wave, with
+
+55
+00:03:37,858 --> 00:03:40,805
+the random potential Z N over the square root of R.
+
+56
+00:03:40,916 --> 00:03:44,661
+The reason: the left side has the chaos expansion of episode
+
+57
+00:03:44,761 --> 00:03:48,250
+4, and the right side is the note's Picard series, whose
+
+58
+00:03:48,350 --> 00:03:52,480
+terms are orthogonal and whose moments follow from Wick's formula.
+
+59
+00:03:52,583 --> 00:03:56,464
+On both sides, the n-th term pairs n points of one chain with
+
+60
+00:03:56,564 --> 00:04:01,555
+n points of another, and summing over the pairings gives the same covariances.
+
+61
+00:04:01,666 --> 00:04:04,761
+So a question about a stochastic equation has become a
+
+62
+00:04:04,861 --> 00:04:09,198
+question about the note's deterministic equation with a Gaussian potential.
+
+63
+00:04:10,083 --> 00:04:13,886
+For the upper bound, the paper views Z N over the square root of R
+
+64
+00:04:13,986 --> 00:04:19,032
+as a Gaussian random element in the space of continuous complex functions on the window
+
+65
+00:04:19,132 --> 00:04:22,463
+of times from zero to one and positions from minus R to R.
+
+66
+00:04:22,566 --> 00:04:28,244
+Its Cameron Martin space, studied in Appendix A, consists of smooth shifts, written T R
+
+67
+00:04:28,344 --> 00:04:33,026
+of f, where f is a complex control in the space of the smoothed problem.
+
+68
+00:04:33,133 --> 00:04:36,467
+The Cameron Martin norm of a shift is the square root of
+
+69
+00:04:36,567 --> 00:04:40,209
+two R, times the smallest norm of a control that produces it.
+
+70
+00:04:41,099 --> 00:04:47,067
+The Borell Sudakov Cirel'son theorem, which the paper cites from Hairer's notes and numbers
+
+71
+00:04:47,167 --> 00:04:51,535
+as its Theorem 5.8, controls how far the field is from such shifts.
+
+72
+00:04:51,633 --> 00:04:54,496
+The capital Phi in that theorem is the standard
+
+73
+00:04:54,596 --> 00:04:57,965
+normal distribution function, not the rate of the note.
+
+74
+00:04:58,049 --> 00:05:01,405
+Lemma 5.9 turns it into a tail bound.
+
+75
+00:05:01,499 --> 00:05:04,334
+Consider the smallest norm of a control whose shift
+
+76
+00:05:04,434 --> 00:05:07,327
+is within the paper's chosen tolerance of the field.
+
+77
+00:05:07,416 --> 00:05:11,784
+For every positive a, the probability that this smallest norm is at
+
+78
+00:05:11,884 --> 00:05:14,852
+least a is at most e to the minus R a squared.
+
+79
+00:05:14,966 --> 00:05:19,282
+In particular, the smallest norm is finite with probability one.
+
+80
+00:05:20,166 --> 00:05:21,938
+Next comes a comparison.
+
+81
+00:05:22,033 --> 00:05:26,673
+Lemma 5.10 and Corollary 5.11 show that, on the event that the smallest
+
+82
+00:05:26,773 --> 00:05:31,479
+norm is finite, the absolute value of the wave with the random potential
+
+83
+00:05:31,579 --> 00:05:36,420
+is at most the wave with a nonnegative potential: the potential built from
+
+84
+00:05:36,520 --> 00:05:40,893
+the absolute value of that control, with the tolerance added to it.
+
+85
+00:05:40,999 --> 00:05:44,595
+To this nonnegative potential the note's upper bound applies.
+
+86
+00:05:44,699 --> 00:05:49,399
+But the control is random: it can depend on the realization and on the speed.
+
+87
+00:05:49,499 --> 00:05:53,691
+For controls in a fixed ball, this is where the uniform part of
+
+88
+00:05:53,791 --> 00:05:58,255
+the note is needed: Theorem 4.8 of the paper, which is Theorem 1.1,
+
+89
+00:05:58,355 --> 00:06:02,887
+part two, of the note, gives one speed threshold for the whole ball.
+
+90
+00:06:02,999 --> 00:06:07,339
+Larger controls are handled by the crude exponential bound of the note.
+
+91
+00:06:07,433 --> 00:06:11,677
+The tail bound then controls the expectation over all control norms.
+
+92
+00:06:12,566 --> 00:06:17,829
+Balancing the rate capital Phi of the cutoff potential V f against the Gaussian
+
+93
+00:06:17,929 --> 00:06:23,124
+term gives Theorem 5.2: for the smoothed noise, the limit superior, as R tends
+
+94
+00:06:23,224 --> 00:06:27,944
+to infinity, of the logarithm of the second moment norm divided by R is
+
+95
+00:06:28,044 --> 00:06:31,474
+at most a constant D N, a supremum of the same form.
+
+96
+00:06:31,583 --> 00:06:35,365
+Removing the cutoff, as N grows, gives Theorem
+
+97
+00:06:35,465 --> 00:06:39,163
+5.1: the same asymptotic upper bound, with D.
+
+98
+00:06:40,050 --> 00:06:44,378
+For the lower bound, the paper works with the original noise,
+
+99
+00:06:44,478 --> 00:06:48,590
+and uses a basic fact of Malliavin calculus, display 1.11.
+
+100
+00:06:48,683 --> 00:06:52,495
+Pair the solution with a Gaussian exponential weight, the Wick
+
+101
+00:06:52,595 --> 00:06:56,407
+exponential, in a direction h, and apply Hoelder's inequality.
+
+102
+00:06:56,500 --> 00:07:01,635
+For p at least two, the p-th moment norm is at least the pairing, times e to
+
+103
+00:07:01,735 --> 00:07:07,008
+the minus the squared norm of h divided by the product of two and p minus one.
+
+104
+00:07:07,116 --> 00:07:08,984
+The pairing has a closed form.
+
+105
+00:07:09,083 --> 00:07:13,889
+For a nonnegative smooth control f with compact support on the larger space,
+
+106
+00:07:13,989 --> 00:07:17,504
+and h equal to f times the square root of the product of
+
+107
+00:07:17,604 --> 00:07:21,312
+R and p minus one, the proof of the paper's own Theorem 7.2
+
+108
+00:07:21,412 --> 00:07:26,735
+shows that the expectation of the solution, weighted by this exponential, equals the
+
+109
+00:07:26,835 --> 00:07:31,447
+note's deterministic wave with potential V f, at time one and the origin.
+
+110
+00:07:31,550 --> 00:07:36,014
+So the p-th moment norm is at least the note's solution with potential V
+
+111
+00:07:36,114 --> 00:07:39,754
+f, times e to the minus R times half the squared norm of f.
+
+112
+00:07:39,850 --> 00:07:44,375
+For this fixed control f, Theorem 4.9 of the paper, the lower bound
+
+113
+00:07:44,475 --> 00:07:50,106
+that follows from the note's Theorem 1.1, part one, bounds the deterministic wave's
+
+114
+00:07:50,206 --> 00:07:53,766
+lower limiting rate from below by capital Phi of V f.
+
+115
+00:07:53,866 --> 00:07:58,632
+For the stochastic moment, the lower bound is then capital Phi of V f minus
+
+116
+00:07:58,732 --> 00:08:03,174
+half the squared norm of f, for every such f, and so for the supremum.
+
+117
+00:08:03,283 --> 00:08:07,290
+This lower bound is the same for every p at least two, which is
+
+118
+00:08:07,390 --> 00:08:11,007
+what the paper uses to get one limit in t and p together.
+
+119
+00:08:11,900 --> 00:08:14,272
+Both bounds meet at the same constant.
+
+120
+00:08:14,366 --> 00:08:19,541
+D is the supremum, over nonnegative smooth functions f with compact support on that
+
+121
+00:08:19,641 --> 00:08:23,673
+larger space, of capital Phi of V f minus one half of the squared
+
+122
+00:08:23,773 --> 00:08:26,914
+norm of f, in the weighted L two norm of the space.
+
+123
+00:08:27,016 --> 00:08:30,316
+One way to read the two terms: the first is a gain, the
+
+124
+00:08:30,416 --> 00:08:34,271
+growth rate of the note's wave in the potential V f; the second,
+
+125
+00:08:34,371 --> 00:08:38,412
+half the squared norm of f, is a Gaussian price for that direction.
+
+126
+00:08:38,516 --> 00:08:42,472
+The paper shows that D is finite, and that it is positive.
+
+127
+00:08:42,583 --> 00:08:46,925
+For positivity it uses the second-moment lower bound of Balan
+
+128
+00:08:47,025 --> 00:08:51,003
+and Conus, their Theorem 7.2, cited in the introduction.
+
+129
+00:08:51,100 --> 00:08:55,669
+In the next and last episode we put the pieces together: the main theorem,
+
+130
+00:08:55,769 --> 00:09:00,528
+its two asymptotics, and what happens when the noise stops depending on time.

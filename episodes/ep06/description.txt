@@ -1,0 +1,16 @@
+This is episode 6, the last of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. For the hyperbolic Anderson model in one space dimension, with Gaussian noise of covariance |t - s|^(-beta) |x - y|^(-alpha), alpha and beta in (0, 1), theta positive, initial displacement one and initial velocity zero, and the solution in the Skorohod sense, the main theorem says: with t_p = (p - 1)^(1/(4 - alpha - beta)) t, the logarithm of the p-th moment norm of the solution, divided by t_p^((4 - alpha - beta)/(3 - alpha)), tends to theta^(1/(3 - alpha)) D, with D finite and positive, jointly as t_p tends to infinity over p at least 2 and t positive (Theorem 1.1). Fixing p gives the large-time asymptotics; fixing t gives the high-moment asymptotics, with the same constant D. Formally setting beta = 0 recovers the time-independent result of Balan, Chen and Chen in one dimension, with the constants compared through a separate static problem (Proposition 1.2 and Appendix B).
+
+The papers are not yet public; this series is shared for review.
+
+Narrated with a synthetic voice; the video was produced with AI assistance.
+
+Chapters:
+0:00 The theorem
+1:25 How the pieces fit
+2:34 Large time
+3:24 High moments
+4:10 Reading the exponents
+4:47 Noise that does not change in time
+6:23 Two papers, one constant
+
+Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

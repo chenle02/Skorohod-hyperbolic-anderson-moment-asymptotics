@@ -1,0 +1,17 @@
+This is episode 4 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. We meet the hyperbolic Anderson model in one space dimension, u_tt = u_xx + sqrt(theta) u W-dot, with a Gaussian noise whose covariance kernel is |t - s|^(-beta) |x - y|^(-alpha), alpha and beta in (0, 1), and the solution in the Skorohod sense. The paper asks for the exact asymptotics of the p-th absolute moment when t or p is large. We review what was known, as the paper credits it: Dalang and Mueller, with the Feynman-Kac-type representation of Dalang, Mueller and Tribe; the upper bound of Balan (2012) by Wiener chaos and hypercontractivity; the lower bound of Balan and Conus for the second moment; Xia Chen's work on the Stratonovich first moment; and the time-independent exact asymptotics of Balan, Chen and Chen. For the Skorohod model with noise correlated in both space and time, the sharp leading coefficient of the logarithmic growth was the missing piece.
+
+The papers are not yet public; this series is shared for review.
+
+Narrated with a synthetic voice; the video was produced with AI assistance.
+
+Chapters:
+0:00 From the note to the paper
+0:44 The equation
+1:43 What a solution means
+2:28 Chaos and the Picard series
+3:36 The question
+4:03 What was known
+6:40 The missing constant
+7:28 The plan, and next
+
+Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

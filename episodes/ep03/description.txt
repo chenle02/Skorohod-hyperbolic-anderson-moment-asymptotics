@@ -1,0 +1,17 @@
+This is episode 3 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. We follow the two proofs of the note's main theorem. The upper bound (Section 3) freezes the potential on a time mesh, raises it by the time modulus, cuts off the initial data using the light cone, and controls an energy built from the frozen lambdas. Within the family of potentials satisfying Hypothesis A with a common bound B and a common time modulus w, its constants depend neither on the speed R nor on the individual potential, which gives one threshold for that whole family. The lower bound (Section 4) measures the wave by weighted averages against positive Dirichlet eigenfunctions on a bounded interval, keeps a fraction independent of R when the weight changes, and reaches the origin through the light cone.
+
+The papers are not yet public; this series is shared for review.
+
+Narrated with a synthetic voice; the video was produced with AI assistance.
+
+Chapters:
+0:00 Two halves
+0:49 A staircase above the potential
+1:59 A bound on the energy
+3:28 Joints and the end point
+5:45 The cone gives monotonicity
+6:22 Weights that do not change sign
+8:29 Changing weights
+10:10 What was used, and next
+
+Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

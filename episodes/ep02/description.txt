@@ -1,0 +1,17 @@
+This is episode 2 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. The potential of the wave equation v_tt = R^2 (v_xx + V v), started at height one and at rest, now depends on time. For a nonnegative, bounded potential that is smooth in space and continuous in time uniformly over space (Hypothesis A), the note proves that the logarithm of the solution at time one and the origin, divided by R, tends to Phi(V), the time integral of sqrt(lambda(V(t, .))): freeze the potential at each time, take the rate of the frozen problem, and integrate (Theorem 1.1(i)). It also proves an upper estimate with one speed threshold for all such potentials with a common bound and time modulus (Theorem 1.1(ii)). We compare with Olver's approximation for a potential of time only and with the heat-equation result of Chen, Hu, Song and Xing.
+
+The papers are not yet public; this series is shared for review.
+
+Narrated with a synthetic voice; the video was produced with AI assistance.
+
+Chapters:
+0:00 Where we are
+0:40 The assumptions
+1:37 Freeze and integrate
+2:56 Why it is not obvious
+5:02 A potential of time only
+6:43 The heat equation
+8:08 One threshold for many potentials
+9:16 Next
+
+Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).
