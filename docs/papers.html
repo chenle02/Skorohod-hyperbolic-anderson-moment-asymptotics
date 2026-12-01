@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The colored-noise paper arXiv:2611.37647 (abstract, main theorem, arXiv links and version 1 checksums) and the companion note arXiv:2611.38873 on wave equations with time-dependent potentials.">
+  <title>Papers · Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="canonical" href="https://chenle02.github.io/Skorohod-hyperbolic-anderson-moment-asymptotics/papers.html">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="./"><img src="assets/logo.svg" width="40" height="40" alt=""><span>Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</span></a>
+    <span class="tagline">Skorohod case · a series of work by Raluca M. Balan, Le Chen and Jinxin Wang · papers · Lean companion · videos</span>
+  </header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Start</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+</ul>
+<p class="group">Results</p>
+<ul>
+<li><a href="papers.html" aria-current="page">Papers</a></li>
+<li><a href="lean.html">Lean companion</a></li>
+</ul>
+<p class="group">Explain and cite</p>
+<ul>
+<li><a href="episodes.html">Growing waves (videos)</a></li>
+<li><a href="cite.html">Cite and license</a></li>
+</ul>
+<p class="group">Elsewhere</p>
+<ul>
+<li><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a></li>
+<li><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+</ul></nav>
+    <main id="content">
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Start</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+</ul>
+<p class="group">Results</p>
+<ul>
+<li><a href="papers.html" aria-current="page">Papers</a></li>
+<li><a href="lean.html">Lean companion</a></li>
+</ul>
+<p class="group">Explain and cite</p>
+<ul>
+<li><a href="episodes.html">Growing waves (videos)</a></li>
+<li><a href="cite.html">Cite and license</a></li>
+</ul>
+<p class="group">Elsewhere</p>
+<ul>
+<li><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a></li>
+<li><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+</ul></nav></details>
+<section class="hero">
+<p class="eyebrow">Papers</p>
+<h1>Papers in the series</h1>
+</section>
+
+<h2 id="colored-noise">Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime</h2>
+<p>Raluca M. Balan, Le Chen and Jinxin Wang. Preprint,
+<a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647v1</a> (November 2026).
+MSC 2020: Primary 60H15; Secondary 35R60.</p>
+
+<h3 id="abstract">Abstract</h3>
+<blockquote><p>In this article, we study the hyperbolic Anderson model in dimension d = 1, driven by a
+Gaussian noise which is colored in space and time, with covariance
+<span class="formula">Q(t, x) = |t|<sup>−β</sup>|x|<sup>−α</sup></span> for some α, β ∈ (0, 1).
+The solution is interpreted in the Skorohod sense. We establish the exact moment asymptotics of the
+L<sup>p</sup>(Ω)-norm ‖u(t, x)‖<sub>p</sub> of the solution u. More precisely, we show that
+‖u(t, x)‖<sub>p</sub> grows super-exponentially at the speed
+<span class="formula">t<sub>p</sub><sup>(4−α−β)/(3−α)</sup></span>, when
+<span class="formula">t<sub>p</sub> = (p − 1)<sup>1/(4−α−β)</sup> t</span> goes to infinity. For this, we use a connection with a
+deterministic wave equation and a Cameron-Martin space.</p></blockquote>
+<p class="note">Keywords: stochastic partial differential equations, hyperbolic Anderson model,
+Malliavin calculus, wave equation, Cameron-Martin space.</p>
+
+<h3 id="main-theorem">The main theorem</h3>
+<p>Let <span class="formula">t<sub>p</sub> = (p − 1)<sup>1/(4−α−β)</sup> t</span>. Theorem 1.1 of the paper states that there exists a constant
+D ∈ (0, ∞) such that</p>
+<p class="display">lim<sub>t<sub>p</sub>→∞</sub> t<sub>p</sub><sup>−(4−α−β)/(3−α)</sup> log ‖u<sub>θ</sub>(t, x)‖<sub>p</sub> = θ<sup>1/(3−α)</sup> D,&emsp;(1.9)</p>
+<p>where t<sub>p</sub> → ∞ jointly over p ≥ 2 and t &gt; 0. In particular,</p>
+<p class="display">lim<sub>p→∞</sub> p<sup>−(4−α)/(3−α)</sup> log E|u<sub>θ</sub>(t, x)|<sup>p</sup> = θ<sup>1/(3−α)</sup> t<sup>(4−α−β)/(3−α)</sup> D, for every t &gt; 0,&emsp;(1.10)</p>
+<p class="display">lim<sub>t→∞</sub> t<sup>−(4−α−β)/(3−α)</sup> log E|u<sub>θ</sub>(t, x)|<sup>p</sup> = p(p − 1)<sup>1/(3−α)</sup> θ<sup>1/(3−α)</sup> D, for every p ≥ 2.&emsp;(1.11)</p>
+<p>The constant D is given by a variational formula over controls; see the paper and the
+<a href="lean.html#theorem-1-1">Lean companion</a>.</p>
+
+<h3 id="materials">Where to get the paper</h3>
+<p>The paper is distributed by arXiv: <a href="https://arxiv.org/abs/2611.37647v1">abstract page</a>, <a href="https://arxiv.org/pdf/2611.37647v1">PDF</a>, <a href="https://arxiv.org/src/2611.37647v1">TeX source</a>. The Lean companion cites the printed numbers of version 1; <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/manuscript/README.md">manuscript/README.md</a> gives the SHA-256 checksums that identify that version.</p>
+
+<h2 id="wave-note">Exact exponential growth for one-dimensional wave equations with time-dependent potentials</h2>
+<p>Raluca M. Balan, Le Chen and Jinxin Wang. <a href="https://arxiv.org/abs/2611.38873v1">arXiv:2611.38873v1</a> (<a href="https://arxiv.org/pdf/2611.38873v1">PDF</a>, <a href="https://arxiv.org/src/2611.38873v1">TeX source</a>; version 1 checksums in <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/manuscript/README.md">manuscript/README.md</a>). The note studies the deterministic wave equation
+<span class="formula">v<sub>tt</sub> = R<sup>2</sup>(v<sub>xx</sub> + V v)</span>, started at height one and at
+rest, as the speed R becomes large. The colored-noise paper uses its growth estimates.
+Episodes 1 to 3 of <a href="episodes.html">Growing waves</a> describe it.</p>
+    </main>
+  </div>
+  <footer>
+    <p>Raluca M. Balan, Le Chen and Jinxin Wang · Lean companion Apache-2.0 ·
+    <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a> ·
+    <a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647v1</a></p>
+  </footer>
+</body>
+</html>

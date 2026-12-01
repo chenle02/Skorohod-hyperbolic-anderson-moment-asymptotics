@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Moment asymptotics for the one-dimensional hyperbolic Anderson model in the Skorohod regime: a series of work by Raluca M. Balan, Le Chen and Jinxin Wang, a Lean companion that proves Theorem 1.1 conditional on named premises, and the Growing waves video series.">
+  <title>Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="canonical" href="https://chenle02.github.io/Skorohod-hyperbolic-anderson-moment-asymptotics/">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="./"><img src="assets/logo.svg" width="40" height="40" alt=""><span>Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</span></a>
+    <span class="tagline">Skorohod case · a series of work by Raluca M. Balan, Le Chen and Jinxin Wang · papers · Lean companion · videos</span>
+  </header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Start</p>
+<ul>
+<li><a href="index.html" aria-current="page">Home</a></li>
+</ul>
+<p class="group">Results</p>
+<ul>
+<li><a href="papers.html">Papers</a></li>
+<li><a href="lean.html">Lean companion</a></li>
+</ul>
+<p class="group">Explain and cite</p>
+<ul>
+<li><a href="episodes.html">Growing waves (videos)</a></li>
+<li><a href="cite.html">Cite and license</a></li>
+</ul>
+<p class="group">Elsewhere</p>
+<ul>
+<li><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a></li>
+<li><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+</ul></nav>
+    <main id="content">
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Start</p>
+<ul>
+<li><a href="index.html" aria-current="page">Home</a></li>
+</ul>
+<p class="group">Results</p>
+<ul>
+<li><a href="papers.html">Papers</a></li>
+<li><a href="lean.html">Lean companion</a></li>
+</ul>
+<p class="group">Explain and cite</p>
+<ul>
+<li><a href="episodes.html">Growing waves (videos)</a></li>
+<li><a href="cite.html">Cite and license</a></li>
+</ul>
+<p class="group">Elsewhere</p>
+<ul>
+<li><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a></li>
+<li><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+</ul></nav></details>
+<section class="hero">
+<p class="eyebrow">A series of work in stochastic partial differential equations · Raluca M. Balan, Le Chen and Jinxin Wang</p>
+<h1>Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</h1>
+<p class="lead">For the Skorohod (Itô–Wick) solution: the sharp constant for large-time and high-moment growth of the one-dimensional stochastic wave equation with space-time colored noise, in the Skorohod regime.</p>
+</section>
+
+<p>We study the hyperbolic Anderson model in one space dimension,</p>
+<p class="display">∂<sub>t</sub><sup>2</sup>u = ∂<sub>x</sub><sup>2</sup>u + √θ u Ẇ, u(0, x) = 1, ∂<sub>t</sub>u(0, x) = 0,</p>
+<p>driven by a Gaussian noise Ẇ with covariance <span class="formula">|t − s|<sup>−β</sup> |x − y|<sup>−α</sup></span>, where
+α, β ∈ (0, 1) and θ &gt; 0, and the solution is understood in the Skorohod sense. The
+colored-noise paper identifies the sharp constant D that governs both the large-time and the
+high-moment growth of ‖u(t, x)‖<sub>p</sub>. Its proof uses the growth estimates of a companion
+note on a deterministic wave equation with a time-dependent potential.</p>
+
+
+<aside class="boundary" aria-label="Related work: the Stratonovich case">
+<p><strong>The Stratonovich case</strong> is treated separately, in Le Chen, <em>Stratonovich Waves Driven by Space-Time Gaussian Noise</em> (<a href="https://arxiv.org/abs/2611.23014">arXiv:2611.23014</a>): <a href="https://chenle02.github.io/stratonovich-ham-second-moment/">site</a> · <a href="https://github.com/chenle02/stratonovich-ham-second-moment">repository</a> · <a href="https://github.com/chenle02/stratonovich-ham-second-moment-lean">Lean companion</a>.</p>
+</aside>
+
+<p class="actions"><a class="button" href="papers.html">The papers</a>
+<a class="button secondary" href="lean.html">Lean companion</a>
+<a class="button secondary" href="episodes.html">Growing waves (videos)</a></p>
+<p class="pills"><a class="pill" href="https://arxiv.org/abs/2611.37647v1">arXiv 2611.37647v1</a>
+<a class="pill" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/lean-toolchain">Lean v4.35.0</a>
+<a class="pill" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/LICENSE">Lean code Apache-2.0</a></p>
+
+<h2 id="papers">The papers</h2>
+<table>
+<thead><tr><th>Paper</th><th>Preprint</th><th>Materials</th></tr></thead>
+<tbody>
+<tr><td><em>Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime</em></td><td><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647v1</a></td><td><a href="papers.html#colored-noise">Abstract, PDF and source</a></td></tr>
+<tr><td><em>Exact exponential growth for one-dimensional wave equations with time-dependent potentials</em></td><td><a href="https://arxiv.org/abs/2611.38873v1">arXiv:2611.38873v1</a></td><td><a href="papers.html#wave-note">Abstract, PDF and source</a></td></tr>
+</tbody>
+</table>
+
+<h2 id="status">What Lean checks, and what it does not</h2>
+<div class="boundary">
+<p>The Lean theorem <code>SWEColored.WaveMomentModel.theoremOneOne'''</code> proves Theorem 1.1 of the
+colored-noise paper <strong>conditional on <!--s:lean.premise_count-->9<!--/s--> named premises</strong>.
+Under these premises it defines the constant D concretely, proves that the objective range is
+nonempty and bounded above and that D &gt; 0, and derives the joint limit (1.9) and the
+raw-moment limits (1.10) and (1.11).</p>
+<p><strong>The premises are inputs, not theorems.</strong> The Lean model takes the stochastic
+variables and Wiener maps as data. No Skorohod solution is constructed in Lean.</p>
+<p><a href="lean.html#theorem-1-1">The exact statement and the list of premises</a></p>
+</div>
+
+<div class="cards">
+<div class="card"><h3><a href="papers.html">Papers</a></h3><p>Abstract, main theorem, arXiv links with the version 1 checksums, for both papers.</p></div>
+<div class="card"><h3><a href="lean.html">Lean companion</a></h3><p>The conditional Theorem 1.1, the coverage map, how to build, and the axioms.</p></div>
+<div class="card"><h3><a href="episodes.html">Growing waves</a></h3><p>A video series that grows with the work; six episodes so far, on the first two papers, with descriptions and captions.</p></div>
+<div class="card"><h3><a href="cite.html">Cite and license</a></h3><p>BibTeX, citation metadata, and the licenses of the paper and the Lean code.</p></div>
+</div>
+    </main>
+  </div>
+  <footer>
+    <p>Raluca M. Balan, Le Chen and Jinxin Wang · Lean companion Apache-2.0 ·
+    <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a> ·
+    <a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647v1</a></p>
+  </footer>
+</body>
+</html>

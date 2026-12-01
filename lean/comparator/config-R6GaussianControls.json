@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Audit.R6GaussianControls.Challenge",
+  "solution_module": "Audit.R6GaussianControls.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEGaussianTiltControls.wrong_mean_norm",
+    "SWECompanionAudit.SWEGaussianTiltControls.signed_observable_consumer"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

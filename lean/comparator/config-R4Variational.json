@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Audit.R4Variational.Challenge",
+  "solution_module": "Audit.R4Variational.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.form_integrable_le",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.forms_bddAbove",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.rayleigh_le",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.form_le_add_of_ae_sub_le",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.rayleigh_le_add_of_ae_sub_le",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.rayleigh_lipschitz",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.rayleigh_nonneg",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.rayleigh_zero",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.sqrt_positive_part_lower",
+    "SWECompanionAudit.SWEExactMomentsR4.Variational.rayleigh_sqrt_lipschitz"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

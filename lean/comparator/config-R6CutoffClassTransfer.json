@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Audit.R6CutoffClassTransfer.Challenge",
+  "solution_module": "Audit.R6CutoffClassTransfer.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6CutoffTransfer.two_class_cutoff_to_uniform"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

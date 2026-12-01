@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Audit.R5CriticalControl.Challenge",
+  "solution_module": "Audit.R5CriticalControl.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER5.critical_exp_lintegral",
+    "SWECompanionAudit.SWER5.critical_exp_not_integrable",
+    "SWECompanionAudit.SWER5.critical_probability",
+    "SWECompanionAudit.SWER5.critical_max_tail",
+    "SWECompanionAudit.SWER5.critical_max_lintegral",
+    "SWECompanionAudit.SWER5.critical_max_not_integrable",
+    "SWECompanionAudit.SWER5.critical_max_fixture",
+    "SWECompanionAudit.SWER5.critical_radius_square",
+    "SWECompanionAudit.SWER5.critical_radius_tail",
+    "SWECompanionAudit.SWER5.critical_radius_not_integrable",
+    "SWECompanionAudit.SWER5.critical_radius_fixture",
+    "SWECompanionAudit.SWER5.critical_extension_rejected"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

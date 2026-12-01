@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Audit.R4Partition.Challenge",
+  "solution_module": "Audit.R4Partition.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR4.Partition.weighted_upper_integral",
+    "SWECompanionAudit.SWEExactMomentsR4.Partition.integral_lower_weighted",
+    "SWECompanionAudit.SWEExactMomentsR4.Partition.upper_spectral_integral",
+    "SWECompanionAudit.SWEExactMomentsR4.Partition.lower_spectral_integral"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

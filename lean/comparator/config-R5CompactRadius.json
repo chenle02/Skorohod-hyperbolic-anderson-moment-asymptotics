@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Audit.R5CompactRadius.Challenge",
+  "solution_module": "Audit.R5CompactRadius.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWERadiusCompact.rieszWeak_continuous",
+    "SWECompanionAudit.SWERadiusCompact.weak_ball_compact",
+    "SWECompanionAudit.SWERadiusCompact.image_ball_closed",
+    "SWECompanionAudit.SWERadiusCompact.image_ball_compact",
+    "SWECompanionAudit.SWERadiusCompact.approximation_sublevel_closed"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Audit.R5FeatureConsumer.Challenge",
+  "solution_module": "Audit.R5FeatureConsumer.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER5.feature_radius_controlwise",
+    "SWECompanionAudit.SWER5.feature_radius_observable_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

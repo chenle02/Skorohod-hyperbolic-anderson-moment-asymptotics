@@ -1,0 +1,8 @@
+module
+
+public import SWEExactMomentsR4.Blocks
+public import SWEExactMomentsR4.Energy
+public import SWEExactMomentsR4.Partition
+public import SWEExactMomentsR4.ScalarODE
+public import SWEExactMomentsR4.Variational
+public import SWEExactMomentsR4.SpatialRayleigh

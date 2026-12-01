@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Audit.R5RadiusApplication.Challenge",
+  "solution_module": "Audit.R5RadiusApplication.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER5.exp_tail_lintegral",
+    "SWECompanionAudit.SWER5.exp_tail_integrable_bound",
+    "SWECompanionAudit.SWER5.gaussian_radius_integrable_bound",
+    "SWECompanionAudit.SWER5.zero_radius_consumer",
+    "SWECompanionAudit.SWER5.extended_radius_ae_finite",
+    "SWECompanionAudit.SWER5.extended_radius_toReal_tail",
+    "SWECompanionAudit.SWER5.extended_radius_integrable_bound",
+    "SWECompanionAudit.SWER5.observable_square_integrable_bound",
+    "SWECompanionAudit.SWER5.null_infinity_fixture",
+    "SWECompanionAudit.SWER5.top_toReal_false_friend",
+    "SWECompanionAudit.SWER5.null_infinity_observable_consumer"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

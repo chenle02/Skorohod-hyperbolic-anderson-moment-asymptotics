@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 companion: Theorem 1.1 of arXiv:2611.37647 proved conditional on named premises; coverage counts, build, trust and axioms. No Skorohod solution is constructed in Lean.">
+  <title>Lean companion · Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="canonical" href="https://chenle02.github.io/Skorohod-hyperbolic-anderson-moment-asymptotics/lean.html">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="./"><img src="assets/logo.svg" width="40" height="40" alt=""><span>Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case</span></a>
+    <span class="tagline">Skorohod case · a series of work by Raluca M. Balan, Le Chen and Jinxin Wang · papers · Lean companion · videos</span>
+  </header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Start</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+</ul>
+<p class="group">Results</p>
+<ul>
+<li><a href="papers.html">Papers</a></li>
+<li><a href="lean.html" aria-current="page">Lean companion</a></li>
+</ul>
+<p class="group">Explain and cite</p>
+<ul>
+<li><a href="episodes.html">Growing waves (videos)</a></li>
+<li><a href="cite.html">Cite and license</a></li>
+</ul>
+<p class="group">Elsewhere</p>
+<ul>
+<li><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a></li>
+<li><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+</ul></nav>
+    <main id="content">
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Start</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+</ul>
+<p class="group">Results</p>
+<ul>
+<li><a href="papers.html">Papers</a></li>
+<li><a href="lean.html" aria-current="page">Lean companion</a></li>
+</ul>
+<p class="group">Explain and cite</p>
+<ul>
+<li><a href="episodes.html">Growing waves (videos)</a></li>
+<li><a href="cite.html">Cite and license</a></li>
+</ul>
+<p class="group">Elsewhere</p>
+<ul>
+<li><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a></li>
+<li><a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+</ul></nav></details>
+<section class="hero">
+<p class="eyebrow">Lean 4 / Mathlib companion · partial formalization · Apache-2.0</p>
+<h1>Lean companion</h1>
+</section>
+
+<p>The <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/tree/main/lean">Lean 4 package</a> in <code>lean/</code> formalises selected deductions for the
+one-dimensional hyperbolic Anderson model in the Skorohod regime. Examples include the scaling of the
+ordered wave kernel, the normalized Gaussian convolution, and the transfer of a uniform normalized rate
+to joint scaling in time and moment order. This page repeats
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/README.md"><code>lean/README.md</code></a> and
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/COVERAGE.md"><code>lean/COVERAGE.md</code></a>, which are authoritative.</p>
+<p class="pills"><a class="pill" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/lean-toolchain">Lean v4.35.0</a>
+<a class="pill" href="https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679">Mathlib 56a0058</a>
+<a class="pill" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/LICENSE">Apache-2.0</a></p>
+
+<h2 id="theorem-1-1">Theorem 1.1, conditional on named premises</h2>
+<p>The Lean theorem <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean#L17"><code>SWEColored.WaveMomentModel.theoremOneOne'''</code></a> concerns the one-dimensional colored-noise model with
+constant initial displacement one and zero initial velocity. Assume α and β are in (0, 1) and the model
+satisfies the <!--s:lean.premise_count-->9<!--/s--> premises <a href="#premises">below</a>. Write
+κ = 3 − α, δ = 4 − α − β, s = δ/κ, and <span class="formula">t<sub>p</sub> = (p − 1)<sup>1/δ</sup> t</span>.
+For intensity θ &gt; 0 and position x, let m be the L<sup>p</sup> norm of the physical endpoint at time t and
+let M be its raw moment, the integral of |u|<sup>p</sup> over the probability space.</p>
+<p>The constant D is the supremum, over nonnegative smooth compactly supported feature controls f, of
+Φ(V<sub>f</sub>) minus half the squared weighted L<sup>2</sup> norm of f. Here V<sub>f</sub> is the Gaussian
+feature potential, and Φ integrates the square root of the spatial Rayleigh supremum over unit time as in
+(1.12)–(1.14). Lean proves that the objective range is nonempty and bounded above and that D is strictly
+positive.</p>
+<ul>
+<li><strong>(1.9).</strong> The logarithm of m divided by t<sub>p</sub><sup>s</sup> tends to
+θ<sup>1/κ</sup>D as t<sub>p</sub> tends to infinity jointly over real p ≥ 2 and t &gt; 0. For each error
+tolerance a single positive threshold works for all such pairs.</li>
+<li><strong>(1.10).</strong> For every fixed t &gt; 0, the logarithm of M divided by
+p<sup>1+1/κ</sup> tends to θ<sup>1/κ</sup>t<sup>s</sup>D as p tends to infinity.</li>
+<li><strong>(1.11).</strong> For every fixed real p ≥ 2, the logarithm of M divided by t<sup>s</sup>
+tends to p(p − 1)<sup>1/κ</sup>θ<sup>1/κ</sup>D as t tends to infinity.</li>
+</ul>
+<div class="boundary">
+<p><strong>What is not proved in Lean.</strong> The result is conditional on the premises listed here; a
+named premise remains an input. It specialises
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOne.lean#L148"><code>theoremOneOne</code></a>, the 13-premise form, and
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOneCutoffNorms.lean#L17"><code>theoremOneOne'</code></a>, the 12-premise form, by
+supplying the proofs of <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/CutoffDerivativeNorms.lean#L262">Lemma 5.3 and (5.2)</a>,
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/RoughPairingAssembly.lean#L499">Lemma 5.15 and (5.11)</a>, <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/RoughPairingAssembly.lean#L510">(5.13)</a> and
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/CutoffTailProof.lean#L194">(5.14)</a>.
+The Lean model takes the stochastic variables and Wiener maps as data.
+No Skorohod solution is constructed in Lean.</p>
+</div>
+
+<!-- BEGIN premise list. Single source on this site for the premises of theoremOneOne'''.
+     Copied from lean/README.md, section "Theorem 1.1". When the premise set changes, replace this
+     block and the marked counts (grep "lean.premise_count" in README.md, llms.txt, docs/). -->
+<h3 id="premises">The <!--s:lean.premise_count-->9<!--/s--> named premises</h3>
+<table class="premises">
+<thead><tr><th>Named premise</th><th>Source and content</th></tr></thead>
+<tbody>
+<tr><td><code>SWEColored.WaveMomentModel.RescalingLaw</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L45">SWEExactMomentsR6/WaveMomentModel.lean:45</a></td><td>Lemma 3.1. Equality in law with the attenuated rescaled endpoint.</td></tr>
+<tr><td><code>SWEColored.WaveMomentModel.ExtendedMomentComparison</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L52">SWEExactMomentsR6/WaveMomentModel.lean:52</a></td><td>(1.15), Lê comparison. Extended-norm comparison with the second moment at increased intensity.</td></tr>
+<tr><td><code>SWEColored.WaveMomentModel.AttenuatedChaosExpansion</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveEndpointChaos.lean#L32">SWEExactMomentsR6/WaveEndpointChaos.lean:32</a></td><td>(3.12) and (7.2). Attenuated endpoint expansion in L² with the transported ordered kernels.</td></tr>
+<tr><td><code>SWEColored.WaveMomentModel.IsonormalLaws</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L74">SWEExactMomentsR6/WaveMomentModel.lean:74</a></td><td>Lemma 4.1. Isonormal Gaussian laws on the feature space.</td></tr>
+<tr><td><code>SWEColored.WaveMomentModel.WienerIsometry</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L155">SWEExactMomentsR6/WaveMomentModel.lean:155</a></td><td>Nualart (2006), §1.1.2(iii). Multiple Wiener integral isometry and cross-degree orthogonality.</td></tr>
+<tr><td><code>SWEColored.WaveMomentModel.WickExpansion</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L197">SWEExactMomentsR6/WaveMomentModel.lean:197</a></td><td>(7.1). Wick exponential expansion in L².</td></tr>
+<tr><td><code>SWEColored.DeterministicWaveGrowth</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveUniformLower.lean#L18">SWEExactMomentsR6/WaveUniformLower.lean:18</a></td><td>Theorem 4.7. Deterministic endpoint growth under Hypothesis A.</td></tr>
+<tr><td><code>SWEColored.FixedCutoffUpper</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveCutoffControls.lean#L231">SWEExactMomentsR6/WaveCutoffControls.lean:231</a></td><td>Theorem 5.2. Fixed-cutoff upper bound in pairing-series form.</td></tr>
+<tr><td><code>SWEColored.WaveMomentModel.BalanConusSecondMomentLower</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentPositivity.lean#L36">SWEExactMomentsR6/WaveMomentPositivity.lean:36</a></td><td>Balan–Conus Theorem 7.2. Physical second-moment lower bound at H = 1−β/2 and intensity H(2H−1).</td></tr>
+</tbody>
+</table>
+<!-- END premise list -->
+
+<h3 id="intermediates">Proved intermediates</h3>
+<p>The proof establishes Lemma 5.3 and (5.2), including square integrability and the exact cutoff
+derivative norm; the chain inequality (5.9) and Lemma 5.14; Lemma 5.15 and the rough bound (5.11); and the
+cutoff estimates (5.13) and (5.14). It derives (3.5) at (1, 0), (7.3), the deterministic control pairing, Hypothesis A for the full
+and cutoff feature potentials (Lemmas 7.1 and 5.12), and the comparison D<sub>N</sub> ≤ D. It proves the
+upper and lower bounds of Theorems 5.1, 6.1 and 7.2 from the named premises, including a uniform lower
+threshold. The rough upper estimate bounds the objective range and the Balan–Conus lower estimate yields
+strict positivity.</p>
+
+<h2 id="coverage">Coverage of the paper</h2>
+<p>The <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/COVERAGE.md">coverage map</a> gives the verdict, Lean declaration and hypotheses for each
+numbered result and display of arXiv:2611.37647v1. Its counts:</p>
+<table>
+<thead><tr><th>Rows</th><th>As stated</th><th>Equivalent form</th><th>Conditional proof</th><th>Named premise</th><th>Weaker</th><th>Partly</th><th>Not formalised</th></tr></thead>
+<tbody>
+<tr><th scope="row">All 102 rows</th><td>14</td><td>7</td><td>11</td><td>5</td><td>1</td><td>19</td><td>45</td></tr>
+<tr><th scope="row">Numbered results (31)</th><td>4</td><td>1</td><td>5</td><td>2</td><td>0</td><td>12</td><td>7</td></tr>
+<tr><th scope="row">Claim displays (47)</th><td>7</td><td>1</td><td>6</td><td>3</td><td>1</td><td>7</td><td>22</td></tr>
+<tr><th scope="row">Remarks (3)</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><th scope="row">Definitions, model specifications and hypotheses (21)</th><td>3</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>13</td></tr>
+</tbody>
+</table>
+<p>Counts cover the numbered correspondence table. The named input list and the unnumbered proof steps are
+outside the denominator. For definitions, the verdict describes representation in Lean. A named premise
+remains an input. A partial row identifies a proved component, while an equivalent-form row includes the
+stated change of representation.</p>
+
+<h2 id="build">Build and check</h2>
+<p>Use the Lean toolchain in <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/lean-toolchain"><code>lean-toolchain</code></a> (4.35.0) and the exact
+dependency revisions in <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/lake-manifest.json"><code>lake-manifest.json</code></a>. The Mathlib pin is
+<code>56a005855ea17e0b0958f73ec801ae140b0a1679</code>. From the <code>lean/</code> directory, with Elan
+installed, run</p>
+<pre><code>lake exe cache get
+lake build
+lake env lean AxiomCheck.lean</code></pre>
+<p>Import <code>SWECompanion</code> for the full library, or import the module containing the declaration you
+need.</p>
+
+<h2 id="trust">Trust and axioms</h2>
+<p><a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/AxiomCheck.lean"><code>AxiomCheck.lean</code></a> prints the transitive axioms of the declarations
+cited in the coverage map. The expected axioms are <code>propext</code>, <code>Classical.choice</code> and
+<code>Quot.sound</code>. A successful build gives Lean proof checking for the statements as encoded. The coverage
+map records the extra analytic or stochastic inputs needed to apply those statements to the paper.</p>
+<p>The <code>Audit/</code> and <code>comparator/</code> directories contain retained statement-comparison fixtures.
+Challenge files contain intentional placeholders and are outside the default library build. A Comparator run is
+separate from the library build and the axiom check.</p>
+
+<h2 id="attribution">Acknowledgments and attribution</h2>
+<p>The project has used <a href="https://github.com/lean-pkg/lean-pkg">lean-pkg</a>
+(<a href="https://doi.org/10.5281/zenodo.23272098">concept DOI</a>) in its development and verification workflow.
+AI coding assistants contributed to the Lean development and documentation. The Lean companion is licensed under
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/LICENSE">Apache-2.0</a>; see also <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/NOTICE.md">NOTICE</a> and
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/CITATION.cff">CITATION.cff</a>.</p>
+    </main>
+  </div>
+  <footer>
+    <p>Raluca M. Balan, Le Chen and Jinxin Wang · Lean companion Apache-2.0 ·
+    <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics">Source on GitHub</a> ·
+    <a href="https://arxiv.org/abs/2611.37647v1">arXiv:2611.37647v1</a></p>
+  </footer>
+</body>
+</html>

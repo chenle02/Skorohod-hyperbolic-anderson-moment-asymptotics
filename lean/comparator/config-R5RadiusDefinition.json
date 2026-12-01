@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Audit.R5RadiusDefinition.Challenge",
+  "solution_module": "Audit.R5RadiusDefinition.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExtendedRadius.radius_empty",
+    "SWECompanionAudit.SWEExtendedRadius.radius_le_control",
+    "SWECompanionAudit.SWEExtendedRadius.radius_minimum",
+    "SWECompanionAudit.SWEExtendedRadius.radius_sublevel",
+    "SWECompanionAudit.SWEExtendedRadius.radius_measurable",
+    "SWECompanionAudit.SWEExtendedRadius.zero_map_empty",
+    "SWECompanionAudit.SWEExtendedRadius.zero_map_feasible"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

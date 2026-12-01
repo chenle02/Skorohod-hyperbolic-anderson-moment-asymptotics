@@ -1,6 +1,6 @@
 This is episode 2 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. The potential of the wave equation v_tt = R^2 (v_xx + V v), started at height one and at rest, now depends on time. For a nonnegative, bounded potential that is smooth in space and continuous in time uniformly over space (Hypothesis A), the note proves that the logarithm of the solution at time one and the origin, divided by R, tends to Phi(V), the time integral of sqrt(lambda(V(t, .))): freeze the potential at each time, take the rate of the frozen problem, and integrate (Theorem 1.1(i)). It also proves an upper estimate with one speed threshold for all such potentials with a common bound and time modulus (Theorem 1.1(ii)). We compare with Olver's approximation for a potential of time only and with the heat-equation result of Chen, Hu, Song and Xing.
 
-The papers are not yet public; this series is shared for review.
+The papers: "Exact exponential growth for one-dimensional wave equations with time-dependent potentials", arXiv:2611.38873 (https://arxiv.org/abs/2611.38873), and "Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime", arXiv:2611.37647 (https://arxiv.org/abs/2611.37647).
 
 Narrated with a synthetic voice; the video was produced with AI assistance.
 

@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Audit.R4Blocks.Challenge",
+  "solution_module": "Audit.R4Blocks.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.lowerPrefactor_pos",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.upperPrefactor_pos",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.blockProduct_lower",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.reservation_threshold",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.blockProduct_upper",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.log_fixed_exponential_limit",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.blockProduct_log_limit",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.amplitude_product_lower",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.amplitude_endpoint_lower",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.jump_chain_upper",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.energy_partition_endpoint",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.point_value_of_energy_bound",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.logOverhead_tendsto",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.uniform_log_upper",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.amplitude_log_lower",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.energy_partition_point_bound",
+    "SWECompanionAudit.SWEExactMomentsR4.Blocks.uniform_energy_log_upper"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

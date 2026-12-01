@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Audit.R1.Challenge",
+  "solution_module": "Audit.R1.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMoments.sqrt_growth_le_quarter_square",
+    "SWECompanionAudit.SWEExactMoments.quadraticMargin_bounds",
+    "SWECompanionAudit.SWEExactMoments.quadratic_margin_at_max_threshold",
+    "SWECompanionAudit.SWEExactMoments.uniform_quadratic_margin"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

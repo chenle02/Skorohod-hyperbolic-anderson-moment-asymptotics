@@ -1,6 +1,6 @@
 This is episode 1 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. Here we meet the one-dimensional wave equation with a nonnegative potential, v_tt = R^2 (v_xx + V v), started at height one and at rest, and ask how fast it grows as the speed R becomes large. A constant potential gives a hyperbolic cosine; a smooth, bounded, nonnegative potential of position only gives the long-time rate sqrt(lambda) at the origin, where lambda is the top of the spectrum of the second derivative plus the potential, given by a variational formula (the note's equation (1.4) and Remark 1.2).
 
-The papers are not yet public; this series is shared for review.
+The papers: "Exact exponential growth for one-dimensional wave equations with time-dependent potentials", arXiv:2611.38873 (https://arxiv.org/abs/2611.38873), and "Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime", arXiv:2611.37647 (https://arxiv.org/abs/2611.37647).
 
 Narrated with a synthetic voice; the video was produced with AI assistance.
 

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Audit.R6PhysicalThreshold.Challenge",
+  "solution_module": "Audit.R6PhysicalThreshold.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6Limits.physicalRadius_factor",
+    "SWECompanionAudit.SWER6Limits.joint_scale_threshold",
+    "SWECompanionAudit.SWER6Limits.uniform_to_physical_joint"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

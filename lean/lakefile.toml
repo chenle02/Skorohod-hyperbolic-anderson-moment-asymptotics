@@ -1,0 +1,43 @@
+name = "skorohod-hyperbolic-anderson-moment-asymptotics"
+version = "1.0.0"
+description = "Partial formal companion for one-dimensional stochastic wave moment asymptotics"
+license = "Apache-2.0"
+keywords = ["stochastic-wave-equation", "moment-asymptotics", "analysis"]
+enableArtifactCache = false
+defaultTargets = ["SWECompanion"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "SWEExactMoments"
+
+[[lean_lib]]
+name = "SWEExactMomentsR2"
+
+[[lean_lib]]
+name = "SWEExactMomentsR3"
+
+[[lean_lib]]
+name = "SWEExactMomentsR4"
+
+[[lean_lib]]
+name = "SWEExactMomentsR5"
+
+[[lean_lib]]
+name = "SWEExactMomentsR6"
+
+[[lean_lib]]
+name = "SWEExactMomentsR7"
+
+[[lean_lib]]
+name = "SWEExactMomentsR8"
+
+[[lean_lib]]
+name = "SWECompanion"
+
+[[lean_lib]]
+name = "Audit"
+globs = ["Audit.**"]

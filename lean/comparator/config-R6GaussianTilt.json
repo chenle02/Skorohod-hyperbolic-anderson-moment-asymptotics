@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Audit.R6GaussianTilt.Challenge",
+  "solution_module": "Audit.R6GaussianTilt.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEGaussianTilt.tilt_pos",
+    "SWECompanionAudit.SWEGaussianTilt.tilt_norm_rpow",
+    "SWECompanionAudit.SWEGaussianTilt.tilt_aestronglyMeasurable",
+    "SWECompanionAudit.SWEGaussianTilt.tilt_norm_rpow_integrable",
+    "SWECompanionAudit.SWEGaussianTilt.tilt_moment",
+    "SWECompanionAudit.SWEGaussianTilt.tilt_memLp",
+    "SWECompanionAudit.SWEGaussianTilt.tilt_lpNorm",
+    "SWECompanionAudit.SWEGaussianTilt.holder_pairing",
+    "SWECompanionAudit.SWEGaussianTilt.pairing_lower",
+    "SWECompanionAudit.SWEGaussianTilt.normalized_tilt_consumer"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

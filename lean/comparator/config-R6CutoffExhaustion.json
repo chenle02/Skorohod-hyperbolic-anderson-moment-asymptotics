@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Audit.R6CutoffExhaustion.Challenge",
+  "solution_module": "Audit.R6CutoffExhaustion.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6Limits.cutoff_control_le_global",
+    "SWECompanionAudit.SWER6Limits.cutoff_sup_le_global",
+    "SWECompanionAudit.SWER6Limits.cutoff_exhaustion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

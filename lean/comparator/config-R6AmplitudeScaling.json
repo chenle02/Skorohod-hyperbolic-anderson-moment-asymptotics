@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Audit.R6AmplitudeScaling.Challenge",
+  "solution_module": "Audit.R6AmplitudeScaling.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6Amplitude.physicalRadius_pos",
+    "SWECompanionAudit.SWER6Amplitude.physicalRadius_power",
+    "SWECompanionAudit.SWER6Amplitude.amplitude_identity",
+    "SWECompanionAudit.SWER6Amplitude.normalization_factor_required"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

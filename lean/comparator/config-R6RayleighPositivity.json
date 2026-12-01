@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Audit.R6RayleighPositivity.Challenge",
+  "solution_module": "Audit.R6RayleighPositivity.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWERayleighPositivity.broad_test_lower",
+    "SWECompanionAudit.SWERayleighPositivity.coefficient_pos",
+    "SWECompanionAudit.SWERayleighPositivity.phi_lower",
+    "SWECompanionAudit.SWERayleighPositivity.positive_objective",
+    "SWECompanionAudit.SWERayleighPositivity.broad_positive_consumer",
+    "SWECompanionAudit.SWERayleighPositivity.exists_small_scale",
+    "SWECompanionAudit.SWERayleighPositivity.exists_positive_objective"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

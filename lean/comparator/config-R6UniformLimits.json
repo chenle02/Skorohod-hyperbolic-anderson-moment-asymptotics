@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Audit.R6UniformLimits.Challenge",
+  "solution_module": "Audit.R6UniformLimits.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6Limits.objective_le_of_rates",
+    "SWECompanionAudit.SWER6Limits.objective_bounded_nonempty",
+    "SWECompanionAudit.SWER6Limits.uniform_real_p_threshold",
+    "SWECompanionAudit.SWER6Limits.rough_to_uniform_real_p"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

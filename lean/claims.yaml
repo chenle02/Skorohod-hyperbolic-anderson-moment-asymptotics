@@ -1,0 +1,3700 @@
+{
+  "schema": "claims/1",
+  "package": "skorohod-hyperbolic-anderson-moment-asymptotics",
+  "claims": [
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r1-sqrt-growth-quarter-square",
+      "decl": "SWEExactMoments.sqrt_growth_le_quarter_square",
+      "kind": "theorem",
+      "summary": "For C nonnegative and a at least 4(C+1), sqrt(Ca+1) is at most a squared divided by four.",
+      "file": "SWEExactMoments/QuadraticMargin.lean",
+      "status": "reusable",
+      "keywords": [
+        "scalar-inequality",
+        "quadratic-margin"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r1-positive-margin-bounds",
+      "decl": "SWEExactMoments.quadraticMargin_bounds",
+      "kind": "theorem",
+      "summary": "Positive accuracy gives an explicit positive margin at most one half with margin times the chosen radius squared bounded by the accuracy.",
+      "file": "SWEExactMoments/QuadraticMargin.lean",
+      "status": "reusable",
+      "keywords": [
+        "scalar-inequality",
+        "quadratic-margin"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r1-margin-max-threshold",
+      "decl": "SWEExactMoments.quadratic_margin_at_max_threshold",
+      "kind": "theorem",
+      "summary": "For arbitrary controls, the explicit quadratic margin holds above max(Rg,Rb) from global growth and the chosen bounded-control estimate at radius 4(C+1) and accuracy epsilon/2.",
+      "file": "SWEExactMoments/QuadraticMargin.lean",
+      "status": "reusable",
+      "keywords": [
+        "uniform-bound",
+        "quadratic-margin",
+        "conditional-deduction"
+      ],
+      "depends_on": [
+        "skorohod-hyperbolic-anderson-moment-asymptotics/r1-sqrt-growth-quarter-square",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/r1-positive-margin-bounds"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r1-uniform-quadratic-margin",
+      "decl": "SWEExactMoments.uniform_quadratic_margin",
+      "kind": "theorem",
+      "summary": "For arbitrary controls with nonnegative sizes, global square-root growth and uniform bounded-control approximations imply an explicit quadratic margin uniform in the control and large parameter.",
+      "file": "SWEExactMoments/QuadraticMargin.lean",
+      "status": "reusable",
+      "keywords": [
+        "uniform-bound",
+        "quadratic-margin",
+        "conditional-deduction"
+      ],
+      "depends_on": [
+        "skorohod-hyperbolic-anderson-moment-asymptotics/r1-margin-max-threshold"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 5.13."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r2-matching-sum",
+      "decl": "SWEExactMomentsR2.matching_sum",
+      "kind": "theorem",
+      "summary": "Finite group matching double sum retains every signed matching with cardinality multiplicity.",
+      "file": "SWEExactMomentsR2/FinitePairing.lean",
+      "status": "reusable",
+      "keywords": [
+        "finite-pairing",
+        "factorial-normalization"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r2-permutation-matching-sum",
+      "decl": "SWEExactMomentsR2.permutation_matching_sum",
+      "kind": "theorem",
+      "summary": "The full permutation matching sum has factorial multiplicity, including zero order.",
+      "file": "SWEExactMomentsR2/FinitePairing.lean",
+      "status": "reusable",
+      "keywords": [
+        "finite-pairing",
+        "factorial-normalization"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 4.2, Proposition 4.4."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r2-mixed-matching-sum",
+      "decl": "SWEExactMomentsR2.mixed_matching_sum",
+      "kind": "theorem",
+      "summary": "The two-color product permutation matching sum has the product of factorial multiplicities.",
+      "file": "SWEExactMomentsR2/FinitePairing.lean",
+      "status": "reusable",
+      "keywords": [
+        "finite-pairing",
+        "factorial-normalization"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r2-mixed-choose-normalization",
+      "decl": "SWEExactMomentsR2.mixed_choose_normalization",
+      "kind": "theorem",
+      "summary": "Choosing color positions cancels the total factorial to the mixed factorial reciprocal.",
+      "file": "SWEExactMomentsR2/FinitePairing.lean",
+      "status": "reusable",
+      "keywords": [
+        "finite-pairing",
+        "factorial-normalization"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r2-mixed-variance-coefficient",
+      "decl": "SWEExactMomentsR2.mixed_variance_coefficient",
+      "kind": "theorem",
+      "summary": "Mixed variance factorial times the squared color-choice normalized kernel coefficient equals the reciprocal mixed factorial.",
+      "file": "SWEExactMomentsR2/FinitePairing.lean",
+      "status": "reusable",
+      "keywords": [
+        "finite-pairing",
+        "factorial-normalization"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-adjoint-domain-eq-of-graph-core",
+      "decl": "SWEExactMomentsR3.Adjoint.adjoint_domain_eq_of_graph_core",
+      "kind": "theorem",
+      "summary": "Equality of actual adjoint domains under a graph-core extension.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-adjoint-domain-iff-square-summable",
+      "decl": "SWEExactMomentsR3.Adjoint.adjoint_domain_iff_square_summable",
+      "kind": "theorem",
+      "summary": "Actual finite-basis-span adjoint-domain criterion from square summability.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-adjoint-domain-iff-square-summable-of-graph-core",
+      "decl": "SWEExactMomentsR3.Adjoint.adjoint_domain_iff_square_summable_of_graph_core",
+      "kind": "theorem",
+      "summary": "Derive full-operator adjoint criterion using a finite-span graph core.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-adjoint-hassum-and-norm",
+      "decl": "SWEExactMomentsR3.Adjoint.adjoint_hasSum_and_norm",
+      "kind": "theorem",
+      "summary": "Exact actual-adjoint reconstruction and Parseval squared norm.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-coefficient-continuous",
+      "decl": "SWEExactMomentsR3.Adjoint.coefficient_continuous",
+      "kind": "theorem",
+      "summary": "Derive continuity of extraction from positive scaled isometry.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-coefficient-tendsto",
+      "decl": "SWEExactMomentsR3.Adjoint.coefficient_tendsto",
+      "kind": "theorem",
+      "summary": "Transfer actual coefficient limits without assuming extraction continuity.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-coefficient-weighted-contraction",
+      "decl": "SWEExactMomentsR3.Adjoint.coefficient_weighted_contraction",
+      "kind": "theorem",
+      "summary": "Derive weighted contraction for actual projection/inverse-isometry coefficient extraction.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-adjoint-duality-of-graph-closure",
+      "decl": "SWEExactMomentsR3.Adjoint.duality_of_graph_closure",
+      "kind": "theorem",
+      "summary": "Extend duality from an operator graph to its closure.",
+      "file": "SWEExactMomentsR3/Adjoint.lean",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-adjoint",
+        "graph-core",
+        "coefficient-continuity"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-covariance-schur-bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR3/Covariance.lean",
+      "decl": "SWEExactMomentsR3.Covariance.schur_bound",
+      "summary": "Derive full signed Hilbert-valued L2 Schur bound including degenerate cases.",
+      "status": "reusable",
+      "keywords": [
+        "signed-covariance",
+        "l2",
+        "schur"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-covariance-schur-young",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR3/Covariance.lean",
+      "decl": "SWEExactMomentsR3.Covariance.schur_young",
+      "summary": "Derive signed Hilbert-valued covariance integrability and additive Young estimate.",
+      "status": "reusable",
+      "keywords": [
+        "signed-covariance",
+        "l2",
+        "schur"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-covariance-square-difference-bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR3/Covariance.lean",
+      "decl": "SWEExactMomentsR3.Covariance.square_difference_bound",
+      "summary": "Derive quantitative quadratic-form continuity from L2 error energy.",
+      "status": "reusable",
+      "keywords": [
+        "signed-covariance",
+        "l2",
+        "schur"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-covariance-square-nonneg-of-approx",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR3/Covariance.lean",
+      "decl": "SWEExactMomentsR3.Covariance.square_nonneg_of_approx",
+      "summary": "Transfer nonnegative approximating quadratic forms via derived L2 continuity.",
+      "status": "reusable",
+      "keywords": [
+        "signed-covariance",
+        "l2",
+        "schur"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-covariance-square-tendsto",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR3/Covariance.lean",
+      "decl": "SWEExactMomentsR3.Covariance.square_tendsto",
+      "summary": "Derive covariance quadratic convergence from L2 approximation.",
+      "status": "reusable",
+      "keywords": [
+        "signed-covariance",
+        "l2",
+        "schur"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-covariance-weighted-left",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR3/Covariance.lean",
+      "decl": "SWEExactMomentsR3.Covariance.weighted_left",
+      "summary": "Derive integrability and absolute row bound for weighted products.",
+      "status": "reusable",
+      "keywords": [
+        "signed-covariance",
+        "l2",
+        "schur"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-ae-tendsto-of-sq-lintegral",
+      "decl": "SWEExactMomentsR3.Modification.ae_tendsto_of_sq_lintegral",
+      "kind": "theorem",
+      "summary": "Derive fixed-parameter AE convergence from finite sum of squared-error lintegrals.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-continuous-l2-modification",
+      "decl": "SWEExactMomentsR3.Modification.continuous_L2_modification",
+      "kind": "theorem",
+      "summary": "Construct jointly measurable modification from actual L2-valued continuity and a dense parameter sequence.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-countable-grid-modification",
+      "decl": "SWEExactMomentsR3.Modification.countable_grid_modification",
+      "kind": "theorem",
+      "summary": "Construct joint version from measurable countable grids and summable L2 errors.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-measurable-countable-grid",
+      "decl": "SWEExactMomentsR3.Modification.measurable_countable_grid",
+      "kind": "theorem",
+      "summary": "Prove joint measurability of countably indexed measurable grid approximants.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-measurable-dense-selector",
+      "decl": "SWEExactMomentsR3.Modification.measurable_dense_selector",
+      "kind": "theorem",
+      "summary": "Construct global measurable index selector approximating a continuous normed-space map.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-measurable-zerolimit",
+      "decl": "SWEExactMomentsR3.Modification.measurable_zeroLimit",
+      "kind": "theorem",
+      "summary": "Prove joint measurability of explicit limit with zero fallback on nonconvergence.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-zerolimit-modification",
+      "decl": "SWEExactMomentsR3.Modification.zeroLimit_modification",
+      "kind": "theorem",
+      "summary": "Construct a single measurable modification preserving forall-parameter-before-AE quantifiers.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r3-modification-zerolimit-modification-l2",
+      "decl": "SWEExactMomentsR3.Modification.zeroLimit_modification_L2",
+      "kind": "theorem",
+      "summary": "Derive finite-lintegral modification from explicitly integrable summable real L2 errors.",
+      "file": "SWEExactMomentsR3/Modification.lean",
+      "status": "reusable",
+      "keywords": [
+        "joint-measurability",
+        "l2",
+        "modification",
+        "quantifiers"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-nonneg-of-deriv-add-mul-nonneg",
+      "decl": "SWEExactMomentsR4.ScalarODE.nonneg_of_deriv_add_mul_nonneg",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/ScalarODE.lean",
+      "summary": "Continuity on a closed interval, an interior derivative satisfying p+c*f>=0, and nonnegative initial value imply nonnegativity throughout.",
+      "status": "reusable",
+      "keywords": [
+        "scalar-ode",
+        "differential-comparison",
+        "positive-part"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-cosh-lower-of-second-order",
+      "decl": "SWEExactMomentsR4.ScalarODE.cosh_lower_of_second_order",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/ScalarODE.lean",
+      "summary": "For continuous q and its first derivative, an interior second derivative r>=c^2*q and nonnegative initial velocity imply q(t)>=q(a)*cosh(c*(t-a)).",
+      "status": "reusable",
+      "keywords": [
+        "scalar-ode",
+        "differential-comparison",
+        "positive-part"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-exp-upper-of-deriv-le",
+      "decl": "SWEExactMomentsR4.ScalarODE.exp_upper_of_deriv_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/ScalarODE.lean",
+      "summary": "A continuous function with interior derivative p<=c*f satisfies f(t)<=f(a)*exp(c*(t-a)); no absolute derivative bound is assumed.",
+      "status": "reusable",
+      "keywords": [
+        "scalar-ode",
+        "differential-comparison",
+        "positive-part"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-cosh-lower-with-positive-part",
+      "decl": "SWEExactMomentsR4.ScalarODE.cosh_lower_with_positive_part",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/ScalarODE.lean",
+      "summary": "The second-order lower inequality with arbitrary beta and nonnegative first derivative yields cosh growth with R*sqrt(max(beta,0)).",
+      "status": "reusable",
+      "keywords": [
+        "scalar-ode",
+        "differential-comparison",
+        "positive-part"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-coercive",
+      "decl": "SWEExactMomentsR4.Energy.energy_coercive",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Energy.lean",
+      "summary": "The Rayleigh form inequality implies coercivity of the defined energy in velocity and displacement.",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-energy",
+        "rayleigh-bound",
+        "potential-switch"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-gradient-sq-le-energy",
+      "decl": "SWEExactMomentsR4.Energy.gradient_sq_le_energy",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Energy.lean",
+      "summary": "For nonnegative lambda and B and positive eta, Rayleigh and potential bounds imply gradient norm squared <=(1+B/eta)*energy.",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-energy",
+        "rayleigh-bound",
+        "potential-switch"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-rate-exact",
+      "decl": "SWEExactMomentsR4.Energy.energy_rate_exact",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Energy.lean",
+      "summary": "Weighted Hilbert Cauchy/Young and Rayleigh coercivity derive the exact rate R*(2*lambda+eta)/sqrt(lambda+eta).",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-energy",
+        "rayleigh-bound",
+        "potential-switch"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-rate",
+      "decl": "SWEExactMomentsR4.Energy.energy_rate",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Energy.lean",
+      "summary": "Positive R and eta and nonnegative lambda give the energy rate bound 2*R*sqrt(lambda+eta).",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-energy",
+        "rayleigh-bound",
+        "potential-switch"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-switch-le",
+      "decl": "SWEExactMomentsR4.Energy.energy_switch_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Energy.lean",
+      "summary": "On the same continued state, spectral and potential changes bounded by d imply new energy <=(1+3*d/eta)*old energy.",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-energy",
+        "rayleigh-bound",
+        "potential-switch"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-growth-on-block",
+      "decl": "SWEExactMomentsR4.Energy.energy_growth_on_block",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Energy.lean",
+      "summary": "Continuity, the actual interior energy derivative identity and Rayleigh bound imply exponential block growth at rate 2*R*sqrt(lambda+eta).",
+      "status": "reusable",
+      "keywords": [
+        "hilbert-energy",
+        "rayleigh-bound",
+        "potential-switch"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-form-integrable-le",
+      "decl": "SWEExactMomentsR4.Variational.form_integrable_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "An L2-normalized test and an a.e. bounded measurable potential yield integrability of V*g^2 and form<=B-kinetic.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-forms-bdd-above",
+      "decl": "SWEExactMomentsR4.Variational.forms_bddAbove",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "Normalized L2 tests, nonnegative kinetic terms and a bounded measurable potential give boundedness above of the actual form range.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-rayleigh-le",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "For a nonempty normalized L2 test family with nonnegative kinetic terms, the actual Rayleigh supremum is at most the potential bound B.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-form-le-add-of-ae-sub-le",
+      "decl": "SWEExactMomentsR4.Variational.form_le_add_of_ae_sub_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "An a.e. one-sided potential difference bound gives the corresponding additive bound for the actual forms on the same normalized test.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-rayleigh-le-add-of-ae-sub-le",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh_le_add_of_ae_sub_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "Bounded measurable potentials, nonnegative kinetic terms and normalized L2 tests lift an a.e. one-sided difference bound to the actual suprema.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-rayleigh-lipschitz",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh_lipschitz",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "An a.e. absolute potential difference bound d implies absolute difference of actual Rayleigh suprema at most d under the normalized bounded-form hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-rayleigh-nonneg",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh_nonneg",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "Nonnegative bounded measurable potential and normalized tests of arbitrarily small nonnegative kinetic energy imply nonnegative Rayleigh supremum.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-rayleigh-zero",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh_zero",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "The actual zero-potential Rayleigh supremum is zero when normalized tests have arbitrarily small nonnegative kinetic energy.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-sqrt-positive-part-lower",
+      "decl": "SWEExactMomentsR4.Variational.sqrt_positive_part_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "For x>=0,error>=0,x<=beta+error, derive sqrt(x)-sqrt(error)<=sqrt(max(beta,0)), allowing negative beta.",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-rayleigh-sqrt-lipschitz",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh_sqrt_lipschitz",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "For nonnegative bounded potentials on a normalized low-kinetic test family, a.e. difference at most d>=0 gives square-root spectral difference at most sqrt(d).",
+      "status": "reusable",
+      "keywords": [
+        "rayleigh-supremum",
+        "normalized-tests",
+        "integral-comparison"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-lower-prefactor-pos",
+      "decl": "SWEExactMomentsR4.Blocks.lowerPrefactor_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Positive finite coefficients imply positivity of the defined lower prefactor, including its reserved-time exponential loss.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-upper-prefactor-pos",
+      "decl": "SWEExactMomentsR4.Blocks.upperPrefactor_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Positive finite coefficients imply positivity of the defined upper prefactor.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-block-product-lower",
+      "decl": "SWEExactMomentsR4.Blocks.blockProduct_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Derive the finite cosh-product lower bound with fixed prefactor product(c_i/2)*exp(-2*L*sum(mu_i)) and exponential rate sum(delta_i*mu_i).",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-reservation-threshold",
+      "decl": "SWEExactMomentsR4.Blocks.reservation_threshold",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "For positive block lengths and nonnegative L, the finite sum of 2*L/delta_i supplies a common reservation threshold.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-block-product-upper",
+      "decl": "SWEExactMomentsR4.Blocks.blockProduct_upper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Positive coefficients, nonnegative mu and reserved block intervals imply the matching finite cosh-product upper bound with a fixed prefactor.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-log-fixed-exponential-limit",
+      "decl": "SWEExactMomentsR4.Blocks.log_fixed_exponential_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "For a positive fixed C, log(C*exp(R*A))/R tends to A as R tends to infinity.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-block-product-log-limit",
+      "decl": "SWEExactMomentsR4.Blocks.blockProduct_log_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Positive coefficients and block lengths, nonnegative mu and L yield the exact normalized-log limit of the actual finite cosh product.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-amplitude-product-lower",
+      "decl": "SWEExactMomentsR4.Blocks.amplitude_product_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "A finite nonnegative one-step multiplicative amplitude recurrence propagates to the full product bound.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-amplitude-endpoint-lower",
+      "decl": "SWEExactMomentsR4.Blocks.amplitude_endpoint_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "An actual cosh amplitude recurrence with initial amplitude at least one gives the explicit exponential endpoint lower bound.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-jump-chain-upper",
+      "decl": "SWEExactMomentsR4.Blocks.jump_chain_upper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "A finite energy recurrence with nonnegative jump multipliers yields the full jump product and summed exponential endpoint bound.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-partition-endpoint",
+      "decl": "SWEExactMomentsR4.Blocks.energy_partition_endpoint",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Derive the finite energy endpoint bound from actual block identities and potential switches on one global continued state, retaining the full jump product.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-point-value-of-energy-bound",
+      "decl": "SWEExactMomentsR4.Blocks.point_value_of_energy_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "An initial energy bound C0*(1+R), endpoint energy bound and squared point trace bound imply the explicit sqrt(K*C0*J)*sqrt(1+R) exponential estimate.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-log-overhead-tendsto",
+      "decl": "SWEExactMomentsR4.Blocks.logOverhead_tendsto",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "The defined fixed polynomial logarithmic overhead tends to zero as R tends to infinity.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-uniform-log-upper",
+      "decl": "SWEExactMomentsR4.Blocks.uniform_log_upper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "A potential-indexed positive family with one common fixed exponential-polynomial prefactor has one eventual logarithmic upper threshold for all indices.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-amplitude-log-lower",
+      "decl": "SWEExactMomentsR4.Blocks.amplitude_log_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Actual large-R cosh amplitude recurrences with fixed positive coefficients imply the eventual logarithmic lower bound at their finite spectral rate.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 4.7, Theorem 4.9."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-energy-partition-point-bound",
+      "decl": "SWEExactMomentsR4.Blocks.energy_partition_point_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "Combine actual global-state block energy identities and switches with initial energy and trace bounds to derive the explicit point-value prefactor.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-uniform-energy-log-upper",
+      "decl": "SWEExactMomentsR4.Blocks.uniform_energy_log_upper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Blocks.lean",
+      "summary": "For a potential-indexed family, actual energy identities, switches and common initial/trace data yield one eventual logarithmic upper threshold uniform over potentials.",
+      "status": "reusable",
+      "keywords": [
+        "finite-blocks",
+        "logarithmic-limit",
+        "uniform-threshold"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 4.7, Theorem 4.8."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-weighted-upper-integral",
+      "decl": "SWEExactMomentsR4.Partition.weighted_upper_integral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Partition.lean",
+      "summary": "Ordered finite blocks, per-block interval integrability and pointwise rate<=f+delta imply the weighted upper sum bound by the actual integral plus delta times total length.",
+      "status": "reusable",
+      "keywords": [
+        "interval-integral",
+        "spectral-approximation",
+        "finite-partition"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-integral-lower-weighted",
+      "decl": "SWEExactMomentsR4.Partition.integral_lower_weighted",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Partition.lean",
+      "summary": "Ordered finite blocks, per-block interval integrability and pointwise f-delta<=rate imply the actual integral minus delta times total length is bounded by the weighted lower sum.",
+      "status": "reusable",
+      "keywords": [
+        "interval-integral",
+        "spectral-approximation",
+        "finite-partition"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-upper-spectral-integral",
+      "decl": "SWEExactMomentsR4.Partition.upper_spectral_integral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Partition.lean",
+      "summary": "Nonnegative frozen and time-varying spectra with frozen<=lambda+2*omega yield an actual-integral upper comparison with sqrt(2*omega+eta) times total length.",
+      "status": "reusable",
+      "keywords": [
+        "interval-integral",
+        "spectral-approximation",
+        "finite-partition"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 4.8."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r4-lower-spectral-integral",
+      "decl": "SWEExactMomentsR4.Partition.lower_spectral_integral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/Partition.lean",
+      "summary": "For nonnegative time-varying spectrum and lambda<=beta+epsilon+2*omega, derive the actual-integral lower comparison using sqrt(max(beta,0)) and full length-weighted error.",
+      "status": "reusable",
+      "keywords": [
+        "interval-integral",
+        "spectral-approximation",
+        "finite-partition"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 4.7, Theorem 4.9."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweradiuscompact-rieszweak-continuous",
+      "decl": "SWERadiusCompact.rieszWeak_continuous",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CompactRadius.lean",
+      "summary": "The real Hilbert Riesz inverse is continuous from the dual weak-star topology to the primal weak topology.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweradiuscompact-weak-ball-compact",
+      "decl": "SWERadiusCompact.weak_ball_compact",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CompactRadius.lean",
+      "summary": "Every norm closed ball of a complete real Hilbert space is compact in its weak topology, including arbitrary real radii.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweradiuscompact-image-ball-closed",
+      "decl": "SWERadiusCompact.image_ball_closed",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CompactRadius.lean",
+      "summary": "A continuous real-linear image of a closed ball in a complete real Hilbert space is norm closed in a real normed target.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweradiuscompact-image-ball-compact",
+      "decl": "SWERadiusCompact.image_ball_compact",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CompactRadius.lean",
+      "summary": "A compact continuous real-linear map from a complete real Hilbert space sends every closed ball to an actually compact image.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweradiuscompact-approximation-sublevel-closed",
+      "decl": "SWERadiusCompact.approximation_sublevel_closed",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CompactRadius.lean",
+      "summary": "For compact T from a complete real Hilbert space and nonnegative error tolerance, points approximable by controls of norm at most r form a closed set.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-exp-lintegral",
+      "decl": "SWER5.critical_exp_lintegral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "Under the actual unit exponential distribution, the nonnegative extended integral of exp(x) is top; this is a critical-endpoint fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-exp-not-integrable",
+      "decl": "SWER5.critical_exp_not_integrable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "The function exp(x) is not integrable under the actual unit exponential distribution; no SPDE law is identified.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-probability",
+      "decl": "SWER5.critical_probability",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "Mathlib expMeasure(1), used for the endpoint counterexample, is an actual probability measure.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-max-tail",
+      "decl": "SWER5.critical_max_tail",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "For the unit exponential law and every t>=0, the nonnegative variable max(x,0) has exact tail probability exp(-t).",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-max-lintegral",
+      "decl": "SWER5.critical_max_lintegral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "The extended integral of exp(max(x,0)) under the unit exponential law is top.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-max-not-integrable",
+      "decl": "SWER5.critical_max_not_integrable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "The exponential of the nonnegative version max(x,0) is not integrable under the unit exponential law.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-max-fixture",
+      "decl": "SWER5.critical_max_fixture",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "The actual unit exponential law, measurable nonnegative max(x,0), exact nonnegative-threshold tails and critical nonintegrability form one complete fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-radius-square",
+      "decl": "SWER5.critical_radius_square",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "For R>0, the explicit radius sqrt(max(x,0)/R) satisfies R times its square equals max(x,0).",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-radius-tail",
+      "decl": "SWER5.critical_radius_tail",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "For R>0 and a>=0, the explicit exponential-law radius sqrt(max(x,0)/R) has exact tail exp(-R*a^2).",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-radius-not-integrable",
+      "decl": "SWER5.critical_radius_not_integrable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "For R>0, exp(R*rho^2) is nonintegrable for the explicit exponential-law radius rho=sqrt(max(x,0)/R).",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-radius-fixture",
+      "decl": "SWER5.critical_radius_fixture",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "The actual exponential-law radius is measurable, finite and nonnegative, has exact Gaussian tails for every nonnegative threshold, and has a nonintegrable critical exponential.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-critical-extension-rejected",
+      "decl": "SWER5.critical_extension_rejected",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/CriticalControl.lean",
+      "summary": "A universal critical-exponential integrability assertion under only probability, measurable nonnegative radius and Gaussian tail hypotheses implies False.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweradius-minimum-feasible",
+      "decl": "SWERadius.minimum_feasible",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/MinimumFeasible.lean",
+      "summary": "A nonempty norm-error feasible set for a continuous real-linear map from a complete real Hilbert space contains a control of minimum norm; compactness is not assumed.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem A.2."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-exp-tail-lintegral",
+      "decl": "SWER5.exp_tail_lintegral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "On a probability space, a measurable nonnegative real X with tail at most exp(-t) has extended integral of exp(cX) at most ofReal(1/(1-c)) for 0<=c<1.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-exp-tail-integrable-bound",
+      "decl": "SWER5.exp_tail_integrable_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "The same exponential-tail hypotheses derive Integrable(exp(cX)) and its real integral bound 1/(1-c), without an integrability premise.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-gaussian-radius-integrable-bound",
+      "decl": "SWER5.gaussian_radius_integrable_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "For a probability law, measurable nonnegative real radius, R>0 and 0<eta<=1, Gaussian radius tails imply integrability and expectation at most 1/eta of exp((1-eta)*R*rho^2).",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-zero-radius-consumer",
+      "decl": "SWER5.zero_radius_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "The actual radius consumer applies to the zero radius on any probability space; this is a positive semantic fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-extended-radius-ae-finite",
+      "decl": "SWER5.extended_radius_ae_finite",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "A genuine extended-radius Gaussian tail for R>0 implies radius<top almost everywhere; probability normalization and radius measurability are not needed for this deduction.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 5.9."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-extended-radius-toreal-tail",
+      "decl": "SWER5.extended_radius_toReal_tail",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "After deriving AE finiteness from the genuine extended-radius tail, the real projection has the corresponding Gaussian tail at every nonnegative threshold.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-extended-radius-integrable-bound",
+      "decl": "SWER5.extended_radius_integrable_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "For measurable extended radius on a probability space, the genuine Gaussian tail derives AE finiteness, measurable real projection, subcritical exponential integrability and bound 1/eta.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-observable-square-integrable-bound",
+      "decl": "SWER5.observable_square_integrable_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "For measurable complex W, an actual extended-radius tail and AE radial squared-norm domination derive integrability of norm(W)^2 and integral at most exp(2R(D+eps))/eta.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-null-infinity-fixture",
+      "decl": "SWER5.null_infinity_fixture",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "Under dirac(0), the radius top at x=1 and zero elsewhere is measurable, satisfies the genuine tail, and is AE finite but not everywhere finite.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-top-toreal-false-friend",
+      "decl": "SWER5.top_toReal_false_friend",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "An identically infinite radius has a real projection satisfying Gaussian tails because toReal(top)=0, although the original radius is not AE finite.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-swer5-null-infinity-observable-consumer",
+      "decl": "SWER5.null_infinity_observable_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "The actual observable theorem applies to W=1 under the null-infinity radius fixture, deriving squared-norm integrability and its bound.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-radius-empty",
+      "decl": "SWEExtendedRadius.radius_empty",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "The defined extended infimum radius is top when its control-feasibility set is empty.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 5.7."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-radius-le-control",
+      "decl": "SWEExtendedRadius.radius_le_control",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "The defined extended radius is at most the ENNReal encoding of the norm of any actual feasible control.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-radius-minimum",
+      "decl": "SWEExtendedRadius.radius_minimum",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "For a nonempty feasible set, the defined extended radius equals the ENNReal norm of an actual feasible minimum-norm control.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 5.7, Lemma 5.10."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-radius-sublevel",
+      "decl": "SWEExtendedRadius.radius_sublevel",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "For a>=0, the actual radius sublevel at ofReal(a) is equivalent to existence of a feasible control with norm at most a.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-radius-measurable",
+      "decl": "SWEExtendedRadius.radius_measurable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "For compact T from a complete real Hilbert space into a Borel real normed space and eps>=0, the actual defined extended radius is measurable.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-zero-map-empty",
+      "decl": "SWEExtendedRadius.zero_map_empty",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "The actual radius for the zero map, zero tolerance and target 1 is top; this is an empty-feasibility semantic fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-sweextendedradius-zero-map-feasible",
+      "decl": "SWEExtendedRadius.zero_map_feasible",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "The actual radius for the zero map, zero tolerance and target zero is zero; this is a feasible positive fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "gaussian-upper-bound",
+        "radius"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-fourth-moment-half-probability",
+      "decl": "SWER5.fourth_moment_half_probability",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/RadiusApplication.lean",
+      "summary": "An integrable fourth-moment bound gives the half-probability event at the prescribed fourth-root threshold for the rescaled norm.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "cutoff",
+        "fourth-moment",
+        "markov"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 5.6."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-feature-radius-controlwise",
+      "decl": "SWER5.feature_radius_controlwise",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/FeatureConsumer.lean",
+      "summary": "For compact T and measurable Y, actual radius concentration plus AE comparison for every feasible control derive measurable finite radius, AE attained controls and radial domination.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "actual-radius",
+        "controlwise-comparison",
+        "observable-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-feature-radius-observable-bound",
+      "decl": "SWER5.feature_radius_observable_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/FeatureConsumer.lean",
+      "summary": "For actual compact T, measurable Y and complex W, concentration of radius(T,eps,Y) and AE controlwise comparison derive attained controls, squared-norm integrability and bound exp(2R(D+accuracy))/eta.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "actual-radius",
+        "controlwise-comparison",
+        "observable-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 5.2."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-cutoff-feature-potential-bound",
+      "decl": "SWER5.cutoff_feature_potential_bound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/FeatureConsumer.lean",
+      "summary": "A uniform feature norm bound controls the absolute value of the potential on the cylinder by that bound times the control norm.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "cutoff",
+        "feature-potential"
+      ],
+      "citation": "arXiv:2611.37647v1, (5.8)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-gaussian-feature",
+      "decl": "SWER5.gaussianFeature",
+      "kind": "definition",
+      "file": "SWEExactMomentsR5/GaussianFeature.lean",
+      "summary": "The Gaussian feature density with the quarter-power normalization.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian",
+        "convolution"
+      ],
+      "citation": "arXiv:2611.37647v1, (4.1)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r5-gaussian-feature-convolution",
+      "decl": "SWER5.gaussianFeature_convolution",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR5/GaussianFeature.lean",
+      "summary": "The Lebesgue self-convolution of the Gaussian feature equals the Gaussian with the stated exponent and unit prefactor.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian",
+        "convolution"
+      ],
+      "citation": "arXiv:2611.37647v1, (4.1)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6amplitude-physicalradius-pos",
+      "decl": "SWER6Amplitude.physicalRadius_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "The actual positive-base physical radius is strictly positive for positive theta and time and real p at least two.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6amplitude-physicalradius-power",
+      "decl": "SWER6Amplitude.physicalRadius_power",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "Derive the kappa-th power of the defined physical radius, retaining positive kappa and base hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6amplitude-amplitude-identity",
+      "decl": "SWER6Amplitude.amplitude_identity",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "Derive the exact spatial amplitude and square-root p-minus-one normalization from the defined radius, not an assumed power identity.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Lemma 3.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6amplitude-normalization-factor-required",
+      "decl": "SWER6Amplitude.normalization_factor_required",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "Scalar normalization fixture refuting omission of the square-root p-minus-one divisor; not an SPDE parameter-point claim.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-wave-kernel",
+      "decl": "SWER6Amplitude.waveKernel",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "The one-dimensional speed-R wave kernel with the strict cone indicator.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "wave-kernel",
+        "scaling"
+      ],
+      "citation": "arXiv:2611.37647v1, (3.2)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-ordered-wave-kernel",
+      "decl": "SWER6Amplitude.orderedWaveKernel",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "The ordered product of wave kernels along a chain ending at the supplied endpoint.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "wave-kernel",
+        "scaling"
+      ],
+      "citation": "arXiv:2611.37647v1, (3.4)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-ordered-wave-kernel-scale",
+      "decl": "SWER6Amplitude.orderedWaveKernel_scale",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/AmplitudeScaling.lean",
+      "summary": "The speed-R ordered chain on rescaled coordinates equals the original unit-speed chain times the inverse speed to the power n.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "wave-kernel",
+        "scaling"
+      ],
+      "citation": "arXiv:2611.37647v1, (3.9)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutofftransfer-two-class-cutoff-to-uniform",
+      "decl": "SWER6CutoffTransfer.two_class_cutoff_to_uniform",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffClassTransfer.lean",
+      "summary": "Use distinct global and cutoff competitor classes to derive the cutoff bound, actual sharp rate limit and uniform real-p threshold.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-cutoff-control-le-global",
+      "decl": "SWER6Limits.cutoff_control_le_global",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffExhaustion.lean",
+      "summary": "Every cutoff objective is bounded by the global supremum using actual arbitrarily accurate global competitors and independent boundedness.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-cutoff-sup-le-global",
+      "decl": "SWER6Limits.cutoff_sup_le_global",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffExhaustion.lean",
+      "summary": "Bound the actual cutoff supremum by the independently bounded global objective supremum, retaining distinct competitor types.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 5.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-cutoff-exhaustion",
+      "decl": "SWER6Limits.cutoff_exhaustion",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffExhaustion.lean",
+      "summary": "Derive bounded cutoff suprema, monotonicity and real-index convergence from approximation, monotone embeddings and eventual cofinal inclusion.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 5.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutofftransfer-cutoff-eventual-upper",
+      "decl": "SWER6CutoffTransfer.cutoff_eventual_upper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransfer.lean",
+      "summary": "Choose a fixed cutoff using vanishing error, then derive the eventual global upper rate from fixed-cutoff eventual estimates.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 5.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutofftransfer-cutoff-to-second-moment",
+      "decl": "SWER6CutoffTransfer.cutoff_to_second_moment",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransfer.lean",
+      "summary": "Derive the sharp rate limit from cutoff transfer, vanishing error, fixed-control limits and an independent rough bound; the sharp limit is not assumed.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutofftransfer-cutoff-to-uniform-real-p",
+      "decl": "SWER6CutoffTransfer.cutoff_to_uniform_real_p",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransfer.lean",
+      "summary": "Derive the second-moment rate limit and one threshold for all real p at least two from cutoff estimates and controlwise comparisons.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutoffcontrols-zeroobjective-sup",
+      "decl": "SWER6CutoffControls.zeroObjective_sup",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransferControls.lean",
+      "summary": "Compute the actual supremum of the zero-objective control fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutoffcontrols-inverse-error-consumer",
+      "decl": "SWER6CutoffControls.inverse_error_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransferControls.lean",
+      "summary": "Instantiate cutoff-to-uniform transfer with actual inverse rates and a nonzero error tending to zero.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutoffcontrols-nonvanishing-error-other-inputs",
+      "decl": "SWER6CutoffControls.nonvanishing_error_other_inputs",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransferControls.lean",
+      "summary": "Verify the remaining cutoff-transfer inputs for a constant-error counterexample to deleting error decay.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutoffcontrols-nonvanishing-error-not-zero",
+      "decl": "SWER6CutoffControls.nonvanishing_error_not_zero",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransferControls.lean",
+      "summary": "The actual constant-one error does not converge to zero.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutoffcontrols-missing-error-decay-limit-fails",
+      "decl": "SWER6CutoffControls.missing_error_decay_limit_fails",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransferControls.lean",
+      "summary": "The constant-error fixture fails to converge to its actual zero objective supremum.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6cutoffcontrols-missing-error-decay-uniform-fails",
+      "decl": "SWER6CutoffControls.missing_error_decay_uniform_fails",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTransferControls.lean",
+      "summary": "The constant-error fixture also refutes the claimed sharp threshold over all real p.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantiltcontrols-wrong-mean-norm",
+      "decl": "SWEGaussianTiltControls.wrong_mean_norm",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianControls.lean",
+      "summary": "An actual noncentered zero-variance Gaussian fixture has tilt norm exp one, exposing the missing centering factor.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantiltcontrols-signed-observable-consumer",
+      "decl": "SWEGaussianTiltControls.signed_observable_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianControls.lean",
+      "summary": "A concrete signed observable with negative mass and positive pairing satisfies the actual Gaussian tilt lower-bound consumer.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-pos",
+      "decl": "SWEGaussianTilt.tilt_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "The defined Gaussian exponential tilt is pointwise strictly positive.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-norm-rpow",
+      "decl": "SWEGaussianTilt.tilt_norm_rpow",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Rewrite each real power of the actual tilt norm as an explicit exponential factor times an exponential of the Gaussian variable.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-aestronglymeasurable",
+      "decl": "SWEGaussianTilt.tilt_aestronglyMeasurable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Derive almost-everywhere strong measurability of the actual tilt from the centered Gaussian law.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-norm-rpow-integrable",
+      "decl": "SWEGaussianTilt.tilt_norm_rpow_integrable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Derive integrability of every real power of the actual tilt norm from Gaussian exponential integrability.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-moment",
+      "decl": "SWEGaussianTilt.tilt_moment",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Evaluate the actual integral of every real norm power of a centered Gaussian exponential tilt.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-memlp",
+      "decl": "SWEGaussianTilt.tilt_memLp",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Prove MemLp of the actual Gaussian tilt at every positive finite real exponent.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-tilt-lpnorm",
+      "decl": "SWEGaussianTilt.tilt_lpNorm",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Evaluate the exact real Lq norm of the actual Gaussian tilt, with its integrability proved separately.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-holder-pairing",
+      "decl": "SWEGaussianTilt.holder_pairing",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Derive product integrability and the absolute paired-expectation bound for an actual signed observable and Gaussian tilt.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, (1.17), (7.3)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-pairing-lower",
+      "decl": "SWEGaussianTilt.pairing_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "Derive the observable norm lower bound from its actual signed pairing and the exact Gaussian exponential cost.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, (7.3)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swegaussiantilt-normalized-tilt-consumer",
+      "decl": "SWEGaussianTilt.normalized_tilt_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/GaussianTilt.lean",
+      "summary": "For real p at least two and variance R times p-minus-one times squared control size, derive the p-independent cost, product integrability and lower bound.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 7.2."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-nearobjective-bdd",
+      "decl": "SWER6LimitControls.nearObjective_bdd",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The nonattained-objective fixture has an explicitly bounded objective range.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-nearobjective-sup",
+      "decl": "SWER6LimitControls.nearObjective_sup",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "Compute the actual supremum one of the open-sublevel objective fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-nearobjective-not-attained",
+      "decl": "SWER6LimitControls.nearObjective_not_attained",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The open-sublevel fixture has no control attaining its supremum.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-nonattained-objective-uniform-consumer",
+      "decl": "SWER6LimitControls.nonattained_objective_uniform_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "Exercise near-optimizer threshold selection with a genuinely nonattained objective.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-nearobjective-nonconstant",
+      "decl": "SWER6LimitControls.nearObjective_nonconstant",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The nonattained objective fixture is genuinely nonconstant.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-distinct-class-exhaustion-consumer",
+      "decl": "SWER6LimitControls.distinct_class_exhaustion_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "Instantiate the cutoff theorem with an actual distinct Option competitor type and explicit approximation/inclusion witnesses.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-pointwiseonly-fixed-p",
+      "decl": "SWER6LimitControls.pointwiseOnly_fixed_p",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The indicator fixture converges to zero for every fixed real p.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-pointwiseonly-not-uniform",
+      "decl": "SWER6LimitControls.pointwiseOnly_not_uniform",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The same fixture has no common threshold over the unbounded real-p range.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-unbounded-objective",
+      "decl": "SWER6LimitControls.unbounded_objective",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The identity objective on the real line is not bounded above.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-no-unbounded-sup-domination",
+      "decl": "SWER6LimitControls.no_unbounded_sup_domination",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The totalized real supremum cannot dominate all values of the unbounded identity objective.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-binary-sup",
+      "decl": "SWER6LimitControls.binary_sup",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "Compute the actual supremum of the binary-control counterexample.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-zero-cutoff-sup",
+      "decl": "SWER6LimitControls.zero_cutoff_sup",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "Compute the actual zero cutoff supremum in the missing-cofinality fixture.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-missing-cofinal-bridges",
+      "decl": "SWER6LimitControls.missing_cofinal_bridges",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The cutoff counterexample satisfies approximation and monotonicity while failing actual cofinal inclusion.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-missing-cofinal-limit-fails",
+      "decl": "SWER6LimitControls.missing_cofinal_limit_fails",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "The cutoff counterexample does not converge to the actual global supremum when cofinal inclusion is absent.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limitcontrols-shrinking-time-joint-scale",
+      "decl": "SWER6LimitControls.shrinking_time_joint_scale",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/LimitControls.lean",
+      "summary": "Verify the actual joint scale along t equals one-over-n and p equals n-to-the-fourth plus two, allowing shrinking positive times.",
+      "status": "internal",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "semantic-control"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-physicalradius-factor",
+      "decl": "SWER6Limits.physicalRadius_factor",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/PhysicalThreshold.lean",
+      "summary": "Factor the defined physical radius into the exact theta, p-minus-one and time powers.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, (1.8), (1.10), (1.11), Lemma 3.1, (3.6), (3.7), Theorem 5.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-joint-scale-threshold",
+      "decl": "SWER6Limits.joint_scale_threshold",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/PhysicalThreshold.lean",
+      "summary": "Construct an explicit positive joint-scale threshold forcing the defined physical radius beyond a prescribed positive radius.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, (3.6), (3.7)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-uniform-to-physical-joint",
+      "decl": "SWER6Limits.uniform_to_physical_joint",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/PhysicalThreshold.lean",
+      "summary": "Transport a uniform real-p radius threshold to the joint physical scale for all positive times, with no time-at-least-one restriction.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 1.1, (1.9), (1.10), (1.11), Theorem 6.1, Theorem 7.2."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-broad-test-lower",
+      "decl": "SWERayleighPositivity.broad_test_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Use normalized broad tests and actual potential/kinetic integral estimates to derive a spectral lower bound.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-coefficient-pos",
+      "decl": "SWERayleighPositivity.coefficient_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Prove strict positivity of the broad-test coefficient under the explicit large-scale inequality.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-phi-lower",
+      "decl": "SWERayleighPositivity.phi_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Integrate a spectral lower bound into the actual square-root spectral functional, retaining time integrability.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-positive-objective",
+      "decl": "SWERayleighPositivity.positive_objective",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Derive a strictly positive actual spectral-integral objective after subtracting the quadratic control cost.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-broad-positive-consumer",
+      "decl": "SWERayleighPositivity.broad_positive_consumer",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Combine broad-test witnesses, actual integrals and the small-scale inequality to obtain a positive objective.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-exists-small-scale",
+      "decl": "SWERayleighPositivity.exists_small_scale",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Construct a positive scale satisfying both the broad-test admissibility threshold and strict cost inequality.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swerayleighpositivity-exists-positive-objective",
+      "decl": "SWERayleighPositivity.exists_positive_objective",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "Derive existence of a strictly positive actual objective at an admissible small scale from broad-test and integrability inputs.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-objective-le-of-rates",
+      "decl": "SWER6Limits.objective_le_of_rates",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/UniformLimits.lean",
+      "summary": "Derive every objective value bound from fixed-control rate convergence, lower comparison and an independent rough upper rate.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-objective-bounded-nonempty",
+      "decl": "SWER6Limits.objective_bounded_nonempty",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/UniformLimits.lean",
+      "summary": "Derive boundedness, nonemptiness and nonnegative finite supremum using the zero control before sharp-limit arguments.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 1.1, (1.12)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-uniform-real-p-threshold",
+      "decl": "SWER6Limits.uniform_real_p_threshold",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/UniformLimits.lean",
+      "summary": "Choose one near-optimizer before extracting a common large-radius threshold for every real p at least two.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 1.1, Theorem 6.1, Theorem 7.2."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r6-swer6limits-rough-to-uniform-real-p",
+      "decl": "SWER6Limits.rough_to_uniform_real_p",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/UniformLimits.lean",
+      "summary": "Combine the independent rough bound and controlwise comparison with the upper-rate limit to derive boundedness and uniform real-p convergence.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-consumer"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7reconstruction-factorial-series-upper",
+      "decl": "SWEExactMomentsR7.FactorialSeries.factorial_series_upper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/ReconstructionUpper.lean",
+      "summary": "Prove summability and sharp exponential upper bound for the actual powered factorial series for kappa>=1.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ],
+      "citation": "arXiv:2611.37647v1, (5.10)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-factorial-log-error-limit",
+      "decl": "SWEExactMomentsR7Gamma.factorial_log_error_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Prove that the logarithmic factorial remainder log(n!)-n*log(n)+n divided by n tends to zero.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-gamma-between-factorials",
+      "decl": "SWEExactMomentsR7Gamma.gamma_between_factorials",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Bracket Gamma(y+1) between adjacent factorials when m<=y<=m+1 and m>=1.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-scaled-factorial-log-limit",
+      "decl": "SWEExactMomentsR7Gamma.scaled_factorial_log_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Transport integer Stirling to an integer scale m(n), retaining convergence and vanishing logarithmic rounding-error hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-floor-log-drift-limit",
+      "decl": "SWEExactMomentsR7Gamma.floor_log_drift_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Prove that the relative floor error at scale b*n times log(n) tends to zero for b>0.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-gamma-scaled-log-limit",
+      "decl": "SWEExactMomentsR7Gamma.gamma_scaled_log_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Derive the scaled logarithmic Gamma rate b*log(b) by integer bracketing for every real b>0.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-gamma-factorial-log-limit",
+      "decl": "SWEExactMomentsR7Gamma.gamma_factorial_log_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Prove the normalized log Gamma/factorial ratio tends to b*log(b) for every real b>0.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7gamma-gamma-factorial-root-limit",
+      "decl": "SWEExactMomentsR7Gamma.gamma_factorial_root_limit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/RootNormalization.lean",
+      "summary": "Prove the actual real-b Gamma/factorial nth-root limit b^b without assuming the target ratio asymptotic.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "conditional-consumer"
+      ],
+      "citation": "arXiv:2611.37647v1, (5.10)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7coefficient-poisson-total-power-series",
+      "decl": "SWEExactMomentsR7.FactorialSeries.poisson_total_power_series",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/Total.lean",
+      "summary": "Prove summability and the exp(kappa*r) bound for the total powered factorial series from actual Poisson masses, for kappa>=1.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7coefficient-poisson-restricted-hassum",
+      "decl": "SWEExactMomentsR7.FactorialSeries.poisson_restricted_hasSum",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/Weighted.lean",
+      "summary": "Identify an actual restricted Poisson probability with the corresponding restricted mass series.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r7-sweexactmomentsr7coefficient-poisson-restricted-rpow",
+      "decl": "SWEExactMomentsR7.FactorialSeries.poisson_restricted_rpow",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR7/Weighted.lean",
+      "summary": "Prove restricted powered Poisson masses summable and bounded by the same probability for kappa>=1.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "generic-lean-deduction",
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-power-le-tangent",
+      "decl": "SWEStaticScalar.power_le_tangent",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: power_le_tangent; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-power-penalty-isgreatest-of-balance",
+      "decl": "SWEStaticScalar.power_penalty_isGreatest_of_balance",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: power_penalty_isGreatest_of_balance; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-optimizer-balance",
+      "decl": "SWEStaticScalar.optimizer_balance",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: optimizer_balance; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-power-penalty-isgreatest",
+      "decl": "SWEStaticScalar.power_penalty_isGreatest",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: power_penalty_isGreatest; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-zero-penalty-islub",
+      "decl": "SWEStaticScalar.zero_penalty_isLUB",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: zero_penalty_isLUB; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-zero-penalty-not-attained",
+      "decl": "SWEStaticScalar.zero_penalty_not_attained",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: zero_penalty_not_attained; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-scaled-power-penalty-isgreatest",
+      "decl": "SWEStaticScalar.scaled_power_penalty_isGreatest",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: scaled_power_penalty_isGreatest; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-two-power-isgreatest",
+      "decl": "SWEStaticScalar.two_power_isGreatest",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: two_power_isGreatest; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-inner-static-isgreatest",
+      "decl": "SWEStaticScalar.inner_static_isGreatest",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: inner_static_isGreatest; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-outer-static-isgreatest",
+      "decl": "SWEStaticScalar.outer_static_isGreatest",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: outer_static_isGreatest; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ],
+      "citation": "arXiv:2611.37647v1, Proposition B.1, (B.2)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-m-static-isgreatest",
+      "decl": "SWEStaticScalar.M_static_isGreatest",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: M_static_isGreatest; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-restrict-positive-domain",
+      "decl": "SWEStaticScalar.restrict_positive_domain",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: restrict_positive_domain; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-inner-static-isgreatest-positive",
+      "decl": "SWEStaticScalar.inner_static_isGreatest_positive",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: inner_static_isGreatest_positive; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-m-static-isgreatest-positive",
+      "decl": "SWEStaticScalar.M_static_isGreatest_positive",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: M_static_isGreatest_positive; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticm-eq",
+      "decl": "SWEStaticScalar.staticM_eq",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticM_eq; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticinner-eq",
+      "decl": "SWEStaticScalar.staticInner_eq",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticInner_eq; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-statick-pos",
+      "decl": "SWEStaticScalar.staticK_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticK_pos; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-sqrt-staticinner",
+      "decl": "SWEStaticScalar.sqrt_staticInner",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: sqrt_staticInner; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticd-eq-k",
+      "decl": "SWEStaticScalar.staticD_eq_K",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticD_eq_K; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-log-statick",
+      "decl": "SWEStaticScalar.log_staticK",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: log_staticK; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticd-pos",
+      "decl": "SWEStaticScalar.staticD_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticD_pos; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticd-eq",
+      "decl": "SWEStaticScalar.staticD_eq",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticD_eq; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticm-pos",
+      "decl": "SWEStaticScalar.staticM_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticM_pos; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticd-eq-m",
+      "decl": "SWEStaticScalar.staticD_eq_M",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticD_eq_M; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticd-eq-bcc",
+      "decl": "SWEStaticScalar.staticD_eq_BCC",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Scalar normalization in the Balan–Chen–Chen calibration. Identification with the spatial variational problem requires a separate argument.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ],
+      "citation": "arXiv:2611.37647v1, Proposition B.1, (B.2)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticinner-zero",
+      "decl": "SWEStaticScalar.staticInner_zero",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticInner_zero; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-swestaticscalar-staticinner-zero-not-attained",
+      "decl": "SWEStaticScalar.staticInner_zero_not_attained",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Scalar.lean",
+      "summary": "Actual scalar calibration theorem: staticInner_zero_not_attained; model application remains external.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-series-factorial-le-gamma",
+      "decl": "SWEExactMomentsR8.Series.factorial_le_gamma",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Series.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ],
+      "summary": "Deterministic factorial le gamma deduction under the explicit hypotheses in the declaration in SWEExactMomentsR8/Series.lean; model identification remains external."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/r8-series-gamma-envelope-summable",
+      "decl": "SWEExactMomentsR8.Series.gamma_envelope_summable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR8/Series.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "generic-lean-deduction"
+      ],
+      "citation": "arXiv:2611.37647v1, (5.10).",
+      "summary": "Deterministic gamma envelope summable deduction under the explicit hypotheses in the declaration in SWEExactMomentsR8/Series.lean; model identification remains external."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofffeaturederivativenorms",
+      "decl": "SWEColored.CutoffFeatureDerivativeNorms",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveCutoffControls.lean",
+      "summary": "Exact cutoff Gaussian derivative norm proposition, proved by SWEColored.cutoffFeatureDerivativeNorms.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Lemma 5.3 and (5.2)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofflogsplit",
+      "decl": "SWEColored.CutoffLogSplit",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveCutoffTail.lean",
+      "summary": "The original proposition, proved by SWEColored.cutoffLogSplit.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "(5.13)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofftailestimate",
+      "decl": "SWEColored.CutoffTailEstimate",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveCutoffTail.lean",
+      "summary": "The original proposition, proved by SWEColored.cutoffTailEstimate.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "(5.14)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-deterministicwavegrowth",
+      "decl": "SWEColored.DeterministicWaveGrowth",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveUniformLower.lean",
+      "summary": "Deterministic endpoint growth under Hypothesis A.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Theorem 4.7"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-fixedcutoffupper",
+      "decl": "SWEColored.FixedCutoffUpper",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveCutoffControls.lean",
+      "summary": "Fixed-cutoff upper bound in pairing-series form.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Theorem 5.2"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-roughmomentbound",
+      "decl": "SWEColored.RoughMomentBound",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveRoughBound.lean",
+      "summary": "The original proposition, proved by SWEColored.roughMomentBound.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Lemma 5.15 and (5.11)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-spatialtest",
+      "decl": "SWEColored.SpatialTest",
+      "kind": "definition",
+      "file": "SWEExactMomentsR4/SpatialRayleigh.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-attenuatedchaosexpansion",
+      "decl": "SWEColored.WaveMomentModel.AttenuatedChaosExpansion",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveEndpointChaos.lean",
+      "summary": "Attenuated endpoint expansion in L² with the transported ordered kernels.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "(3.12) and (7.2)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-balanconussecondmomentlower",
+      "decl": "SWEColored.WaveMomentModel.BalanConusSecondMomentLower",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentPositivity.lean",
+      "summary": "Physical second-moment lower bound at the matched intensity.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Balan–Conus Theorem 7.2"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-extendedmomentcomparison",
+      "decl": "SWEColored.WaveMomentModel.ExtendedMomentComparison",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentModel.lean",
+      "summary": "Extended-norm comparison with the second moment at increased intensity.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "(1.15), Lê comparison"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-isonormallaws",
+      "decl": "SWEColored.WaveMomentModel.IsonormalLaws",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentModel.lean",
+      "summary": "Isonormal Gaussian laws on the feature space.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Lemma 4.1"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-rescalinglaw",
+      "decl": "SWEColored.WaveMomentModel.RescalingLaw",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentModel.lean",
+      "summary": "Equality in law with the attenuated rescaled endpoint.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Lemma 3.1"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-wickexpansion",
+      "decl": "SWEColored.WaveMomentModel.WickExpansion",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentModel.lean",
+      "summary": "Wick exponential expansion in L².",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "(7.1)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-wienerisometry",
+      "decl": "SWEColored.WaveMomentModel.WienerIsometry",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentModel.lean",
+      "summary": "Multiple Wiener integral isometry and cross-degree orthogonality.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "Nualart (2006), §1.1.2(iii)"
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-attenuatedendpoint-gaussianholder",
+      "decl": "SWEColored.WaveMomentModel.attenuatedEndpoint_gaussianHolder",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveGaussianLower.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-attenuatedendpoint-uniformlower-feature",
+      "decl": "SWEColored.WaveMomentModel.attenuatedEndpoint_uniformLower_feature",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/FeaturePotentialRegularity.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-controlobjective-bddabove",
+      "decl": "SWEColored.WaveMomentModel.controlObjective_bddAbove",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveRoughBound.lean",
+      "summary": "The actual variational objective range is bounded above.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, Proof of Theorem 7.2."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-elpnorm-le-fullendpoint-two",
+      "decl": "SWEColored.WaveMomentModel.eLpNorm_le_fullEndpoint_two",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveMomentFiniteness.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-elpnorm-rescaling",
+      "decl": "SWEColored.WaveMomentModel.eLpNorm_rescaling",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveMomentModel.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-fullsecondmoment",
+      "decl": "SWEColored.WaveMomentModel.fullSecondMoment",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveSecondMoment.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-fullsecondmoment-eq-pairingmomentseries",
+      "decl": "SWEColored.WaveMomentModel.fullSecondMoment_eq_pairingMomentSeries",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveSecondMoment.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-physicalmomentupper",
+      "decl": "SWEColored.WaveMomentModel.physicalMomentUpper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveMomentUpper.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-physicalmoment-uniformlower",
+      "decl": "SWEColored.WaveMomentModel.physicalMoment_uniformLower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveMomentLower.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-physicalmoment-uniformupper",
+      "decl": "SWEColored.WaveMomentModel.physicalMoment_uniformUpper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveMomentUpper.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-secondmomentupper",
+      "decl": "SWEColored.WaveMomentModel.secondMomentUpper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveFullUpper.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone",
+      "decl": "SWEColored.WaveMomentModel.theoremOneOne",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveTheoremOneOne.lean",
+      "summary": "Original 13-premise form of Theorem 1.1. The 12-premise theoremOneOne' specialises it using the proved cutoff Gaussian derivative norm identity.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, Theorem 1.1 and (1.9)–(1.11)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-variationalconstant-pos",
+      "decl": "SWEColored.WaveMomentModel.variationalConstant_pos",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveMomentPositivity.lean",
+      "summary": "D is strictly positive under the named premises.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, Proof of Theorem 1.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-coloredcovariance-eq-riesz",
+      "decl": "SWEColored.coloredCovariance_eq_riesz",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/ColoredCovariance.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofffeaturederivativenormsq",
+      "decl": "SWEColored.cutoffFeatureDerivativeNormSq",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveCutoffControls.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofffeaturepotential",
+      "decl": "SWEColored.cutoffFeaturePotential",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveCutoffControls.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofffeaturepotential-abs-le",
+      "decl": "SWEColored.cutoffFeaturePotential_abs_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveCutoffControls.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofffeaturepotential-hypa",
+      "decl": "SWEColored.cutoffFeaturePotential_hypA",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffPotentialRegularity.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutofftailerror-tendsto-zero",
+      "decl": "SWEColored.cutoffTailError_tendsto_zero",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveCutoffTail.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutoffvariationalconstant-le-global",
+      "decl": "SWEColored.cutoffVariationalConstant_le_global",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffObjectiveComparison.lean",
+      "summary": "The true cutoff objective supremum is at most D.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, Proof of Theorem 5.1."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-deterministicwaveendpoint",
+      "decl": "SWEColored.deterministicWaveEndpoint",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/DeterministicWaveSeries.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-deterministicwaveendpoint-one-le",
+      "decl": "SWEColored.deterministicWaveEndpoint_one_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/DeterministicWaveSeries.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-deterministicwaveseries-summable",
+      "decl": "SWEColored.deterministicWaveSeries_summable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/DeterministicWaveSeries.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-deterministicwaveseries-uniform",
+      "decl": "SWEColored.deterministicWaveSeries_uniform",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/DeterministicWaveSeries.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-featuretensortransform-prod-ae",
+      "decl": "SWEColored.featureTensorTransform_prod_ae",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedFeatureTransport.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-featuretransform",
+      "decl": "SWEColored.featureTransform",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/OrderedFeatureTransport.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-lintegral-observationfeature-overlap",
+      "decl": "SWEColored.lintegral_observationFeature_overlap",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedFeatureTransport.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-measurable-orderedwavekernel",
+      "decl": "SWEColored.measurable_orderedWaveKernel",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedWaveKernel.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-orderscaledtime",
+      "decl": "SWEColored.orderScaledTime",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/WaveMomentUpper.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-orderedfeaturetensor-coefn",
+      "decl": "SWEColored.orderedFeatureTensor_coeFn",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedFeatureTransport.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-orderedwavekernel-integral",
+      "decl": "SWEColored.orderedWaveKernel_integral",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedWaveMass.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-orderedwavekernel-succ",
+      "decl": "SWEColored.orderedWaveKernel_succ",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedWaveKernel.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-spatiallambda",
+      "decl": "SWEColored.spatialLambda",
+      "kind": "definition",
+      "file": "SWEExactMomentsR4/SpatialRayleigh.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-spatiallambda-measurable-in-time",
+      "decl": "SWEColored.spatialLambda_measurable_in_time",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/SpatialRayleigh.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-spatiallambda-nonneg",
+      "decl": "SWEColored.spatialLambda_nonneg",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/SpatialRayleigh.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-spatialphi",
+      "decl": "SWEColored.spatialPhi",
+      "kind": "definition",
+      "file": "SWEExactMomentsR4/SpatialRayleigh.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-spatialphi-integrable",
+      "decl": "SWEColored.spatialPhi_integrable",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR4/SpatialRayleigh.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-symmetrizedorderedfeaturetensor-coefn",
+      "decl": "SWEColored.symmetrizedOrderedFeatureTensor_coeFn",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedFeatureTransport.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-unitfeaturepotential-hypa",
+      "decl": "SWEColored.unitFeaturePotential_hypA",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/FeaturePotentialRegularity.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-variationalconstant",
+      "decl": "SWEColored.variationalConstant",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/ColoredVariational.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavekernel-integral-space",
+      "decl": "SWEColored.waveKernel_integral_space",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/OrderedWaveKernel.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/sweexactmomentsr4-variational-rayleigh",
+      "decl": "SWEExactMomentsR4.Variational.rayleigh",
+      "kind": "definition",
+      "file": "SWEExactMomentsR4/Variational.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/sweextendedradius-radius",
+      "decl": "SWEExtendedRadius.radius",
+      "kind": "definition",
+      "file": "SWEExactMomentsR5/RadiusDefinition.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swerayleighpositivity-phi",
+      "decl": "SWERayleighPositivity.phi",
+      "kind": "definition",
+      "file": "SWEExactMomentsR6/RayleighPositivity.lean",
+      "summary": "See the numbered correspondence in COVERAGE.md for scope and hypotheses.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "citation": "arXiv:2611.37647v1, see COVERAGE.md."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-cutoff-norms",
+      "decl": "SWEColored.WaveMomentModel.theoremOneOne'",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveTheoremOneOneCutoffNorms.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-deduction"
+      ],
+      "summary": "The 12-premise form of Theorem 1.1. The nine-premise theoremOneOne''' specialises it using three proved pairing-series estimates.",
+      "citation": "arXiv:2611.37647v1, Theorem 1.1 and (1.9)–(1.11).",
+      "depends_on": [
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutoff-gaussian-derivative-norm"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-cutoff-gaussian-derivative-norm",
+      "decl": "SWEColored.cutoffFeatureDerivativeNorms",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffDerivativeNorms.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "gaussian-feature",
+        "moment-asymptotics"
+      ],
+      "summary": "Proves square integrability and the exact squared cutoff Gaussian derivative norm for every mixed derivative and observation point as in (5.2).",
+      "citation": "arXiv:2611.37647v1, Lemma 5.3 and (5.2)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-diagonalchainkernel-append-le",
+      "decl": "SWEColored.diagonalChainKernel_append_le",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/ChainDeletion.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "The factorial-symmetrized kernel on a concatenated cone chain is at most the product of the two subchain kernels.",
+      "citation": "arXiv:2611.37647v1, (5.9)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-pairingmomentseries-add-le-mul",
+      "decl": "SWEColored.pairingMomentSeries_add_le_mul",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/PairingSubadditivity.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "The exact pairing series for a sum of measurable nonnegative covariances is bounded by the product of their series.",
+      "citation": "arXiv:2611.37647v1, Lemma 5.14."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-roughmomentbound",
+      "decl": "SWEColored.roughMomentBound",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RoughPairingAssembly.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "Both rough bounds hold for the actual pairing and Gamma series with the printed domains and parameter dependence.",
+      "citation": "arXiv:2611.37647v1, Lemma 5.15 and (5.11)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-cutofflogsplit",
+      "decl": "SWEColored.cutoffLogSplit",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/RoughPairingAssembly.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "The real logarithm of the full moment series is bounded by the sum of the cutoff and discarded log series.",
+      "citation": "arXiv:2611.37647v1, (5.13)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-cutofftailestimate",
+      "decl": "SWEColored.cutoffTailEstimate",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/CutoffTailProof.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "The actual discarded log rate satisfies the four-term bound with constants independent of N and R.",
+      "citation": "arXiv:2611.37647v1, (5.14)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-pairing-estimates",
+      "decl": "SWEColored.WaveMomentModel.theoremOneOne'''",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics",
+        "conditional-deduction"
+      ],
+      "summary": "Theorem 1.1 conditional on 9 named premises. It gives the actual positive finite D, the joint limit with a uniform threshold, and both raw-moment limits. The premises are WaveMomentModel.RescalingLaw (Lemma 3.1), WaveMomentModel.ExtendedMomentComparison ((1.15), Lê comparison), WaveMomentModel.AttenuatedChaosExpansion ((3.12) and (7.2)), WaveMomentModel.IsonormalLaws (Lemma 4.1), WaveMomentModel.WienerIsometry (Nualart (2006), §1.1.2(iii)), WaveMomentModel.WickExpansion ((7.1)), DeterministicWaveGrowth (Theorem 4.7), FixedCutoffUpper (Theorem 5.2), WaveMomentModel.BalanConusSecondMomentLower (Balan–Conus Theorem 7.2). The model supplies the stochastic variables and Wiener maps as data. No Skorohod solution is constructed in Lean.",
+      "citation": "arXiv:2611.37647v1, Theorem 1.1 and (1.9)–(1.11).",
+      "depends_on": [
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-cutoff-norms",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-roughmomentbound",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-cutofflogsplit",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-cutofftailestimate"
+      ]
+    }
+  ]
+}

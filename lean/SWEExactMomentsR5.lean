@@ -1,0 +1,11 @@
+module
+
+public import SWEExactMomentsR5.CompactRadius
+public import SWEExactMomentsR5.CriticalControl
+public import SWEExactMomentsR5.FeatureConsumer
+public import SWEExactMomentsR5.FeaturePotential
+public import SWEExactMomentsR5.FeatureSpace
+public import SWEExactMomentsR5.GaussianFeature
+public import SWEExactMomentsR5.MinimumFeasible
+public import SWEExactMomentsR5.RadiusApplication
+public import SWEExactMomentsR5.RadiusDefinition

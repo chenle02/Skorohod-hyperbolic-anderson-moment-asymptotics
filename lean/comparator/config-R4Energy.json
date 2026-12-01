@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Audit.R4Energy.Challenge",
+  "solution_module": "Audit.R4Energy.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR4.Energy.energy_coercive",
+    "SWECompanionAudit.SWEExactMomentsR4.Energy.gradient_sq_le_energy",
+    "SWECompanionAudit.SWEExactMomentsR4.Energy.energy_rate_exact",
+    "SWECompanionAudit.SWEExactMomentsR4.Energy.energy_rate",
+    "SWECompanionAudit.SWEExactMomentsR4.Energy.energy_switch_le",
+    "SWECompanionAudit.SWEExactMomentsR4.Energy.energy_growth_on_block"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

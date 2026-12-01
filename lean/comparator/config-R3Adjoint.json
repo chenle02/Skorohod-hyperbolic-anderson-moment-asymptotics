@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Audit.R3Adjoint.Challenge",
+  "solution_module": "Audit.R3Adjoint.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.adjoint_domain_eq_of_graph_core",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.adjoint_domain_iff_square_summable",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.adjoint_domain_iff_square_summable_of_graph_core",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.adjoint_hasSum_and_norm",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.coefficient_continuous",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.coefficient_tendsto",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.coefficient_weighted_contraction",
+    "SWECompanionAudit.SWEExactMomentsR3.Adjoint.duality_of_graph_closure"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

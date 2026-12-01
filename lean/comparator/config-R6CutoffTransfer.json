@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Audit.R6CutoffTransfer.Challenge",
+  "solution_module": "Audit.R6CutoffTransfer.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6CutoffTransfer.cutoff_eventual_upper",
+    "SWECompanionAudit.SWER6CutoffTransfer.cutoff_to_second_moment",
+    "SWECompanionAudit.SWER6CutoffTransfer.cutoff_to_uniform_real_p"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

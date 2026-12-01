@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Audit.R2.Challenge",
+  "solution_module": "Audit.R2.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR2.matching_sum",
+    "SWECompanionAudit.SWEExactMomentsR2.permutation_matching_sum",
+    "SWECompanionAudit.SWEExactMomentsR2.mixed_matching_sum",
+    "SWECompanionAudit.SWEExactMomentsR2.mixed_choose_normalization",
+    "SWECompanionAudit.SWEExactMomentsR2.mixed_variance_coefficient"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

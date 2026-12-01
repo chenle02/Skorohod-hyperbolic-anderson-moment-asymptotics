@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Audit.R3Covariance.Challenge",
+  "solution_module": "Audit.R3Covariance.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR3.Covariance.schur_bound",
+    "SWECompanionAudit.SWEExactMomentsR3.Covariance.schur_young",
+    "SWECompanionAudit.SWEExactMomentsR3.Covariance.square_difference_bound",
+    "SWECompanionAudit.SWEExactMomentsR3.Covariance.square_nonneg_of_approx",
+    "SWECompanionAudit.SWEExactMomentsR3.Covariance.square_tendsto",
+    "SWECompanionAudit.SWEExactMomentsR3.Covariance.weighted_left"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

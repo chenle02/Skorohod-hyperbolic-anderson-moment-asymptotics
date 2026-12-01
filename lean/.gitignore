@@ -1,0 +1,6 @@
+.lake/
+.lake-build/
+site/
+__pycache__/
+.venv/
+.venv-docs/

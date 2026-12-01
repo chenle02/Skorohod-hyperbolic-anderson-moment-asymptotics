@@ -1,0 +1,22 @@
+# Changelog
+
+This file records notable changes to *Moment Asymptotics for the Hyperbolic Anderson Model: Skorohod Case*: the papers, the Growing waves video series, the website and the Lean companion. Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) and entries follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-01
+
+### Added
+
+- Links to the two papers on arXiv, with the SHA-256 checksums of the versions the Lean companion cites: *Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime* ([arXiv:2611.37647v1](https://arxiv.org/abs/2611.37647v1)) and *Exact exponential growth for one-dimensional wave equations with time-dependent potentials* ([arXiv:2611.38873v1](https://arxiv.org/abs/2611.38873v1)). [Manuscripts](manuscript/README.md)
+- The first six episodes of *Growing waves*, a video series that grows with the work, with descriptions and captions. [Episode index](episodes/README.md)
+- The website ([`docs/`](docs/)) and an entry point for coding agents ([`llms.txt`](llms.txt)).
+- The Lean companion, under Apache-2.0. [Lean companion](lean/README.md) · [License](lean/LICENSE)
+  - `SWEColored.WaveMomentModel.theoremOneOne'''` proves Theorem 1.1 of arXiv:2611.37647v1 conditional on 9 named premises. It defines the constant D concretely, proves 0 < D and that the objective range is bounded above, and derives the joint limit (1.9) with one threshold for all moment orders p ≥ 2 and times t > 0, and the raw-moment limits (1.10) and (1.11). The Lean model takes the stochastic variables and Wiener maps as data; no Skorohod solution is constructed in Lean.
+  - Proved in Lean along the way, among others: Lemma 5.3 and (5.2), (5.9), Lemma 5.14, Lemma 5.15 and (5.11), (5.13) and (5.14), Theorems 5.1, 6.1 and 7.2 (from the premises), and Lemmas 5.12 and 7.1.
+  - The coverage map classifies 102 numbered rows: 14 formalised as stated, 7 in an equivalent form, 11 conditional proofs, 5 named premises, 1 weaker, 19 partly and 45 not formalised. [Coverage map](lean/COVERAGE.md)
+- A link to Le Chen's separate work on the Stratonovich case: *Stratonovich Waves Driven by Space-Time Gaussian Noise* ([arXiv:2611.23014](https://arxiv.org/abs/2611.23014)).
+- Licences: Apache-2.0 for the Lean code; CC BY 4.0 for the website, the repository text and the video descriptions and captions. [LICENSE.md](LICENSE.md)
+
+[Unreleased]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.0...main
+[1.0.0]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/releases/tag/v1.0.0

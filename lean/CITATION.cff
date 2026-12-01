@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated paper."
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+title: "Lean companion to Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime (arXiv:2611.37647)"
+authors:
+  - family-names: Balan
+    given-names: Raluca M.
+  - family-names: Chen
+    given-names: Le
+  - family-names: Wang
+    given-names: Jinxin
+abstract: >-
+  Partial Lean formalizations of analytic and algebraic deductions for the
+  colored-noise hyperbolic Anderson model. The coverage map identifies the
+  declarations and hypotheses for each result of the posted paper.
+keywords:
+  - Lean
+  - stochastic wave equation
+  - partial formalization
+  - moment asymptotics
+license: Apache-2.0
+repository-code: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics

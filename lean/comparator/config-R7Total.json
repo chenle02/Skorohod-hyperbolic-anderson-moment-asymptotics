@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Audit.R7Total.Challenge",
+  "solution_module": "Audit.R7Total.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR7.FactorialSeries.poisson_total_power_series"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

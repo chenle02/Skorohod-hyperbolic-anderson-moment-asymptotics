@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Audit.R7RootNormalization.Challenge",
+  "solution_module": "Audit.R7RootNormalization.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.factorial_log_error_limit",
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.gamma_between_factorials",
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.scaled_factorial_log_limit",
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.floor_log_drift_limit",
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.gamma_scaled_log_limit",
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.gamma_factorial_log_limit",
+    "SWECompanionAudit.SWEExactMomentsR7Gamma.gamma_factorial_root_limit"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

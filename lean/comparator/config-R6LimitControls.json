@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Audit.R6LimitControls.Challenge",
+  "solution_module": "Audit.R6LimitControls.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6LimitControls.nearObjective_bdd",
+    "SWECompanionAudit.SWER6LimitControls.nearObjective_sup",
+    "SWECompanionAudit.SWER6LimitControls.nearObjective_not_attained",
+    "SWECompanionAudit.SWER6LimitControls.nonattained_objective_uniform_consumer",
+    "SWECompanionAudit.SWER6LimitControls.nearObjective_nonconstant",
+    "SWECompanionAudit.SWER6LimitControls.distinct_class_exhaustion_consumer",
+    "SWECompanionAudit.SWER6LimitControls.pointwiseOnly_fixed_p",
+    "SWECompanionAudit.SWER6LimitControls.pointwiseOnly_not_uniform",
+    "SWECompanionAudit.SWER6LimitControls.unbounded_objective",
+    "SWECompanionAudit.SWER6LimitControls.no_unbounded_sup_domination",
+    "SWECompanionAudit.SWER6LimitControls.binary_sup",
+    "SWECompanionAudit.SWER6LimitControls.zero_cutoff_sup",
+    "SWECompanionAudit.SWER6LimitControls.missing_cofinal_bridges",
+    "SWECompanionAudit.SWER6LimitControls.missing_cofinal_limit_fails",
+    "SWECompanionAudit.SWER6LimitControls.shrinking_time_joint_scale"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,38 @@
+# Moment asymptotics for the hyperbolic Anderson model: Skorohod case
+
+> A series of work by Raluca M. Balan, Le Chen and Jinxin Wang on the one-dimensional stochastic wave equation (hyperbolic Anderson model) driven by Gaussian noise with covariance |t-s|^(-beta) |x-y|^(-alpha), alpha, beta in (0,1), in the Skorohod regime: papers, a Lean companion and the Growing waves video series. So far the series has two papers. The colored-noise paper (arXiv:2611.37647v1) identifies the sharp constant D for large-time and high-moment growth of ||u(t,x)||_p at the speed t_p^((4-alpha-beta)/(3-alpha)), t_p = (p-1)^(1/(4-alpha-beta)) t. The companion note, "Exact exponential growth for one-dimensional wave equations with time-dependent potentials" (arXiv:2611.38873v1), gives the deterministic growth estimates the colored-noise paper uses.
+>
+> Lean claim boundary: the Lean theorem SWEColored.WaveMomentModel.theoremOneOne''' proves Theorem 1.1 of arXiv:2611.37647v1 CONDITIONAL on <!--s:lean.premise_count-->9<!--/s--> named premises (listed in lean/README.md, section "Theorem 1.1"). It defines D concretely, proves that the objective range is nonempty and bounded above and that D > 0, and derives the joint limit (1.9) and the raw-moment limits (1.10)-(1.11). The premises are inputs, not theorems. The Lean model takes the stochastic variables and Wiener maps as data. No Skorohod solution is constructed in Lean.
+
+Authority order for the Lean claims: lean/README.md and lean/COVERAGE.md, then lean/claims.yaml, then this file and the site, which repeat them.
+
+## Required context
+
+- [README.md](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/README.md): papers, Lean claim boundary, episodes
+- [lean/README.md](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/README.md): Theorem 1.1 in Lean, the named premises, build, trust and axioms
+- [lean/COVERAGE.md](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/COVERAGE.md): verdict, Lean declaration and hypotheses for each numbered result and display
+- [arXiv:2611.37647v1 source](https://arxiv.org/src/2611.37647v1): TeX source of the colored-noise paper, version 1 (read this rather than the PDF)
+
+## Source and evidence
+
+- [lean/SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean): the Lean statement of Theorem 1.1
+- [lean/SWEExactMomentsR6/WaveMomentModel.lean](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/SWEExactMomentsR6/WaveMomentModel.lean): the model and most named premises
+- [lean/AxiomCheck.lean](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/AxiomCheck.lean): axiom report for the declarations cited in the coverage map
+- [lean/claims.yaml](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/claims.yaml): checked facts (large file)
+- [manuscript/README.md](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/manuscript/README.md): arXiv links and SHA-256 checksums of version 1, the version the Lean companion cites
+
+## Build gate
+
+In lean/, with the pinned lean-toolchain (Lean 4.35.0) and lake-manifest.json (do not run lake update): `lake exe cache get && lake build && lake env lean AxiomCheck.lean`. Expected axioms: propext, Classical.choice, Quot.sound. Challenge files in Audit/ and comparator/ contain intentional placeholders and are outside the default build.
+
+## Related
+
+- [Stratonovich case](https://chenle02.github.io/stratonovich-ham-second-moment/): Le Chen, "Stratonovich Waves Driven by Space-Time Gaussian Noise", arXiv:2611.23014; repository https://github.com/chenle02/stratonovich-ham-second-moment; Lean companion https://github.com/chenle02/stratonovich-ham-second-moment-lean. Not part of this repository.
+
+## Optional
+
+- [episodes/README.md](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/episodes/README.md): the "Growing waves" video series (six episodes so far; more will be added) with descriptions and captions
+- [CITATION.cff](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/CITATION.cff) and [lean/CITATION.cff](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/lean/CITATION.cff): citation metadata
+- [LICENSE.md](https://raw.githubusercontent.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/main/LICENSE.md): licensing (Lean code Apache-2.0; website, repository text, video descriptions and captions CC BY 4.0)
+- [Documentation site](https://chenle02.github.io/Skorohod-hyperbolic-anderson-moment-asymptotics/)
+- [arXiv:2611.37647v1](https://arxiv.org/abs/2611.37647v1)

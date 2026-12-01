@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Audit.R8Scalar.Challenge",
+  "solution_module": "Audit.R8Scalar.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEStaticScalar.power_le_tangent",
+    "SWECompanionAudit.SWEStaticScalar.power_penalty_isGreatest_of_balance",
+    "SWECompanionAudit.SWEStaticScalar.optimizer_balance",
+    "SWECompanionAudit.SWEStaticScalar.power_penalty_isGreatest",
+    "SWECompanionAudit.SWEStaticScalar.zero_penalty_isLUB",
+    "SWECompanionAudit.SWEStaticScalar.zero_penalty_not_attained",
+    "SWECompanionAudit.SWEStaticScalar.scaled_power_penalty_isGreatest",
+    "SWECompanionAudit.SWEStaticScalar.two_power_isGreatest",
+    "SWECompanionAudit.SWEStaticScalar.inner_static_isGreatest",
+    "SWECompanionAudit.SWEStaticScalar.outer_static_isGreatest",
+    "SWECompanionAudit.SWEStaticScalar.M_static_isGreatest",
+    "SWECompanionAudit.SWEStaticScalar.restrict_positive_domain",
+    "SWECompanionAudit.SWEStaticScalar.inner_static_isGreatest_positive",
+    "SWECompanionAudit.SWEStaticScalar.M_static_isGreatest_positive",
+    "SWECompanionAudit.SWEStaticScalar.staticM_eq",
+    "SWECompanionAudit.SWEStaticScalar.staticInner_eq",
+    "SWECompanionAudit.SWEStaticScalar.staticK_pos",
+    "SWECompanionAudit.SWEStaticScalar.sqrt_staticInner",
+    "SWECompanionAudit.SWEStaticScalar.staticD_eq_K",
+    "SWECompanionAudit.SWEStaticScalar.log_staticK",
+    "SWECompanionAudit.SWEStaticScalar.staticD_pos",
+    "SWECompanionAudit.SWEStaticScalar.staticD_eq",
+    "SWECompanionAudit.SWEStaticScalar.staticM_pos",
+    "SWECompanionAudit.SWEStaticScalar.staticD_eq_M",
+    "SWECompanionAudit.SWEStaticScalar.staticD_eq_BCC",
+    "SWECompanionAudit.SWEStaticScalar.staticInner_zero",
+    "SWECompanionAudit.SWEStaticScalar.staticInner_zero_not_attained"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,6 +1,6 @@
 This is episode 3 of a series on two papers by Raluca M. Balan, Le Chen and Jinxin Wang. We follow the two proofs of the note's main theorem. The upper bound (Section 3) freezes the potential on a time mesh, raises it by the time modulus, cuts off the initial data using the light cone, and controls an energy built from the frozen lambdas. Within the family of potentials satisfying Hypothesis A with a common bound B and a common time modulus w, its constants depend neither on the speed R nor on the individual potential, which gives one threshold for that whole family. The lower bound (Section 4) measures the wave by weighted averages against positive Dirichlet eigenfunctions on a bounded interval, keeps a fraction independent of R when the weight changes, and reaches the origin through the light cone.
 
-The papers are not yet public; this series is shared for review.
+The papers: "Exact exponential growth for one-dimensional wave equations with time-dependent potentials", arXiv:2611.38873 (https://arxiv.org/abs/2611.38873), and "Exact super-exponential moment growth for the one-dimensional hyperbolic Anderson model: Skorohod regime", arXiv:2611.37647 (https://arxiv.org/abs/2611.37647).
 
 Narrated with a synthetic voice; the video was produced with AI assistance.
 

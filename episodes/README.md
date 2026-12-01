@@ -1,6 +1,6 @@
-# Growing waves: moment asymptotics for the hyperbolic Anderson model
+# Growing waves: moment asymptotics for the hyperbolic Anderson model, Skorohod case
 
-The six videos are currently unlisted; links will be live at the public release. Descriptions and captions reproduce the November 2026 recordings. Their publication-status statements and equation numbers refer to the drafts used for those recordings. The [paper list](../README.md#papers) gives the current preprint links.
+Six episodes so far; new episodes will be added as the series continues. The videos are unlisted on YouTube and play from the links below. The descriptions name both papers on arXiv ([arXiv:2611.38873](https://arxiv.org/abs/2611.38873) and [arXiv:2611.37647](https://arxiv.org/abs/2611.37647)). The narration and captions were recorded in November 2026 from the drafts before posting, so some spoken equation and theorem numbers differ from the posted versions; corrected versions with on-screen errata will replace these videos.
 
 | Episode on YouTube | Description | Captions |
 |---|---|---|

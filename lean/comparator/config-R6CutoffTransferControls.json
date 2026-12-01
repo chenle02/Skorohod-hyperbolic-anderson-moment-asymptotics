@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Audit.R6CutoffTransferControls.Challenge",
+  "solution_module": "Audit.R6CutoffTransferControls.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWER6CutoffControls.zeroObjective_sup",
+    "SWECompanionAudit.SWER6CutoffControls.inverse_error_consumer",
+    "SWECompanionAudit.SWER6CutoffControls.nonvanishing_error_other_inputs",
+    "SWECompanionAudit.SWER6CutoffControls.nonvanishing_error_not_zero",
+    "SWECompanionAudit.SWER6CutoffControls.missing_error_decay_limit_fails",
+    "SWECompanionAudit.SWER6CutoffControls.missing_error_decay_uniform_fails"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

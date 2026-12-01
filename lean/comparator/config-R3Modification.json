@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Audit.R3Modification.Challenge",
+  "solution_module": "Audit.R3Modification.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.ae_tendsto_of_sq_lintegral",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.continuous_L2_modification",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.countable_grid_modification",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.measurable_countable_grid",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.measurable_dense_selector",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.measurable_zeroLimit",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.zeroLimit_modification",
+    "SWECompanionAudit.SWEExactMomentsR3.Modification.zeroLimit_modification_L2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

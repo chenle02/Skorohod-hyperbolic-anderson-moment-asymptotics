@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Audit.R4ScalarODE.Challenge",
+  "solution_module": "Audit.R4ScalarODE.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.SWEExactMomentsR4.ScalarODE.nonneg_of_deriv_add_mul_nonneg",
+    "SWECompanionAudit.SWEExactMomentsR4.ScalarODE.cosh_lower_of_second_order",
+    "SWECompanionAudit.SWEExactMomentsR4.ScalarODE.exp_upper_of_deriv_le",
+    "SWECompanionAudit.SWEExactMomentsR4.ScalarODE.cosh_lower_with_positive_part"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
