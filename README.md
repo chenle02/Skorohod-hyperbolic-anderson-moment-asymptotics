@@ -33,16 +33,16 @@ The papers are on arXiv; [manuscript/README.md](manuscript/README.md) gives the 
 
 ## Growing waves
 
-A video series that grows with the work. Six episodes so far, on the first two papers; new episodes will be added as the series continues.
+A video series that grows with the work. Six episodes so far, on the first two papers; new episodes will be added as the series continues. The end cards give the arXiv numbers of both papers, and on-screen erratum cards mark where the narration, recorded from the drafts, quotes a number that differs in the posted versions; each description lists these corrections.
 
 | Episode | Paper | Result or topic |
 |---|---|---|
-| [1. Waves that grow](https://www.youtube.com/watch?v=2zITDGUImmA) | Wave note | Constant potentials and the spectral growth rate for a time-independent potential. |
-| [2. A potential that moves](https://www.youtube.com/watch?v=27YXE-sp2cc) | Wave note | The large-speed limit for a time-dependent potential and the uniform upper estimate. |
-| [3. Two bounds](https://www.youtube.com/watch?v=RPr8Uxn9ZxI) | Wave note | The upper and lower bounds that prove the deterministic growth rate. |
-| [4. The random wave](https://www.youtube.com/watch?v=k5optT09YjI) | Colored-noise paper | The stochastic wave equation, its chaos expansion and the sharp-constant question. |
-| [5. Noise to a wave](https://www.youtube.com/watch?v=FWP37b1yO9o) | Colored-noise paper | Rescaling, moment comparison and the use of deterministic waves to identify the variational constant. |
-| [6. One limit](https://www.youtube.com/watch?v=yGA2yyPNaWY) | Colored-noise paper | The joint limit, its fixed-order and fixed-time consequences, and comparison with time-independent noise. |
+| [<img src="docs/assets/thumbs/ep01.jpg" width="160" alt="Episode 1: Waves that grow">](https://www.youtube.com/watch?v=PRw3zq2mPP0)<br>[1. Waves that grow](https://www.youtube.com/watch?v=PRw3zq2mPP0) | Wave note | Constant potentials and the spectral growth rate for a time-independent potential. |
+| [<img src="docs/assets/thumbs/ep02.jpg" width="160" alt="Episode 2: A potential that moves">](https://www.youtube.com/watch?v=e3IJmAvhNFE)<br>[2. A potential that moves](https://www.youtube.com/watch?v=e3IJmAvhNFE) | Wave note | The large-speed limit for a time-dependent potential and the uniform upper estimate. |
+| [<img src="docs/assets/thumbs/ep03.jpg" width="160" alt="Episode 3: Two bounds">](https://www.youtube.com/watch?v=w4qY-M-YPm0)<br>[3. Two bounds](https://www.youtube.com/watch?v=w4qY-M-YPm0) | Wave note | The upper and lower bounds that prove the deterministic growth rate. |
+| [<img src="docs/assets/thumbs/ep04.jpg" width="160" alt="Episode 4: The random wave">](https://www.youtube.com/watch?v=_CB7JKPBAQs)<br>[4. The random wave](https://www.youtube.com/watch?v=_CB7JKPBAQs) | Colored-noise paper | The stochastic wave equation, its chaos expansion and the sharp-constant question. |
+| [<img src="docs/assets/thumbs/ep05.jpg" width="160" alt="Episode 5: Noise to a wave">](https://www.youtube.com/watch?v=ekRb-ryS-pA)<br>[5. Noise to a wave](https://www.youtube.com/watch?v=ekRb-ryS-pA) | Colored-noise paper | Rescaling, moment comparison and the use of deterministic waves to identify the variational constant. |
+| [<img src="docs/assets/thumbs/ep06.jpg" width="160" alt="Episode 6: One limit">](https://www.youtube.com/watch?v=qvWHiT78z78)<br>[6. One limit](https://www.youtube.com/watch?v=qvWHiT78z78) | Colored-noise paper | The joint limit, its fixed-order and fixed-time consequences, and comparison with time-independent noise. |
 
 [Episode descriptions and captions](episodes/README.md)
 

@@ -14,4 +14,8 @@ Chapters:
 8:08 One threshold for many potentials
 9:16 Next
 
+Corrections:
+03:56: said the note recalls Dalang, Mueller and Tribe in Remark 1.1; the posted version (arXiv:2611.38873v1) has no Remark 1.1; the work is cited in the introduction.
+06:43: said the note states Chen, Hu, Song and Xing's Proposition 3.1 in its Remark 1.4; the posted version (arXiv:2611.38873v1) has no citation of that work and no Remark 1.4.
+
 Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

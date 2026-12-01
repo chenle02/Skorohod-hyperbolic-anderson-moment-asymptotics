@@ -14,4 +14,9 @@ Chapters:
 6:40 Lower bound: tilting the noise
 8:11 The constant D, and next
 
+Corrections:
+02:04: said display 1.9; the posted version (arXiv:2611.37647v1) has display (1.15).
+04:41: said the paper cites Hairer's notes; the posted version (arXiv:2611.37647v1) has Ledoux, Theorem 4.3.
+06:44: said display 1.11; the posted version (arXiv:2611.37647v1) has display (1.17).
+
 Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

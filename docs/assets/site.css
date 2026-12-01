@@ -113,3 +113,8 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
 /* Series mark (Skorohod integral delta becoming a growing wave) in the header. */
 .brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand img { flex: none; }
+
+/* Episode thumbnails (self-hosted, 640x360). */
+.episodes .thumb { display: block; margin: 0 0 10px; }
+.episodes .thumb img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--rule); }
+.episodes .thumb:focus-visible img { outline: 3px solid var(--link); outline-offset: 2px; }

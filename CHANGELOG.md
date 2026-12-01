@@ -4,6 +4,16 @@ This file records notable changes to *Moment Asymptotics for the Hyperbolic Ande
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-01
+
+### Changed
+
+- The six Growing waves episodes now link to new versions on YouTube: the end cards give the arXiv numbers of both papers, and on-screen erratum cards mark the places where the narration, recorded from the drafts, quotes a number or a remark that differs in the posted versions. Each episode description lists these corrections. Shorter YouTube titles, "… · Growing waves (Skorohod case), ep. N". The earlier versions stay reachable by their old links. [Episode index](episodes/README.md)
+
+### Added
+
+- Episode thumbnails on the website's Episodes page and in the README, self-hosted (640×360), each linking to its video.
+
 ## [1.0.0] - 2026-12-01
 
 ### Added
@@ -18,5 +28,6 @@ This file records notable changes to *Moment Asymptotics for the Hyperbolic Ande
 - A link to Le Chen's separate work on the Stratonovich case: *Stratonovich Waves Driven by Space-Time Gaussian Noise* ([arXiv:2611.23014](https://arxiv.org/abs/2611.23014)).
 - Licences: Apache-2.0 for the Lean code; CC BY 4.0 for the website, the repository text and the video descriptions and captions. [LICENSE.md](LICENSE.md)
 
-[Unreleased]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.0...main
+[Unreleased]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.1...main
+[1.0.1]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/releases/tag/v1.0.0

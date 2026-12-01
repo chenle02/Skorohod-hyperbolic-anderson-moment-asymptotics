@@ -14,4 +14,8 @@ Chapters:
 8:29 Changing weights
 10:10 What was used, and next
 
+Corrections:
+05:39: said Corollary 3.4; the posted version (arXiv:2611.38873v1) has Corollary 3.5.
+09:10: said Remark 4.1; the posted version (arXiv:2611.38873v1) has no Remark 4.1.
+
 Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

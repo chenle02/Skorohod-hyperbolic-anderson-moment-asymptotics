@@ -13,4 +13,9 @@ Chapters:
 6:11 The variational formula
 8:12 Why the question, and next
 
+Corrections:
+03:07: said Lemma 2.1 of the note; the posted version (arXiv:2611.38873v1) has Lemma 2.2.
+07:53: said Remark 4.1 of the note; the posted version (arXiv:2611.38873v1) has no Remark 4.1.
+08:24: said the note cites Balan, Chen and Chen (2022); the posted version (arXiv:2611.38873v1) has no citation of that work.
+
 Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).

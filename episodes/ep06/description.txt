@@ -13,4 +13,10 @@ Chapters:
 4:47 Noise that does not change in time
 6:23 Two papers, one constant
 
+Corrections:
+00:52: said display 1.5; the posted version (arXiv:2611.37647v1) has display (1.9).
+02:45: said display 1.6; the posted version (arXiv:2611.37647v1) has display (1.11).
+03:38: said display 1.7; the posted version (arXiv:2611.37647v1) has display (1.10).
+04:50: said Proposition 1.2; the posted version (arXiv:2611.37647v1) has Proposition B.1, in Appendix B.
+
 Music: "In A Moment" by Lee Rosevere (freemusicarchive.org), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0).
