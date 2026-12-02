@@ -12,7 +12,7 @@ The coverage map gives the verdict, Lean declaration and hypotheses for each num
 
 ## Theorem 1.1
 
-[`theoremOneOne'''`](SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean#L17) concerns the one-dimensional colored-noise model with constant initial displacement one and zero initial velocity. Assume α and β are in (0,1) and the model satisfies the 9 premises below. Write κ = 3−α, δ = 4−α−β, s = δ/κ, and tₚ = (p−1)^(1/δ)t. For intensity θ > 0 and position x, let m be the Lᵖ norm of the physical endpoint at time t and let M be its raw moment, the integral of |u|ᵖ over the probability space.
+[`theoremOneOne''''`](SWEExactMomentsR6/WaveTheoremOneOneDeterministicGrowth.lean#L18) concerns the one-dimensional colored-noise model with constant initial displacement one and zero initial velocity. Assume α and β are in (0,1) and the model satisfies the eight premises below. Write κ = 3−α, δ = 4−α−β, s = δ/κ, and tₚ = (p−1)^(1/δ)t. For intensity θ > 0 and position x, let m be the Lᵖ norm of the physical endpoint at time t and let M be its raw moment, the integral of |u|ᵖ over the probability space.
 
 The constant D is the supremum, over nonnegative smooth compactly supported feature controls f, of Φ(V_f) minus half the squared weighted L² norm of f. Here V_f is the Gaussian feature potential, and Φ integrates the square root of the spatial Rayleigh supremum over unit time as in (1.12)–(1.14). Lean proves that the objective range is nonempty and bounded above and that D is strictly positive.
 
@@ -20,7 +20,9 @@ The constant D is the supremum, over nonnegative smooth compactly supported feat
 - **(1.10).** For every fixed t > 0, the logarithm of M divided by p^(1+1/κ) tends to θ^(1/κ)t^s D as p tends to infinity.
 - **(1.11).** For every fixed real p ≥ 2, the logarithm of M divided by t^s tends to p(p−1)^(1/κ)θ^(1/κ)D as t tends to infinity.
 
-The result is conditional on the nine premises listed here. It supplies the proved pairing-series estimates to [`theoremOneOne'`](SWEExactMomentsR6/WaveTheoremOneOneCutoffNorms.lean#L17), the 12-premise form. That form supplies the proof of Lemma 5.3 and (5.2) to [`theoremOneOne`](SWEExactMomentsR6/WaveTheoremOneOne.lean#L148), the 13-premise form. The model supplies the stochastic variables and Wiener maps as data. No Skorohod solution is constructed in Lean.
+The result is conditional on the eight premises listed here. It supplies the proved deterministic growth result to [`theoremOneOne'''`](SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean#L17), the nine-premise form. The earlier [12-premise form](SWEExactMomentsR6/WaveTheoremOneOneCutoffNorms.lean#L17) and [13-premise form](SWEExactMomentsR6/WaveTheoremOneOne.lean#L148) retain their statements. The model supplies the stochastic variables and Wiener maps as data. No Skorohod solution is constructed in Lean.
+
+The colored-noise paper’s Theorem 4.7 is proved with C∞ spatial sections by `deterministicWaveGrowth` [SWEExactMomentsR6/DeterministicWaveGrowthProof.lean:254](SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L254). Theorem 1.1(i) and (ii) of the [deterministic note](https://arxiv.org/abs/2611.38873v1) are proved with C¹ sections by `deterministicWaveEndpoint_tendsto_phi` [SWEExactMomentsR6/DeterministicWaveGrowthProof.lean:267](SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L267) and `deterministicWaveEndpoint_uniformUpper` [SWEExactMomentsR6/DeterministicWaveUniformUpper.lean:267](SWEExactMomentsR6/DeterministicWaveUniformUpper.lean#L267).
 
 | Named premise | Source and content |
 |---|---|
@@ -30,7 +32,6 @@ The result is conditional on the nine premises listed here. It supplies the prov
 | `SWEColored.WaveMomentModel.IsonormalLaws` [SWEExactMomentsR6/WaveMomentModel.lean:74](SWEExactMomentsR6/WaveMomentModel.lean#L74) | Lemma 4.1. Isonormal Gaussian laws on the feature space. |
 | `SWEColored.WaveMomentModel.WienerIsometry` [SWEExactMomentsR6/WaveMomentModel.lean:155](SWEExactMomentsR6/WaveMomentModel.lean#L155) | Nualart (2006), §1.1.2(iii). Multiple Wiener integral isometry and cross-degree orthogonality. |
 | `SWEColored.WaveMomentModel.WickExpansion` [SWEExactMomentsR6/WaveMomentModel.lean:197](SWEExactMomentsR6/WaveMomentModel.lean#L197) | (7.1). Wick exponential expansion in L². |
-| `SWEColored.DeterministicWaveGrowth` [SWEExactMomentsR6/WaveUniformLower.lean:18](SWEExactMomentsR6/WaveUniformLower.lean#L18) | Theorem 4.7. Deterministic endpoint growth under Hypothesis A. |
 | `SWEColored.FixedCutoffUpper` [SWEExactMomentsR6/WaveCutoffControls.lean:231](SWEExactMomentsR6/WaveCutoffControls.lean#L231) | Theorem 5.2. Fixed-cutoff upper bound in pairing-series form. |
 | `SWEColored.WaveMomentModel.BalanConusSecondMomentLower` [SWEExactMomentsR6/WaveMomentPositivity.lean:36](SWEExactMomentsR6/WaveMomentPositivity.lean#L36) | Balan–Conus Theorem 7.2. Physical second-moment lower bound at H = 1−β/2 and intensity H(2H−1). |
 

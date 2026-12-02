@@ -3695,6 +3695,62 @@
         "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-cutofflogsplit",
         "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-proof-cutofftailestimate"
       ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/deterministic-wave-growth-proof",
+      "decl": "SWEColored.deterministicWaveGrowth",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/DeterministicWaveGrowthProof.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "deterministic-growth"
+      ],
+      "summary": "Theorem 4.7 for C∞ spatial sections, as in the colored-noise paper.",
+      "citation": "arXiv:2611.37647v1, Theorem 4.7."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/deterministic-wave-endpoint-tendsto-phi",
+      "decl": "SWEColored.deterministicWaveEndpoint_tendsto_phi",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/DeterministicWaveGrowthProof.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "deterministic-growth"
+      ],
+      "summary": "The deterministic limit holds under Hypothesis A with C¹ spatial sections.",
+      "citation": "arXiv:2611.38873v1, Theorem 1.1(i)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/deterministic-wave-endpoint-uniform-upper",
+      "decl": "SWEColored.deterministicWaveEndpoint_uniformUpper",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/DeterministicWaveUniformUpper.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "The deterministic upper bound holds with C¹ spatial sections and a common radius threshold at fixed bound and time modulus.",
+      "citation": "arXiv:2611.38873v1, Theorem 1.1(ii)."
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-deterministic-growth",
+      "decl": "SWEColored.WaveMomentModel.theoremOneOne''''",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveTheoremOneOneDeterministicGrowth.lean",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "moment-asymptotics"
+      ],
+      "summary": "Theorem 1.1 conditional on eight named premises, with the same model, D, joint scaled-time limit, and raw-moment limits as the nine-premise form. The premises are WaveMomentModel.RescalingLaw (Lemma 3.1), WaveMomentModel.ExtendedMomentComparison ((1.15), Lê comparison), WaveMomentModel.AttenuatedChaosExpansion ((3.12) and (7.2)), WaveMomentModel.IsonormalLaws (Lemma 4.1), WaveMomentModel.WienerIsometry (Nualart (2006), §1.1.2(iii)), WaveMomentModel.WickExpansion ((7.1)), FixedCutoffUpper (Theorem 5.2), WaveMomentModel.BalanConusSecondMomentLower (Balan–Conus Theorem 7.2).",
+      "citation": "arXiv:2611.37647v1, Theorem 1.1 and (1.9)–(1.11).",
+      "depends_on": [
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-pairing-estimates",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/deterministic-wave-growth-proof"
+      ]
     }
   ]
 }

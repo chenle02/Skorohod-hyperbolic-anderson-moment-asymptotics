@@ -5,6 +5,7 @@ import SWECompanion
 #print axioms SWEColored.CutoffTailEstimate
 #print axioms SWEColored.DeterministicWaveGrowth
 #print axioms SWEColored.FixedCutoffUpper
+#print axioms SWEColored.PotentialHypA
 #print axioms SWEColored.RoughMomentBound
 #print axioms SWEColored.SpatialTest
 #print axioms SWEColored.WaveMomentModel.AttenuatedChaosExpansion
@@ -29,7 +30,9 @@ import SWECompanion
 #print axioms SWEColored.WaveMomentModel.theoremOneOne'
 #print axioms SWEColored.WaveMomentModel.theoremOneOne''
 #print axioms SWEColored.WaveMomentModel.theoremOneOne'''
+#print axioms SWEColored.WaveMomentModel.theoremOneOne''''
 #print axioms SWEColored.WaveMomentModel.variationalConstant_pos
+#print axioms SWEColored.WaveTimeModulus
 #print axioms SWEColored.coloredCovariance_eq_riesz
 #print axioms SWEColored.cutoffFeatureDerivativeNormSq
 #print axioms SWEColored.cutoffFeatureDerivativeNorms
@@ -41,7 +44,15 @@ import SWECompanion
 #print axioms SWEColored.cutoffTailEstimate
 #print axioms SWEColored.cutoffVariationalConstant_le_global
 #print axioms SWEColored.deterministicWaveEndpoint
+#print axioms SWEColored.deterministicWaveEndpoint_congr_on_box
+#print axioms SWEColored.deterministicWaveEndpoint_fixedPoint
+#print axioms SWEColored.deterministicWaveEndpoint_le_cosh
+#print axioms SWEColored.deterministicWaveEndpoint_localized
 #print axioms SWEColored.deterministicWaveEndpoint_one_le
+#print axioms SWEColored.deterministicWaveEndpoint_phi_le_liminf
+#print axioms SWEColored.deterministicWaveEndpoint_tendsto_phi
+#print axioms SWEColored.deterministicWaveEndpoint_uniformUpper
+#print axioms SWEColored.deterministicWaveGrowth
 #print axioms SWEColored.deterministicWaveSeries_summable
 #print axioms SWEColored.deterministicWaveSeries_uniform
 #print axioms SWEColored.diagonalChainKernel_append_le
@@ -51,7 +62,9 @@ import SWECompanion
 #print axioms SWEColored.measurable_orderedWaveKernel
 #print axioms SWEColored.orderScaledTime
 #print axioms SWEColored.orderedFeatureTensor_coeFn
+#print axioms SWEColored.orderedWaveKernel_backwardCone
 #print axioms SWEColored.orderedWaveKernel_integral
+#print axioms SWEColored.orderedWaveKernel_mem_endpointBox
 #print axioms SWEColored.orderedWaveKernel_succ
 #print axioms SWEColored.pairingMomentSeries_add_le_mul
 #print axioms SWEColored.roughMomentBound
@@ -61,8 +74,11 @@ import SWECompanion
 #print axioms SWEColored.spatialPhi
 #print axioms SWEColored.spatialPhi_integrable
 #print axioms SWEColored.symmetrizedOrderedFeatureTensor_coeFn
+#print axioms SWEColored.unitDataWaveSolution_eq_endpoint_and_bounds
 #print axioms SWEColored.unitFeaturePotential_hypA
 #print axioms SWEColored.variationalConstant
+#print axioms SWEColored.waveDuhamelFixedPoint_unique
+#print axioms SWEColored.waveDuhamelStep_eq_coneIntegral
 #print axioms SWEColored.waveKernel_integral_space
 #print axioms SWEExactMoments.quadraticMargin_bounds
 #print axioms SWEExactMoments.quadratic_margin_at_max_threshold

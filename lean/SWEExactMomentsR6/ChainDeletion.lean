@@ -167,4 +167,20 @@ theorem orderedWaveKernel_perm_eq_of_common_times {n : ℕ} {R : ℝ} (hR : 0 < 
   rw [(valid_of_nonzero_permutation hR hσ).2, (valid_of_nonzero_permutation hR hτ).2,
     funext ht]
 
+/-- Every vertex of a nonzero ordered kernel lies in the backward cone
+of the observation. This follows by composing the adjacent cone edges. -/
+theorem orderedWaveKernel_backwardCone {n : ℕ} {R : ℝ} (hR : 0 < R)
+    {p : Fin n → ℝ × ℝ} {z : ℝ × ℝ} (h : orderedWaveKernel R p z ≠ 0) (i : Fin n) :
+    0 < (p i).1 ∧ (p i).1 < z.1 ∧ |z.2-(p i).2| < R * (z.1-(p i).1) := by
+  obtain ⟨hpos, hedge⟩ := orderedWaveKernel_edges_of_ne_zero h
+  let q := Fin.snoc (α := fun _ => ℝ × ℝ) p z
+  have ht : IsTrans (ℝ × ℝ) (coneEdge R) := ⟨fun _ _ _ => coneEdge_trans⟩
+  have hq : ∀ ⦃i j⦄, i < j → coneEdge R (q i) (q j) :=
+    (Fin.liftFun_iff_succ (coneEdge R) (f := q)).2 (by
+      intro j
+      simpa only [q, Fin.snoc_castSucc] using hedge j)
+  have hz : coneEdge R (p i) z := by
+    simpa only [q, Fin.snoc_castSucc, Fin.snoc_last] using hq i.castSucc_lt_last
+  exact ⟨hpos i, coneEdge_time_lt hR hz, hz⟩
+
 end SWEColored

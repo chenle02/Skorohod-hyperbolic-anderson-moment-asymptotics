@@ -13,8 +13,8 @@ namespace SWEColored
 
 variable {α β : ℝ} {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
 
-/-- Theorem 4.7 (T:log-v-th), or Theorem 1.1(i) of
-balan.chen.ea:26:exact*1, for the concrete deterministic Duhamel endpoint. -/
+/-- Theorem 4.7 of the colored-noise paper, with C∞ spatial sections.
+The deterministic note’s Theorem 1.1(i) uses C¹ spatial sections. -/
 def DeterministicWaveGrowth : Prop :=
   ∀ (V : UnitTime → ℝ → ℝ), PotentialHypA V →
     Tendsto (fun R : ℝ => Real.log (deterministicWaveEndpoint R V ⟨1, by simp⟩ 0) / R)
