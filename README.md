@@ -23,9 +23,11 @@ A series of work by Raluca M. Balan, Le Chen and Jinxin Wang: papers, a Lean com
 ## Lean companion
 
 > [!IMPORTANT]
-> **What is checked.** The Lean theorem [`SWEColored.WaveMomentModel.theoremOneOne''''`](lean/SWEExactMomentsR6/WaveTheoremOneOneDeterministicGrowth.lean#L18) proves Theorem 1.1 of the colored-noise paper **conditional on <!--s:lean.premise_count-->8<!--/s--> named premises**, listed with their sources in [lean/README.md](lean/README.md#theorem-11). For α, β ∈ (0,1) and initial data (1, 0), it defines the constant D concretely as a supremum over controls, proves that the objective range is nonempty and bounded above and that D > 0, and derives the joint limit (1.9) and the raw-moment limits (1.10) and (1.11).
+> **What is checked.** The Lean theorem [`SWEColored.WaveMomentModel.theoremOneOne'''''`](lean/SWEExactMomentsR6/WaveTheoremOneOneSecondMomentLower.lean#L18) proves Theorem 1.1 of the colored-noise paper **conditional on <!--s:lean.premise_count-->7<!--/s--> named premises**, listed with their sources in [lean/README.md](lean/README.md#theorem-11). For α, β ∈ (0,1) and initial data (1, 0), it defines the constant D concretely as a supremum over controls, proves that the objective range is nonempty and bounded above and that D > 0, and derives the joint limit (1.9) and the raw-moment limits (1.10) and (1.11).
 >
-> Two results on the deterministic wave equation are proved without named premises: [Theorem 4.7](lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L254) of the colored-noise paper, and Theorem 1.1 of the [wave note](https://arxiv.org/abs/2611.38873v1), [part (i)](lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L267) and [part (ii)](lean/SWEExactMomentsR6/DeterministicWaveUniformUpper.lean#L267).
+> Two results on the deterministic wave equation are proved without named premises: [Theorem 4.7](lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L258) of the colored-noise paper, and Theorem 1.1 of the [wave note](https://arxiv.org/abs/2611.38873v1), [part (i)](lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L271) and [part (ii)](lean/SWEExactMomentsR6/DeterministicWaveUniformUpper.lean#L271).
+>
+> The second-moment lower bound that gives D > 0 is [proved](lean/SWEExactMomentsR6/BalanConusSecondMomentLower.lean#L21) for d = 1, 0 < α, β < 1, initial data (1, 0) and intensity θ = H(2H − 1) with H = 1 − β/2, from three of the premises. This special case replaces the earlier citation of Balan and Conus's Theorem 7.2 as a premise; it is not a formalization of that theorem.
 >
 > **What is not checked.** The premises are inputs, not theorems. The Lean model takes the stochastic variables and Wiener maps as data. No Skorohod solution is constructed in Lean.
 
