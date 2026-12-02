@@ -3751,6 +3751,88 @@
         "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-pairing-estimates",
         "skorohod-hyperbolic-anderson-moment-asymptotics/deterministic-wave-growth-proof"
       ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/colored-balan-conus-ordered-box-kernel",
+      "decl": "SWEColored.orderedWaveKernel_balanConusChainBox",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/BalanConusBox.lean",
+      "summary": "On each chronological box the ordered endpoint kernel has weight (1/(2R))^n.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "colored-noise",
+        "theorem-1-1"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/colored-balan-conus-ordered-box-measure",
+      "decl": "SWEColored.orderedChainMeasure_pair_balanConusChainBox",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/BalanConusBox.lean",
+      "summary": "The product of the chronological boxes has the exact measure (R/(128 n²))^(2n) in the ordered two-chain space.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "colored-noise",
+        "theorem-1-1"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/colored-balan-conus-pairing-degree-lower",
+      "decl": "SWEColored.balanConus_pairingDegree_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/BalanConusPairing.lean",
+      "summary": "The degree-n lower bound for the actual R^(3n) coefficient retains exactly n! matchings.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "colored-noise",
+        "theorem-1-1"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/colored-balan-conus-pairing-series-lower",
+      "decl": "SWEColored.balanConus_pairingMomentSeries_exp_lower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/BalanConusSeriesLower.lean",
+      "summary": "The full colored covariance pairing series is at least (1/2) exp(γR) at every positive radius, with γ > 0 independent of R.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "colored-noise",
+        "theorem-1-1"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/colored-wave-moment-model-specialized-second-moment-lower",
+      "decl": "SWEColored.WaveMomentModel.balanConusSecondMomentLower",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/BalanConusSecondMomentLower.lean",
+      "summary": "Specialized second-moment lower bound for d = 1, 0 < α, β < 1, data (1,0), and intensity H(2H−1), conditional on RescalingLaw, AttenuatedChaosExpansion, and WienerIsometry. The proof uses the ordered pairing series.",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "colored-noise",
+        "theorem-1-1"
+      ]
+    },
+    {
+      "id": "skorohod-hyperbolic-anderson-moment-asymptotics/colored-wave-moment-model-theorem-one-one-second-moment-lower",
+      "decl": "SWEColored.WaveMomentModel.theoremOneOne'''''",
+      "kind": "theorem",
+      "file": "SWEExactMomentsR6/WaveTheoremOneOneSecondMomentLower.lean",
+      "summary": "Theorem 1.1 conditional on seven named premises. It supplies the specialized second-moment lower bound to the eight-premise form and preserves the model, variational constant D, joint threshold and all three limits. The named premises are RescalingLaw (Lemma 3.1), ExtendedMomentComparison ((1.15)), AttenuatedChaosExpansion ((3.12) and (7.2)), IsonormalLaws (Lemma 4.1), WienerIsometry (Nualart (2006), §1.1.2(iii)), WickExpansion ((7.1)), and FixedCutoffUpper (Theorem 5.2).",
+      "status": "reusable",
+      "keywords": [
+        "swe",
+        "colored-noise",
+        "theorem-1-1"
+      ],
+      "depends_on": [
+        "skorohod-hyperbolic-anderson-moment-asymptotics/colored-wave-moment-model-specialized-second-moment-lower",
+        "skorohod-hyperbolic-anderson-moment-asymptotics/swecolored-wavemomentmodel-theoremoneone-deterministic-growth"
+      ]
     }
   ]
 }

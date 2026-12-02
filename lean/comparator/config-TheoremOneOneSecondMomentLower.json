@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Audit.TheoremOneOneSecondMomentLower.Challenge",
+  "solution_module": "Audit.TheoremOneOneSecondMomentLower.Solution",
+  "theorem_names": [
+    "SWECompanionAudit.theoremOneOneWithSecondMomentLower"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

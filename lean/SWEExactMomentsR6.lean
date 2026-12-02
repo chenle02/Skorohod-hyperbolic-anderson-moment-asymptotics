@@ -1,6 +1,10 @@
 module
 
 public import SWEExactMomentsR6.AmplitudeScaling
+public import SWEExactMomentsR6.BalanConusBox
+public import SWEExactMomentsR6.BalanConusPairing
+public import SWEExactMomentsR6.BalanConusSecondMomentLower
+public import SWEExactMomentsR6.BalanConusSeriesLower
 public import SWEExactMomentsR6.ChainDeletion
 public import SWEExactMomentsR6.ColoredCovariance
 public import SWEExactMomentsR6.ColoredVariational
@@ -76,4 +80,5 @@ public import SWEExactMomentsR6.WaveTheoremOneOneCutoffNorms
 public import SWEExactMomentsR6.WaveTheoremOneOneDeterministicGrowth
 public import SWEExactMomentsR6.WaveTheoremOneOneLogSplit
 public import SWEExactMomentsR6.WaveTheoremOneOnePairingEstimates
+public import SWEExactMomentsR6.WaveTheoremOneOneSecondMomentLower
 public import SWEExactMomentsR6.WaveUniformLower

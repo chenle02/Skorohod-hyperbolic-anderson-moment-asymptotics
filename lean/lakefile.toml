@@ -1,5 +1,5 @@
 name = "skorohod-hyperbolic-anderson-moment-asymptotics"
-version = "1.1.0"
+version = "1.2.0"
 description = "Partial formal companion for one-dimensional stochastic wave moment asymptotics"
 license = "Apache-2.0"
 keywords = ["stochastic-wave-equation", "moment-asymptotics", "analysis"]

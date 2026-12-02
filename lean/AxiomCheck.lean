@@ -299,3 +299,24 @@ import SWECompanion
 #print axioms SWEStaticScalar.two_power_isGreatest
 #print axioms SWEStaticScalar.zero_penalty_isLUB
 #print axioms SWEStaticScalar.zero_penalty_not_attained
+
+#print axioms SWEColored.balanConusTimeWindow
+#print axioms SWEColored.balanConusSpaceWindow
+#print axioms SWEColored.balanConusChainBox
+#print axioms SWEColored.measurableSet_balanConusChainBox
+#print axioms SWEColored.balanConusTimeWindow_bounds
+#print axioms SWEColored.orderedWaveKernel_balanConusChainBox
+#print axioms SWEColored.orderedChainMeasure_balanConusChainBox
+#print axioms SWEColored.orderedChainMeasure_pair_balanConusChainBox
+#print axioms SWEColored.balanConusChainBox_cross
+#print axioms SWEColored.coloredCovariance_balanConusChainBox_le
+#print axioms SWEColored.balanConus_orderedPairing_lintegral_lower
+#print axioms SWEColored.balanConus_pairingDegree_lower
+#print axioms SWEColored.WaveMomentModel.balanConusSecondMomentLower
+#print axioms SWEColored.balanConusSeriesConstant
+#print axioms SWEColored.balanConus_pairingDegree_real_comparison
+#print axioms SWEColored.balanConus_pairingDegree_pow_lower
+#print axioms SWEColored.balanConus_pairingDegree_le_series
+#print axioms SWEColored.balanConus_pairingDegree_toReal_lower
+#print axioms SWEColored.balanConus_pairingMomentSeries_exp_lower
+#print axioms SWEColored.WaveMomentModel.theoremOneOne'''''

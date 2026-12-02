@@ -4,6 +4,10 @@ public import SWEExactMomentsR6.DeterministicWaveConeIntegral
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Tactic
 
+/-!
+Unqualified numbered references are to the deterministic wave note, arXiv:2611.38873v1.
+-/
+
 @[expose] public section
 set_option autoImplicit false
 

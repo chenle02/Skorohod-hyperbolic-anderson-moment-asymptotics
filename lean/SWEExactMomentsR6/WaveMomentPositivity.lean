@@ -31,8 +31,8 @@ theorem balanConus_timeExponent (α β : ℝ) :
   congr 1
   ring
 
-/-- Balan–Conus Theorem 7.2, case (ii) in dimension one with initial data
-(1,0), specialized to the same physical solution at the matched intensity. -/
+/-- The all-time second-moment lower bound for the one-dimensional model
+with data (1,0) at intensity θ = H(2H−1), used in the positivity proof. -/
 def WaveMomentModel.BalanConusSecondMomentLower (M : WaveMomentModel α β Ω P) : Prop :=
   0 < α → α < 1 → 0 < β → β < 1 →
     ∃ c₃ c₄ : ℝ, 0 < c₃ ∧ 0 < c₄ ∧ ∀ t : ℝ, 0 < t → ∀ x : ℝ,

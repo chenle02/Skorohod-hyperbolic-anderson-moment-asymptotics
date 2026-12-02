@@ -6,6 +6,10 @@ import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Tactic
 
+/-!
+Unqualified numbered references are to the deterministic wave note, arXiv:2611.38873v1.
+-/
+
 @[expose] public section
 set_option autoImplicit false
 
