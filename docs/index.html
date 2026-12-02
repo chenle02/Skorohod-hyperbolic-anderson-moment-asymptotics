@@ -94,11 +94,14 @@ note on a deterministic wave equation with a time-dependent potential.</p>
 
 <h2 id="status">What Lean checks, and what it does not</h2>
 <div class="boundary">
-<p>The Lean theorem <code>SWEColored.WaveMomentModel.theoremOneOne'''</code> proves Theorem 1.1 of the
-colored-noise paper <strong>conditional on <!--s:lean.premise_count-->9<!--/s--> named premises</strong>.
+<p>The Lean theorem <code>SWEColored.WaveMomentModel.theoremOneOne''''</code> proves Theorem 1.1 of the
+colored-noise paper <strong>conditional on <!--s:lean.premise_count-->8<!--/s--> named premises</strong>.
 Under these premises it defines the constant D concretely, proves that the objective range is
 nonempty and bounded above and that D &gt; 0, and derives the joint limit (1.9) and the
 raw-moment limits (1.10) and (1.11).</p>
+<p>Two results on the deterministic wave equation are proved without named premises: Theorem 4.7 of the
+colored-noise paper and Theorem 1.1 of the wave note.
+<a href="lean.html#deterministic">Statements and Lean declarations</a></p>
 <p><strong>The premises are inputs, not theorems.</strong> The Lean model takes the stochastic
 variables and Wiener maps as data. No Skorohod solution is constructed in Lean.</p>
 <p><a href="lean.html#theorem-1-1">The exact statement and the list of premises</a></p>

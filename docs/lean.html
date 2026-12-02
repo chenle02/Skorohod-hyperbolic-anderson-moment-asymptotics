@@ -73,9 +73,9 @@ to joint scaling in time and moment order. This page repeats
 <a class="pill" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/LICENSE">Apache-2.0</a></p>
 
 <h2 id="theorem-1-1">Theorem 1.1, conditional on named premises</h2>
-<p>The Lean theorem <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean#L17"><code>SWEColored.WaveMomentModel.theoremOneOne'''</code></a> concerns the one-dimensional colored-noise model with
+<p>The Lean theorem <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOneDeterministicGrowth.lean#L18"><code>SWEColored.WaveMomentModel.theoremOneOne''''</code></a> concerns the one-dimensional colored-noise model with
 constant initial displacement one and zero initial velocity. Assume α and β are in (0, 1) and the model
-satisfies the <!--s:lean.premise_count-->9<!--/s--> premises <a href="#premises">below</a>. Write
+satisfies the <!--s:lean.premise_count-->8<!--/s--> premises <a href="#premises">below</a>. Write
 κ = 3 − α, δ = 4 − α − β, s = δ/κ, and <span class="formula">t<sub>p</sub> = (p − 1)<sup>1/δ</sup> t</span>.
 For intensity θ &gt; 0 and position x, let m be the L<sup>p</sup> norm of the physical endpoint at time t and
 let M be its raw moment, the integral of |u|<sup>p</sup> over the probability space.</p>
@@ -95,20 +95,19 @@ tends to p(p − 1)<sup>1/κ</sup>θ<sup>1/κ</sup>D as t tends to infinity.</li
 </ul>
 <div class="boundary">
 <p><strong>What is not proved in Lean.</strong> The result is conditional on the premises listed here; a
-named premise remains an input. It specialises
-<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOne.lean#L148"><code>theoremOneOne</code></a>, the 13-premise form, and
-<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOneCutoffNorms.lean#L17"><code>theoremOneOne'</code></a>, the 12-premise form, by
-supplying the proofs of <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/CutoffDerivativeNorms.lean#L262">Lemma 5.3 and (5.2)</a>,
-<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/RoughPairingAssembly.lean#L499">Lemma 5.15 and (5.11)</a>, <a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/RoughPairingAssembly.lean#L510">(5.13)</a> and
-<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/CutoffTailProof.lean#L194">(5.14)</a>.
+named premise remains an input. It supplies the proof of
+<a href="#deterministic">Theorem 4.7</a> to
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean#L17"><code>theoremOneOne'''</code></a>, the 9-premise form. The earlier
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOneCutoffNorms.lean#L17">12-premise</a> and
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveTheoremOneOne.lean#L148">13-premise</a> forms keep their statements.
 The Lean model takes the stochastic variables and Wiener maps as data.
 No Skorohod solution is constructed in Lean.</p>
 </div>
 
-<!-- BEGIN premise list. Single source on this site for the premises of theoremOneOne'''.
+<!-- BEGIN premise list. Single source on this site for the premises of theoremOneOne''''.
      Copied from lean/README.md, section "Theorem 1.1". When the premise set changes, replace this
      block and the marked counts (grep "lean.premise_count" in README.md, llms.txt, docs/). -->
-<h3 id="premises">The <!--s:lean.premise_count-->9<!--/s--> named premises</h3>
+<h3 id="premises">The <!--s:lean.premise_count-->8<!--/s--> named premises</h3>
 <table class="premises">
 <thead><tr><th>Named premise</th><th>Source and content</th></tr></thead>
 <tbody>
@@ -118,12 +117,29 @@ No Skorohod solution is constructed in Lean.</p>
 <tr><td><code>SWEColored.WaveMomentModel.IsonormalLaws</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L74">SWEExactMomentsR6/WaveMomentModel.lean:74</a></td><td>Lemma 4.1. Isonormal Gaussian laws on the feature space.</td></tr>
 <tr><td><code>SWEColored.WaveMomentModel.WienerIsometry</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L155">SWEExactMomentsR6/WaveMomentModel.lean:155</a></td><td>Nualart (2006), §1.1.2(iii). Multiple Wiener integral isometry and cross-degree orthogonality.</td></tr>
 <tr><td><code>SWEColored.WaveMomentModel.WickExpansion</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentModel.lean#L197">SWEExactMomentsR6/WaveMomentModel.lean:197</a></td><td>(7.1). Wick exponential expansion in L².</td></tr>
-<tr><td><code>SWEColored.DeterministicWaveGrowth</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveUniformLower.lean#L18">SWEExactMomentsR6/WaveUniformLower.lean:18</a></td><td>Theorem 4.7. Deterministic endpoint growth under Hypothesis A.</td></tr>
 <tr><td><code>SWEColored.FixedCutoffUpper</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveCutoffControls.lean#L231">SWEExactMomentsR6/WaveCutoffControls.lean:231</a></td><td>Theorem 5.2. Fixed-cutoff upper bound in pairing-series form.</td></tr>
 <tr><td><code>SWEColored.WaveMomentModel.BalanConusSecondMomentLower</code><br><a class="hash" href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/WaveMomentPositivity.lean#L36">SWEExactMomentsR6/WaveMomentPositivity.lean:36</a></td><td>Balan–Conus Theorem 7.2. Physical second-moment lower bound at H = 1−β/2 and intensity H(2H−1).</td></tr>
 </tbody>
 </table>
 <!-- END premise list -->
+
+<h3 id="deterministic">The deterministic wave equation</h3>
+<p>These results need none of the named premises. Let v<sub>R</sub>(V; t, x) solve
+<span class="formula">v<sub>tt</sub> = R<sup>2</sup>(v<sub>xx</sub> + V v)</span>, started at height one and at
+rest, and let Φ be as in (1.13).</p>
+<ul>
+<li><strong>Theorem 4.7 of the colored-noise paper.</strong> Under its Hypothesis A, where V is infinitely
+differentiable in space, (1/R) log v<sub>R</sub>(V; 1, 0) tends to Φ(V) as R tends to infinity:
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L254"><code>deterministicWaveGrowth</code></a>.</li>
+<li><strong>Theorem 1.1(i) of the <a href="papers.html#wave-note">wave note</a>.</strong> The same limit when V
+is only continuously differentiable in space, with the other conditions of Hypothesis A unchanged:
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L267"><code>deterministicWaveEndpoint_tendsto_phi</code></a>.</li>
+<li><strong>Theorem 1.1(ii) of the wave note.</strong> For each ε &gt; 0,
+(1/R) log v<sub>R</sub>(V; 1, 0) ≤ Φ(V) + ε for all R ≥ R<sub>0</sub>, with one threshold
+R<sub>0</sub> for all nonnegative measurable potentials, continuously differentiable in space, that share a
+bound and a time modulus:
+<a href="https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/blob/main/lean/SWEExactMomentsR6/DeterministicWaveUniformUpper.lean#L267"><code>deterministicWaveEndpoint_uniformUpper</code></a>.</li>
+</ul>
 
 <h3 id="intermediates">Proved intermediates</h3>
 <p>The proof establishes Lemma 5.3 and (5.2), including square integrability and the exact cutoff
@@ -140,11 +156,11 @@ numbered result and display of arXiv:2611.37647v1. Its counts:</p>
 <table>
 <thead><tr><th>Rows</th><th>As stated</th><th>Equivalent form</th><th>Conditional proof</th><th>Named premise</th><th>Weaker</th><th>Partly</th><th>Not formalised</th></tr></thead>
 <tbody>
-<tr><th scope="row">All 102 rows</th><td>14</td><td>7</td><td>11</td><td>5</td><td>1</td><td>19</td><td>45</td></tr>
-<tr><th scope="row">Numbered results (31)</th><td>4</td><td>1</td><td>5</td><td>2</td><td>0</td><td>12</td><td>7</td></tr>
-<tr><th scope="row">Claim displays (47)</th><td>7</td><td>1</td><td>6</td><td>3</td><td>1</td><td>7</td><td>22</td></tr>
-<tr><th scope="row">Remarks (3)</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
-<tr><th scope="row">Definitions, model specifications and hypotheses (21)</th><td>3</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>13</td></tr>
+<tr><th scope="row">All 102 rows</th><td>17</td><td>9</td><td>11</td><td>5</td><td>1</td><td>21</td><td>38</td></tr>
+<tr><th scope="row">Numbered results (31)</th><td>7</td><td>1</td><td>5</td><td>2</td><td>0</td><td>9</td><td>7</td></tr>
+<tr><th scope="row">Claim displays (47)</th><td>7</td><td>1</td><td>6</td><td>3</td><td>1</td><td>10</td><td>19</td></tr>
+<tr><th scope="row">Remarks (3)</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td></tr>
+<tr><th scope="row">Definitions, model specifications and hypotheses (21)</th><td>3</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td><td>11</td></tr>
 </tbody>
 </table>
 <p>Counts cover the numbered correspondence table. The named input list and the unnumbered proof steps are

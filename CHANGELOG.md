@@ -4,6 +4,20 @@ This file records notable changes to *Moment Asymptotics for the Hyperbolic Ande
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
+### Added
+
+- The Lean companion proves the growth theorem for the deterministic wave equation, which was a named premise before. [Lean companion](lean/README.md)
+  - `SWEColored.deterministicWaveGrowth` proves Theorem 4.7 of arXiv:2611.37647v1, for potentials that are infinitely differentiable in space, as in that paper.
+  - `SWEColored.deterministicWaveEndpoint_tendsto_phi` and `SWEColored.deterministicWaveEndpoint_uniformUpper` prove Theorem 1.1(i) and (ii) of arXiv:2611.38873v1, for potentials that are continuously differentiable in space.
+- `SWEColored.WaveMomentModel.theoremOneOne''''` proves Theorem 1.1 of arXiv:2611.37647v1 conditional on 8 named premises, with the same constant D and the same conclusions as the 9-premise form. The forms with 9, 12 and 13 premises keep their statements.
+
+### Changed
+
+- The coverage map now classifies the 102 rows as 17 formalised as stated, 9 in an equivalent form, 11 conditional proofs, 5 named premises, 1 weaker, 21 partly and 38 not formalised. [Coverage map](lean/COVERAGE.md)
+- The README, the website and `llms.txt` describe the 8-premise theorem and the results on the deterministic wave equation.
+
 ## [1.0.1] - 2026-12-01
 
 ### Changed
@@ -28,6 +42,7 @@ This file records notable changes to *Moment Asymptotics for the Hyperbolic Ande
 - A link to Le Chen's separate work on the Stratonovich case: *Stratonovich Waves Driven by Space-Time Gaussian Noise* ([arXiv:2611.23014](https://arxiv.org/abs/2611.23014)).
 - Licences: Apache-2.0 for the Lean code; CC BY 4.0 for the website, the repository text and the video descriptions and captions. [LICENSE.md](LICENSE.md)
 
-[Unreleased]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.1...main
+[Unreleased]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.1.0...main
+[1.1.0]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/chenle02/Skorohod-hyperbolic-anderson-moment-asymptotics/releases/tag/v1.0.0

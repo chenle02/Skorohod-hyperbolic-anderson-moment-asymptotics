@@ -23,7 +23,9 @@ A series of work by Raluca M. Balan, Le Chen and Jinxin Wang: papers, a Lean com
 ## Lean companion
 
 > [!IMPORTANT]
-> **What is checked.** The Lean theorem [`SWEColored.WaveMomentModel.theoremOneOne'''`](lean/SWEExactMomentsR6/WaveTheoremOneOnePairingEstimates.lean#L17) proves Theorem 1.1 of the colored-noise paper **conditional on <!--s:lean.premise_count-->9<!--/s--> named premises**, listed with their sources in [lean/README.md](lean/README.md#theorem-11). For α, β ∈ (0,1) and initial data (1, 0), it defines the constant D concretely as a supremum over controls, proves that the objective range is nonempty and bounded above and that D > 0, and derives the joint limit (1.9) and the raw-moment limits (1.10) and (1.11).
+> **What is checked.** The Lean theorem [`SWEColored.WaveMomentModel.theoremOneOne''''`](lean/SWEExactMomentsR6/WaveTheoremOneOneDeterministicGrowth.lean#L18) proves Theorem 1.1 of the colored-noise paper **conditional on <!--s:lean.premise_count-->8<!--/s--> named premises**, listed with their sources in [lean/README.md](lean/README.md#theorem-11). For α, β ∈ (0,1) and initial data (1, 0), it defines the constant D concretely as a supremum over controls, proves that the objective range is nonempty and bounded above and that D > 0, and derives the joint limit (1.9) and the raw-moment limits (1.10) and (1.11).
+>
+> Two results on the deterministic wave equation are proved without named premises: [Theorem 4.7](lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L254) of the colored-noise paper, and Theorem 1.1 of the [wave note](https://arxiv.org/abs/2611.38873v1), [part (i)](lean/SWEExactMomentsR6/DeterministicWaveGrowthProof.lean#L267) and [part (ii)](lean/SWEExactMomentsR6/DeterministicWaveUniformUpper.lean#L267).
 >
 > **What is not checked.** The premises are inputs, not theorems. The Lean model takes the stochastic variables and Wiener maps as data. No Skorohod solution is constructed in Lean.
 
